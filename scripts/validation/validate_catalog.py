@@ -15,6 +15,9 @@ DATA_DIR = os.path.join(ROOT, "data")
 REQUIRED_FIELDS = ("id", "title", "source", "category")
 CATALOG_HELPER_JSON_FILES = {
     "gradewise_audio_links.json",
+    "pustakalaya_duplicates.json",
+    "tucl_thesis_dissertations.json",
+    "tu_reports.json",
 }
 
 

@@ -53,13 +53,16 @@ Vercel installs `requirements.txt` for the Python API function. The archived sou
 
 ## Cloudflare Workers
 
-Cloudflare Workers cannot run the Flask app directly. The repository includes `wrangler.jsonc` and `cloudflare-worker.js` as a Workers/static-assets compatibility layer so this deploy command has a valid entry point:
+Cloudflare Workers cannot run Flask directly. The compatibility Worker builds its static data from the same canonical Python catalog and research loaders used by Flask. The Wrangler build hook creates `dist/cloudflare/` automatically with isolated Python dependencies. It partitions large source files and indexes so no deployed object exceeds the 25 MiB static-asset limit. The generated directory is not committed.
 
 ```bash
+npx wrangler deploy --dry-run
 npx wrangler versions upload
 ```
 
-The Worker serves static files and implements the main catalog endpoints from `data/all_books.json`, including `/api/books`, `/api/search`, `/api/books/<id>`, `/api/sources`, `/api/stats`, `/api/health`, and restricted `/api/download` streaming for catalog URLs, including nested `question_papers` URLs. Use Vercel, Render, Railway, or Fly.io when you need the full Flask runtime behavior, especially proxy endpoints such as `/api/pdf` and `/api/audio`.
+The Worker implements the legacy catalog/search/detail routes and their aliases, source and statistics endpoints, research/theses, grade-wise audio and catalog-only PDF/audio/download streaming. Preview access depends on the existing Cloudflare account's preview URL and Access settings. Use the version-specific URL returned by Wrangler to verify the old endpoint URLs before promoting a version; the production deployment is unchanged by `versions upload`. Do not enable public preview access unless intended.
+
+Run `python -m pytest -q tests/test_cloudflare.py` (Node.js and Python dependencies required) to compare Worker responses against the Flask catalog. The dry-run checks build and bundling, but does not prove deployed runtime CPU performance, upstream availability, or Cloudflare Access settings. See [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) before deploying large catalog changes.
 
 ## Render
 

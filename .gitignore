@@ -74,3 +74,6 @@ scripts/upload_shisir_thumbnails_to_imgbb.py
 
 # Vercel local project metadata
 .vercel/
+
+# Generated Cloudflare build environment
+.venv-cloudflare/

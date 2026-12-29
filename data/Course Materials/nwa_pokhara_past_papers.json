@@ -243,7 +243,9 @@
     ],
     "publisher": "Nepal Western Management and Engineering College (NWA)",
     "materialType": "Past Question Paper",
-    "accessType": "external-link-only"
+    "accessType": "external-link-only",
+    "coverUrl": "/covers/catalog-generated/nwa-pokhara-bba-past-papers-1ac702ab.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "nwa-pokhara-bhm-past-papers",
@@ -606,6 +608,8 @@
       }
     ],
     "program": "BHM",
-    "examAuthority": "Pokhara University"
+    "examAuthority": "Pokhara University",
+    "coverUrl": "/covers/catalog-generated/nwa-pokhara-bhm-past-papers-87bd000c.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

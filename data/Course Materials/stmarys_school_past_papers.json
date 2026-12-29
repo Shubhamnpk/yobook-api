@@ -128,7 +128,9 @@
       }
     ],
     "grade": 12,
-    "examAuthority": "National Examinations Board (NEB)"
+    "examAuthority": "National Examinations Board (NEB)",
+    "coverUrl": "/covers/catalog-generated/stmarys-grade-12-past-papers-719b9db7.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "stmarys-grade-10-past-papers",
@@ -169,7 +171,9 @@
       }
     ],
     "grade": 10,
-    "examAuthority": "National Examinations Board (NEB)"
+    "examAuthority": "National Examinations Board (NEB)",
+    "coverUrl": "/covers/catalog-generated/stmarys-grade-10-past-papers-62a2be9c.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "stmarys-grade-8-past-papers",
@@ -210,6 +214,8 @@
       }
     ],
     "grade": 8,
-    "examAuthority": "Kathmandu Metropolitan City"
+    "examAuthority": "Kathmandu Metropolitan City",
+    "coverUrl": "/covers/catalog-generated/stmarys-grade-8-past-papers-1686a16f.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

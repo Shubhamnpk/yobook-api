@@ -52,7 +52,9 @@
     "curriculum": "CDC Nepal",
     "materialType": "Model Question Paper / Specification Table",
     "publisher": "Curriculum Development Centre, Government of Nepal",
-    "accessType": "external-link-only"
+    "accessType": "external-link-only",
+    "coverUrl": "/covers/catalog-generated/cdc-grade-10-model-questions-2083-cb452967.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-grade-9-model-questions-2082",
@@ -89,6 +91,8 @@
     "curriculum": "CDC Nepal",
     "materialType": "Model Question Paper / Specification Table",
     "publisher": "Curriculum Development Centre, Government of Nepal",
-    "accessType": "external-link-only"
+    "accessType": "external-link-only",
+    "coverUrl": "/covers/catalog-generated/cdc-grade-9-model-questions-2082-4919afc4.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

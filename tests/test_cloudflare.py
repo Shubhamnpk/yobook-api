@@ -56,11 +56,21 @@ def test_cloudflare_worker_matches_flask(tmp_path):
     pdf_url = expected["/api/books/cehrd-g1-mathematics"]["data"]["data"]["downloadUrl"]
     large_path = "/data/Reference Materials/tucl_thesis_dissertations.json"
     digest = hashlib.sha256((root / large_path.lstrip("/")).read_bytes()).hexdigest()
+    cover_assets = {}
+    for item in by_id.values():
+        if item.get("coverType") == "generated-catalog-artwork":
+            cover_url = item["coverUrl"]
+            original = root / "data" / cover_url.lstrip("/")
+            deployed = output / "data" / cover_url.lstrip("/")
+            cover_assets[cover_url] = hashlib.sha256(original.read_bytes()).hexdigest()
+            assert hashlib.sha256(deployed.read_bytes()).hexdigest() == cover_assets[cover_url]
+    assert cover_assets
     fixture = tmp_path / "fixtures.json"
     fixture.write_text(json.dumps({
         "expected": expected, "newBooks": new_books, "audio": audio_url, "pdf": pdf_url,
         "largePath": large_path, "largeHash": digest,
         "largeSize": manifest["largeFiles"][large_path]["size"],
+        "coverAssets": cover_assets,
     }), encoding="utf-8")
     subprocess.run(
         ["node", str(root / "tests/cloudflare-worker.test.mjs"), str(output), str(fixture)],

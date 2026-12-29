@@ -1047,7 +1047,9 @@
       }
     ],
     "program": "Certificate in General Medicine (HA)",
-    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)"
+    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)",
+    "coverUrl": "/covers/catalog-generated/ctevt-ha-year-2-nirmalr-past-papers-b00320ae.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "ctevt-ha-year-3-nirmalr-past-papers",
@@ -1270,7 +1272,9 @@
       }
     ],
     "program": "Certificate in General Medicine (HA)",
-    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)"
+    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)",
+    "coverUrl": "/covers/catalog-generated/ctevt-ha-year-3-nirmalr-past-papers-332e8894.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "ctevt-nursing-year-1-scan-papers",
@@ -1360,7 +1364,9 @@
       }
     ],
     "program": "nursing year 1",
-    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)"
+    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)",
+    "coverUrl": "/covers/catalog-generated/ctevt-nursing-year-1-scan-papers-5fd5489a.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "ctevt-nursing-year-3-scan-papers",
@@ -1449,7 +1455,9 @@
       }
     ],
     "program": "nursing year 3",
-    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)"
+    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)",
+    "coverUrl": "/covers/catalog-generated/ctevt-nursing-year-3-scan-papers-bdb13cf3.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "ctevt-health-sciences-year-1-scan-papers",
@@ -1553,7 +1561,9 @@
       }
     ],
     "program": "health sciences year 1",
-    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)"
+    "examAuthority": "Council for Technical Education and Vocational Training (CTEVT)",
+    "coverUrl": "/covers/catalog-generated/ctevt-health-sciences-year-1-scan-papers-7848ac64.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "tu-iom-nursing-year-2-scan-papers",
@@ -1780,6 +1790,8 @@
       }
     ],
     "program": "nursing year 2",
-    "examAuthority": "Tribhuvan University, Institute of Medicine (TU/IOM)"
+    "examAuthority": "Tribhuvan University, Institute of Medicine (TU/IOM)",
+    "coverUrl": "/covers/catalog-generated/tu-iom-nursing-year-2-scan-papers-29058306.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

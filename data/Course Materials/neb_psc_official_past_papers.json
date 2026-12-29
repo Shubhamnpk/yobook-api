@@ -36,7 +36,9 @@
     "accessType": "external-link-only",
     "description": "Original public PSC administered-exam archive links; verified PDF signatures and official paper metadata. No rehosting.",
     "publisher": "Public Service Commission, Nepal",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/psc-official-past-2063-0da4a00b.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "psc-official-past-2081",
@@ -126,7 +128,9 @@
     "accessType": "external-link-only",
     "description": "Original public PSC administered-exam archive links; verified PDF signatures and official paper metadata. No rehosting.",
     "publisher": "Public Service Commission, Nepal",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/psc-official-past-2081-e496954c.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "vishwapremi-neb-g12-past-2079",
@@ -166,7 +170,9 @@
     "accessType": "external-link-only",
     "description": "Public secondary-school archive labels each file Board Exam; four sampled PDF first pages visually confirm original NEB papers, while other files have verified PDF signatures and publisher metadata. No model or solved collections included.",
     "publisher": "National Examinations Board (NEB)",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2079-63cde3b4.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "vishwapremi-neb-g12-past-2080",
@@ -274,7 +280,9 @@
     "accessType": "external-link-only",
     "description": "Public secondary-school archive labels each file Board Exam; four sampled PDF first pages visually confirm original NEB papers, while other files have verified PDF signatures and publisher metadata. No model or solved collections included.",
     "publisher": "National Examinations Board (NEB)",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2080-4112f37d.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "vishwapremi-neb-g12-past-2081",
@@ -435,7 +443,9 @@
     "accessType": "external-link-only",
     "description": "Public secondary-school archive labels each file Board Exam; four sampled PDF first pages visually confirm original NEB papers, while other files have verified PDF signatures and publisher metadata. No model or solved collections included.",
     "publisher": "National Examinations Board (NEB)",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2081-2db50e28.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "vishwapremi-neb-g12-past-2082",
@@ -564,7 +574,9 @@
     "accessType": "external-link-only",
     "description": "Public secondary-school archive labels each file Board Exam; four sampled PDF first pages visually confirm original NEB papers, while other files have verified PDF signatures and publisher metadata. No model or solved collections included.",
     "publisher": "National Examinations Board (NEB)",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2082-a25fca58.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "vishwapremi-neb-g12-past-2083",
@@ -725,7 +737,9 @@
     "accessType": "external-link-only",
     "description": "Public secondary-school archive labels each file Board Exam; four sampled PDF first pages visually confirm original NEB papers, while other files have verified PDF signatures and publisher metadata. No model or solved collections included.",
     "publisher": "National Examinations Board (NEB)",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2083-ccc44d03.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "psc-official-past-2079",
@@ -765,6 +779,8 @@
     "accessType": "external-link-only",
     "description": "Original public PSC administered-exam archive links; verified PDF signatures and official paper metadata. No rehosting.",
     "publisher": "Public Service Commission, Nepal",
-    "materialType": "Past Question Paper"
+    "materialType": "Past Question Paper",
+    "coverUrl": "/covers/catalog-generated/psc-official-past-2079-05752fc5.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

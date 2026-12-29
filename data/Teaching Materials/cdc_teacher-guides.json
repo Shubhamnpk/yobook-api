@@ -159,7 +159,7 @@
     "country": "np",
     "source": "cdc-library",
     "sourceUrl": "http://lib.moecdc.gov.np/catalog/opac_css/index.php?lvl=notice_display&id=12291",
-    "coverUrl": "",
+    "coverUrl": "/covers/catalog-generated/cdc-library-teachers-guide-r10004-b7ce6c16.jpg",
     "category": "Teaching Materials",
     "keywords": [
       "Teachers' guide Meroserofero-teacher guide Grade 2",
@@ -174,7 +174,8 @@
     "grade": "2",
     "educationLevel": "Primary",
     "description": "Teacher's guide from CDC Library resource 10004.",
-    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=10004&ext=pdf&k="
+    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=10004&ext=pdf&k=",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-library-teachers-guide-r9719",
@@ -235,7 +236,7 @@
     "country": "np",
     "source": "cdc-library",
     "sourceUrl": "http://lib.moecdc.gov.np/catalog/opac_css/index.php?lvl=notice_display&id=12292",
-    "coverUrl": "",
+    "coverUrl": "/covers/catalog-generated/cdc-library-teachers-guide-r10005-1d64d4ee.jpg",
     "category": "Teaching Materials",
     "keywords": [
       "Teachers' guide Nepali-teacher guide Grade 3",
@@ -250,7 +251,8 @@
     "grade": "3",
     "educationLevel": "Primary",
     "description": "Teacher's guide from CDC Library resource 10005.",
-    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=10005&ext=pdf&k="
+    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=10005&ext=pdf&k=",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-library-teachers-guide-r10500",

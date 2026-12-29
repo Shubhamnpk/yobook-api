@@ -1454,14 +1454,15 @@
       "https://opentextbc.ca/tokyocovergirls/open/download?type=epub",
       "https://opentextbc.ca/tokyocovergirls/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-tokyocovergirls-bd714974.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-lauriaesophtest",
@@ -1524,14 +1525,15 @@
       "https://opentextbc.ca/pressbooksprintguide/open/download?type=epub",
       "https://opentextbc.ca/pressbooksprintguide/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/tokyocovergirls/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-pressbooksprintguide-1374341e.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-oerdiscipline",
@@ -1693,14 +1695,15 @@
       "https://opentextbc.ca/algebratest/open/download?type=epub",
       "https://opentextbc.ca/algebratest/open/download?type=print_pdf"
     ],
-    "coverUrl": "",
+    "coverUrl": "/covers/catalog-generated/bccampus-algebratest-484dc006.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "Elementary Algebra is a work text that covers the traditional topics studied in a modern elementary algebra course.  It is intended for students who (1) have no exposure to elementary algebra, (2) have previously had an unpleasant experience with elementary algebra, or (3) need to review algebraic concepts and techniques.  ",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-workinggroupguide",
@@ -1739,14 +1742,15 @@
       "https://opentextbc.ca/bccampuspressbook/open/download?type=epub",
       "https://opentextbc.ca/bccampuspressbook/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-bccampuspressbook-a7988989.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-indigenizationfrontlineworkers",
@@ -4144,14 +4148,15 @@
       "https://opentextbc.ca/harps/open/download?type=epub",
       "https://opentextbc.ca/harps/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-harps-67ec4712.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-testharp",
@@ -4588,14 +4593,15 @@
       "https://opentextbc.ca/pbupdatejuly5/open/download?type=epub",
       "https://opentextbc.ca/pbupdatejuly5/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-pbupdatejuly5-a7eeecc7.jpg",
     "category": "Textbook",
     "subject": "",
     "publisher": "BCcampus Open Publishing",
     "educationLevel": "Higher Education",
     "scrapedAt": "2026-06-15T11:32:50Z",
     "description": "",
-    "keywords": []
+    "keywords": [],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-alfm5",
@@ -5408,7 +5414,7 @@
       "https://opentextbc.ca/digitalliteracychallenge/open/download?type=epub",
       "https://opentextbc.ca/digitalliteracychallenge/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-digitalliteracychallenge-d489e7c4.jpg",
     "category": "Textbook",
     "subject": "Education / Educational sciences / Pedagogy",
     "publisher": "BCcampus Open Publishing",
@@ -5417,7 +5423,8 @@
     "description": "This is a Pressbooks copy of the &lt;a href=\"https://digitalliteracychallenge.opened.ca/\"&gt;Digital Literacy Challenge Series&lt;/a&gt;.",
     "keywords": [
       "Education / Educational sciences / Pedagogy"
-    ]
+    ],
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "bccampus-sertcasestudies",
@@ -5536,7 +5543,7 @@
       "https://opentextbc.ca/safercampusesstudents/open/download?type=epub",
       "https://opentextbc.ca/safercampusesstudents/open/download?type=print_pdf"
     ],
-    "coverUrl": "https://opentextbc.ca/wp-content/plugins/pressbooks/assets/dist/images/default-book-cover.jpg",
+    "coverUrl": "/covers/catalog-generated/bccampus-safercampusesstudents-20d79be2.jpg",
     "category": "Textbook",
     "subject": "The Arts",
     "publisher": "BCcampus Open Publishing",
@@ -5545,6 +5552,7 @@
     "description": "In this training, you’ll learn about the meaning and impact of sexual violence as well as examine some of the reasons why sexual violence happens. You will learn about the importance of consent in all relationships and how to intervene to prevent sexual violence. You’ll also learn about how to find support for yourself or how to support someone else who has experienced sexual violence.",
     "keywords": [
       "The Arts"
-    ]
+    ],
+    "coverType": "generated-catalog-artwork"
   }
 ]

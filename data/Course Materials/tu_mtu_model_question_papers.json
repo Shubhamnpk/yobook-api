@@ -34,7 +34,9 @@
     "publisher": "Tribhuvan University, Central Department of Food Technology",
     "accessType": "external-link-only",
     "materialType": "Model Question Paper",
-    "level": "Higher Education"
+    "level": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/tu-cdft-btech-food-model-2082-dba6cffe.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "tu-cdft-mtech-food-entrance-model",
@@ -82,7 +84,9 @@
     "publisher": "Tribhuvan University, Central Department of Food Technology",
     "accessType": "external-link-only",
     "materialType": "Model Question Paper",
-    "level": "Higher Education"
+    "level": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/tu-cdft-mtech-food-entrance-model-1a29d76a.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mtu-mhhm-model-questions-2082",
@@ -121,6 +125,8 @@
     "publisher": "Manmohan Technical University, Office of the Controller of Examinations",
     "accessType": "external-link-only",
     "materialType": "Model Question Paper",
-    "level": "Higher Education"
+    "level": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mtu-mhhm-model-questions-2082-8f5fa0f5.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

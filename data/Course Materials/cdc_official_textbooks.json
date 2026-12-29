@@ -26,7 +26,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-484-fa342a52.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-576",
@@ -55,7 +57,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-576-4c5c4f8e.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-577",
@@ -83,7 +87,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-577-17bf567f.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-581",
@@ -111,7 +117,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-581-dda11b5e.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-485",
@@ -140,7 +148,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-485-6b424aaa.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-481",
@@ -169,7 +179,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-481-86695755.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-483",
@@ -198,7 +210,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-483-9aaef091.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-583",
@@ -227,7 +241,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-583-925aa805.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-582",
@@ -256,7 +272,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-582-6988999c.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-584",
@@ -284,7 +302,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-584-0d9b081b.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-482",
@@ -313,7 +333,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-482-d1b4f4e0.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-567",
@@ -341,7 +363,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-567-f6532594.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-486",
@@ -370,7 +394,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-486-4c95c54d.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-480",
@@ -399,7 +425,9 @@
     "editionStatus": "Sample textbook",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-480-680b4e5f.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-596",
@@ -428,7 +456,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-596-e9a2ee75.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-590",
@@ -457,7 +487,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-590-c6140789.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-592",
@@ -485,7 +517,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-592-784a9f63.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-591",
@@ -513,7 +547,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-591-ebee38e8.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-493",
@@ -542,7 +578,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "English edition"
+    "editionStatus": "English edition",
+    "coverUrl": "/covers/catalog-generated/cdc-official-493-51134d86.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-457",
@@ -570,7 +608,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-457-db620fd6.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-568",
@@ -598,7 +638,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-568-52928cc9.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-456",
@@ -626,7 +668,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-456-a85f7eba.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-597",
@@ -654,7 +698,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-597-97359ae7.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-569",
@@ -682,7 +728,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-569-27a5f277.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-656",
@@ -710,7 +758,9 @@
     "editionStatus": "Translated edition",
     "editionYear": 2083,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-656-f064c986.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-497",
@@ -738,7 +788,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-497-85bef3c6.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-494",
@@ -766,7 +818,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-494-e19304be.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-496",
@@ -795,7 +849,9 @@
     "editionYear": 2082,
     "yearCalendar": "BS",
     "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
-    "editionStatus": "Edition listed by CDC; adoption not verified"
+    "editionStatus": "Edition listed by CDC; adoption not verified",
+    "coverUrl": "/covers/catalog-generated/cdc-official-496-aebef9ab.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-604",
@@ -823,7 +879,9 @@
     "editionStatus": "Feedback draft",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-604-a66ada74.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-603",
@@ -851,7 +909,9 @@
     "editionStatus": "Feedback draft",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-603-c2840108.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-605",
@@ -879,7 +939,9 @@
     "editionStatus": "Feedback draft",
     "editionYear": 2082,
     "yearCalendar": "BS",
-    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred."
+    "editionEvidence": "Year stated in official catalog title; release/adoption not inferred.",
+    "coverUrl": "/covers/catalog-generated/cdc-official-605-a79ecfe5.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-691",
@@ -908,7 +970,9 @@
     ],
     "grade": 4,
     "subject": "Health",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-691-c4977932.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-117",
@@ -937,7 +1001,9 @@
     ],
     "grade": 5,
     "subject": "Health",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-117-43c6c551.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-116",
@@ -967,7 +1033,9 @@
     "grade": 6,
     "subject": "Nepali",
     "editionStatus": "Dated edition; current status not independently asserted",
-    "language": "ne"
+    "language": "ne",
+    "coverUrl": "/covers/catalog-generated/cdc-official-116-24fc0ce6.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-574",
@@ -996,7 +1064,9 @@
     ],
     "grade": 6,
     "subject": "Social Studies",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-574-8a98b259.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-587",
@@ -1026,7 +1096,9 @@
     "grade": 9,
     "subject": "Nepali",
     "editionStatus": "Dated edition; current status not independently asserted",
-    "language": "ne"
+    "language": "ne",
+    "coverUrl": "/covers/catalog-generated/cdc-official-587-1c66383c.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-688",
@@ -1055,7 +1127,9 @@
     ],
     "grade": 9,
     "subject": "Mathematics",
-    "editionStatus": "Translated edition (source title)"
+    "editionStatus": "Translated edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-688-c17be0f1.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-61",
@@ -1084,7 +1158,9 @@
     ],
     "grade": 9,
     "subject": "Science and Technology",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-61-17ee325d.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-585",
@@ -1113,7 +1189,9 @@
     ],
     "grade": 9,
     "subject": "Accounting",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-585-de4f3bcf.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-495",
@@ -1141,7 +1219,9 @@
       "2082"
     ],
     "grade": 9,
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-495-071ce20f.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-463",
@@ -1169,7 +1249,9 @@
       "2082"
     ],
     "grade": 9,
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-463-59883c9a.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-462",
@@ -1198,7 +1280,9 @@
     ],
     "grade": 9,
     "subject": "Yoga",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-462-0c2771d9.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-461",
@@ -1227,7 +1311,9 @@
     ],
     "grade": 9,
     "subject": "Ayurveda",
-    "editionStatus": "Dated edition; current status not independently asserted"
+    "editionStatus": "Dated edition; current status not independently asserted",
+    "coverUrl": "/covers/catalog-generated/cdc-official-461-0511c6af.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-459",
@@ -1256,7 +1342,9 @@
     ],
     "grade": 9,
     "subject": "Ethics",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-459-2e9e77e5.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-458",
@@ -1285,7 +1373,9 @@
     ],
     "grade": 9,
     "subject": "History and Puranas",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-458-af5b9e4e.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-460",
@@ -1314,7 +1404,9 @@
     ],
     "grade": 9,
     "subject": "Nyaya Philosophy",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-460-f69a378e.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-455",
@@ -1343,7 +1435,9 @@
     ],
     "grade": 10,
     "subject": "Ethics",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-455-64b42f0d.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-453",
@@ -1372,7 +1466,9 @@
     ],
     "grade": 10,
     "subject": "Sanskrit",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-453-d0f2988d.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-454",
@@ -1401,6 +1497,8 @@
     ],
     "grade": 10,
     "subject": "Sanskrit",
-    "editionStatus": "First edition (source title)"
+    "editionStatus": "First edition (source title)",
+    "coverUrl": "/covers/catalog-generated/cdc-official-454-4d8cd70a.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

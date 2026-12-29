@@ -17,6 +17,7 @@ const env = { ASSETS: { async fetch(request) {
     const size = (await stat(filename)).size;
     let type = path.endsWith(".json") ? "application/json" : path.endsWith(".html") ? "text/html" : "application/octet-stream";
     if (path.endsWith(".svg")) type = "image/svg+xml";
+    if (path.endsWith(".jpg")) type = "image/jpeg";
     return new Response(request.method === "HEAD" ? null : Readable.toWeb(createReadStream(filename)), {
       headers: { "Content-Type": type, "Content-Length": String(size) },
     });
@@ -43,6 +44,13 @@ for (const [id, record] of Object.entries(cases.newBooks)) {
   const response = await get("/api/books/" + encodeURIComponent(id));
   assert.equal(response.status, 200, id);
   assert.deepEqual((await response.json()).data, record);
+}
+for (const [path, expectedHash] of Object.entries(cases.coverAssets || {})) {
+  const response = await get(path);
+  assert.equal(response.status, 200, path);
+  assert.equal(response.headers.get("content-type"), "image/jpeg", path);
+  assert.equal(response.headers.get("access-control-allow-origin"), "*", path);
+  assert.equal(createHash("sha256").update(Buffer.from(await response.arrayBuffer())).digest("hex"), expectedHash, path);
 }
 const preflight = await get("/api/pdf", { method: "OPTIONS", headers: { Origin: "https://bitlibrary.bitnepal.net" } });
 assert.equal(preflight.status, 204);

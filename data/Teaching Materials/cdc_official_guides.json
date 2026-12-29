@@ -19,7 +19,9 @@
       "Government of Nepal",
       "official resource"
     ],
-    "editionYearBS": 2083
+    "editionYearBS": 2083,
+    "coverUrl": "/covers/catalog-generated/cdc-official-678-4c2da904.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-646",
@@ -45,7 +47,9 @@
     "gradeRange": [
       4,
       5
-    ]
+    ],
+    "coverUrl": "/covers/catalog-generated/cdc-official-646-84cca169.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-647",
@@ -67,7 +71,9 @@
       "Government of Nepal",
       "official resource"
     ],
-    "editionYearBS": 2083
+    "editionYearBS": 2083,
+    "coverUrl": "/covers/catalog-generated/cdc-official-647-75236428.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-608",
@@ -93,7 +99,9 @@
     "gradeRange": [
       4,
       8
-    ]
+    ],
+    "coverUrl": "/covers/catalog-generated/cdc-official-608-fac13c06.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-677",
@@ -119,7 +127,9 @@
     "gradeRange": [
       1,
       3
-    ]
+    ],
+    "coverUrl": "/covers/catalog-generated/cdc-official-677-4ae593ee.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-671",
@@ -141,7 +151,9 @@
       "Government of Nepal",
       "official resource"
     ],
-    "editionYearBS": 2082
+    "editionYearBS": 2082,
+    "coverUrl": "/covers/catalog-generated/cdc-official-671-df05a719.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-676",
@@ -168,7 +180,9 @@
       11,
       12
     ],
-    "subject": "Social Studies"
+    "subject": "Social Studies",
+    "coverUrl": "/covers/catalog-generated/cdc-official-676-54cce0b6.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-675",
@@ -195,7 +209,9 @@
       9,
       10
     ],
-    "subject": "Social Studies"
+    "subject": "Social Studies",
+    "coverUrl": "/covers/catalog-generated/cdc-official-675-71b9be82.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-674",
@@ -222,7 +238,9 @@
       6,
       8
     ],
-    "subject": "Social Studies"
+    "subject": "Social Studies",
+    "coverUrl": "/covers/catalog-generated/cdc-official-674-f48e3e09.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "cdc-official-673",
@@ -249,6 +267,8 @@
       4,
       5
     ],
-    "subject": "Social Studies"
+    "subject": "Social Studies",
+    "coverUrl": "/covers/catalog-generated/cdc-official-673-bd52e970.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

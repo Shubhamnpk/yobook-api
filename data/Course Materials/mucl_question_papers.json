@@ -34,7 +34,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-ballb-question-papers-2082-95a72c7c.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-ballb-question-papers-2083",
@@ -131,7 +133,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-ballb-question-papers-2083-09c63e89.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-bbs-question-papers-2083",
@@ -198,7 +202,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2083-4e97ca3e.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-bllb-question-papers-2082",
@@ -245,7 +251,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-bllb-question-papers-2082-a570d2de.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-ma-question-papers-2082",
@@ -402,7 +410,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-ma-question-papers-2082-5d59a694.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-mbs-question-papers-2082",
@@ -439,7 +449,9 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-mbs-question-papers-2082-0e99cf4a.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "mucl-med-question-papers-2082",
@@ -591,6 +603,8 @@
     "publisher": "Mid-West University Central Library",
     "accessType": "external-link-only",
     "materialType": "Question Papers",
-    "educationLevel": "Higher Education"
+    "educationLevel": "Higher Education",
+    "coverUrl": "/covers/catalog-generated/mucl-med-question-papers-2082-a39c9033.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

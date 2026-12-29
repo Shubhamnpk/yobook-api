@@ -73,7 +73,9 @@
         "readFormat": "pdf"
       }
     ],
-    "examAuthority": "Public Service Commission / Nepal Rastra Bank"
+    "examAuthority": "Public Service Commission / Nepal Rastra Bank",
+    "coverUrl": "/covers/catalog-generated/nrb-official-past-exams-fc03e11f.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "tsc-lower-secondary-exams",
@@ -175,7 +177,9 @@
         "archiveSourceUrl": "https://www.educatenepal.com/news/detail/tsc-lower-secondary-teacher-exam-question-2083-2026-all-subjects"
       }
     ],
-    "examAuthority": "Teacher Service Commission"
+    "examAuthority": "Teacher Service Commission",
+    "coverUrl": "/covers/catalog-generated/tsc-lower-secondary-exams-41672bc3.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "ntc-psc-past-exams",
@@ -213,7 +217,9 @@
         "archiveSourceUrl": "https://www.educatenepal.com/articles/detail/nepal-telecom-ntc-lok-sewa-old-exam-question-and-answer"
       }
     ],
-    "examAuthority": "Public Service Commission / Nepal Telecom"
+    "examAuthority": "Public Service Commission / Nepal Telecom",
+    "coverUrl": "/covers/catalog-generated/ntc-psc-past-exams-b1f7cf40.jpg",
+    "coverType": "generated-catalog-artwork"
   },
   {
     "id": "joint-banks-psc-past-exams",
@@ -250,6 +256,8 @@
         "classification": "past"
       }
     ],
-    "examAuthority": "Public Service Commission"
+    "examAuthority": "Public Service Commission",
+    "coverUrl": "/covers/catalog-generated/joint-banks-psc-past-exams-a50cedcc.jpg",
+    "coverType": "generated-catalog-artwork"
   }
 ]

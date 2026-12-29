@@ -19,7 +19,10 @@
     ],
     "subject": "Education",
     "year": 2026,
-    "readUrl": "https://openwa.pressbooks.pub/welding1/"
+    "readUrl": "https://openwa.pressbooks.pub/welding1/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1ODcsInB1ciI6ImJsb2JfaWQifX0=--f3bbcf9e3a822bb6e9615fa20183ec94ffe0f899/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/intro-Welding-768x995.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-welding"
   },
   {
     "id": "open-textbook-library-2168",
@@ -43,7 +46,10 @@
     "subject": "Biology",
     "year": 2026,
     "edition": "1.1",
-    "readUrl": "https://doi.org/10.5281/zenodo.23835732"
+    "readUrl": "https://doi.org/10.5281/zenodo.23835732",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1NzcsInB1ciI6ImJsb2JfaWQifX0=--405a83d39748b4eef2004c5ea5aeb3ccb5e9ec6a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-12-15%20at%2011.21.03%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/evolucion-a-la-vista-algoritmos-geneticos-en-un-laboratorio-interactivo-1-1"
   },
   {
     "id": "open-textbook-library-2167",
@@ -65,7 +71,10 @@
     ],
     "subject": "Humanities",
     "year": 2026,
-    "readUrl": "https://lmu.pressbooks.pub/yourvoicematters/"
+    "readUrl": "https://lmu.pressbooks.pub/yourvoicematters/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1NzEsInB1ciI6ImJsb2JfaWQifX0=--6193c5f07f7aad057ae8b76d3744f8e6274b6c57/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Your-Voice-Matters-5.5-x-8.33-in-677x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/your-voice-matters-first-year-writing-and-social-justice"
   },
   {
     "id": "open-textbook-library-2164",
@@ -87,7 +96,10 @@
     ],
     "subject": "Biology",
     "year": 2025,
-    "readUrl": "https://lmu.pressbooks.pub/humanphysiology/"
+    "readUrl": "https://lmu.pressbooks.pub/humanphysiology/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MzIsInB1ciI6ImJsb2JfaWQifX0=--234419615b26c3d8d5263116c904bff387584247/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Bach_USF_finale-705x1024.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/human-physiology"
   },
   {
     "id": "open-textbook-library-2162",
@@ -109,7 +121,10 @@
     ],
     "subject": "Economics",
     "year": 2026,
-    "readUrl": "https://pressbooks.pbuq.ca/introduction-cost-benefit-analysis/"
+    "readUrl": "https://pressbooks.pbuq.ca/introduction-cost-benefit-analysis/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MjIsInB1ciI6ImJsb2JfaWQifX0=--008896f56004e68e7c6f0d77fd70e1670b1af86d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/COUVERTURE-EN-683x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-cost-benefit-analysistheoretical-foundations-and-rules-of-practice"
   },
   {
     "id": "open-textbook-library-2161",
@@ -131,7 +146,10 @@
     ],
     "subject": "Physics",
     "year": 2026,
-    "readUrl": "https://doi.org/10.59490/mt.273"
+    "readUrl": "https://doi.org/10.59490/mt.273",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MTcsInB1ciI6ImJsb2JfaWQifX0=--b78c245c0bc0ed72dbc80ed5bbe416ccc4a5f87f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_273_295_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/classical-mechanics-special-relativity-for-starters"
   },
   {
     "id": "open-textbook-library-2158",
@@ -154,7 +172,10 @@
     "subject": "Education",
     "year": 2026,
     "isbn13": "9789564300221",
-    "readUrl": "https://doi.org/10.26448/ae9789564300221.205"
+    "readUrl": "https://doi.org/10.26448/ae9789564300221.205",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNzEsInB1ciI6ImJsb2JfaWQifX0=--d2c2631995fbb3bd7975e07aa3394d368187873e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ManualNeurodivergentes.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/manual-para-estudiantes-neurodivergentes-estrategias-y-herramientas-para-la-educacion-superior"
   },
   {
     "id": "open-textbook-library-2157",
@@ -175,7 +196,10 @@
     ],
     "subject": "Business",
     "year": 2026,
-    "readUrl": "https://oercommons.org/courseware/lesson/149502/overview"
+    "readUrl": "https://oercommons.org/courseware/lesson/149502/overview",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNjYsInB1ciI6ImJsb2JfaWQifX0=--38911e26b0a8307add00b61dffcddcbf323cf54a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/E-Logistics_and_Procurement_Management_cover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/e-logistics-and-procurement-management"
   },
   {
     "id": "open-textbook-library-2156",
@@ -197,7 +221,10 @@
     "subject": "Business",
     "year": 2026,
     "edition": "First Edition",
-    "readUrl": "https://oercommons.org/courseware/lesson/149494/overview"
+    "readUrl": "https://oercommons.org/courseware/lesson/149494/overview",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNjEsInB1ciI6ImJsb2JfaWQifX0=--6d2e385556a1c63c3b9855a67263c95b35abb616/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/International_Purchasing_and_Supply_Management_cover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/international-purchasing-and-supply-management-first-edition"
   },
   {
     "id": "open-textbook-library-2155",
@@ -219,7 +246,10 @@
     "subject": "Business",
     "year": 2026,
     "edition": "First Edition",
-    "readUrl": "https://oercommons.org/courseware/lesson/149493/overview"
+    "readUrl": "https://oercommons.org/courseware/lesson/149493/overview",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNTYsInB1ciI6ImJsb2JfaWQifX0=--80c1d3ef5cdb13611fc4345aa978fba91c023df2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Warehousing_and_Inventory_Management_cover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/warehousing-and-inventory-management-first-edition"
   },
   {
     "id": "open-textbook-library-2154",
@@ -241,7 +271,10 @@
     "subject": "Business",
     "year": 2026,
     "edition": "First Edition",
-    "readUrl": "https://oercommons.org/courseware/lesson/149492/overview"
+    "readUrl": "https://oercommons.org/courseware/lesson/149492/overview",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNTEsInB1ciI6ImJsb2JfaWQifX0=--5ed19a1c981223fe099dde5de93e9525b4075db7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Introduction_to_Sourcing_cover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-sourcing-first-edition"
   },
   {
     "id": "open-textbook-library-2151",
@@ -263,7 +296,10 @@
     ],
     "subject": "Business",
     "year": 2026,
-    "readUrl": "https://manchester.pressbooks.pub/fashionproductdevelopment/"
+    "readUrl": "https://manchester.pressbooks.pub/fashionproductdevelopment/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI4OTYsInB1ciI6ImJsb2JfaWQifX0=--a707ea765aacbfbffe2189f410d3ddafb302cc0b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/FrONT-COVER-V2-1-1-768x768.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/fashion-product-development-foundations-processes-and-practice"
   },
   {
     "id": "open-textbook-library-2146",
@@ -287,7 +323,10 @@
     "subject": "Business",
     "year": 2026,
     "isbn13": "9788997934408",
-    "readUrl": "https://pressbooks.pub/healthcaredataanalytics/"
+    "readUrl": "https://pressbooks.pub/healthcaredataanalytics/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI2MTgsInB1ciI6ImJsb2JfaWQifX0=--6a879b240f827ff2444193226c3c1e65723eaa01/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/THTD-Front-Cover-683x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/transforming-healthcare-through-data"
   },
   {
     "id": "open-textbook-library-2145",
@@ -309,7 +348,10 @@
     "subject": "Computer Science",
     "year": 2026,
     "isbn13": "9781957983103",
-    "readUrl": "https://open.library.okstate.edu/datastructures/"
+    "readUrl": "https://open.library.okstate.edu/datastructures/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI1MTMsInB1ciI6ImJsb2JfaWQifX0=--81c27320021f628c6fa4d58dc0d0a6d09cef0dcd/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Data%20Structures%20Cover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/data-structures-algorithms-and-the-wisdom-to-know-the-difference"
   },
   {
     "id": "open-textbook-library-2136",
@@ -331,7 +373,10 @@
     ],
     "subject": "Humanities",
     "year": 2026,
-    "readUrl": "https://commons.libretexts.org/book/human-478445"
+    "readUrl": "https://commons.libretexts.org/book/human-478445",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI0NDgsInB1ciI6ImJsb2JfaWQifX0=--46b73c699662ad730aa19edb74f485f17f6d7140/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-10-21%20at%202.16.00%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/voices-of-resistance-gender-identity-and-power-in-womens-literature"
   },
   {
     "id": "open-textbook-library-2130",
@@ -353,7 +398,10 @@
     "subject": "Social Sciences",
     "year": 2023,
     "isbn13": "9781742723853",
-    "readUrl": "https://uq.pressbooks.pub/introduction-social-sciences/"
+    "readUrl": "https://uq.pressbooks.pub/introduction-social-sciences/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI0MDEsInB1ciI6ImJsb2JfaWQifX0=--abbf0049d3d3eb7bced3a201307fe5714e1433c9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/cover-683x1024.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-the-social-sciences"
   },
   {
     "id": "open-textbook-library-2121",
@@ -374,7 +422,10 @@
     ],
     "subject": "Student Success",
     "year": 2021,
-    "readUrl": "https://mhcc.pressbooks.pub/hd208/"
+    "readUrl": "https://mhcc.pressbooks.pub/hd208/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDIzNDYsInB1ciI6ImJsb2JfaWQifX0=--67bac0a6dcb94769537851ff970bfae667656748/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/hd208-683x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/career-life-planning-hd208"
   },
   {
     "id": "open-textbook-library-1208",
@@ -395,7 +446,10 @@
     ],
     "subject": "Medicine",
     "year": 2026,
-    "readUrl": "https://doi.org/10.31274/isudp.2026.260"
+    "readUrl": "https://doi.org/10.31274/isudp.2026.260",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE5MDEsInB1ciI6ImJsb2JfaWQifX0=--8699d6fe84d79576f1fb7e3e57638cd013b6b652/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/topics%20aqua.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/topics-in-aquatic-animal-health"
   },
   {
     "id": "open-textbook-library-2114",
@@ -416,7 +470,10 @@
     ],
     "subject": "Medicine",
     "year": 2025,
-    "readUrl": "https://pressbooks.openedmb.ca/athletictherapy/"
+    "readUrl": "https://pressbooks.openedmb.ca/athletictherapy/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE4MzYsInB1ciI6ImJsb2JfaWQifX0=--6ec5950e8348eb6bbe8bdbc2d2d44f3b1ef21e33/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UML_OER_6_athletictherapy-683x1024.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/athletic-therapy-skills-support-techniques"
   },
   {
     "id": "open-textbook-library-2112",
@@ -438,7 +495,10 @@
     ],
     "subject": "Political Science",
     "year": 2019,
-    "readUrl": "https://fhsu.pressbooks.pub/orientationpolisci/"
+    "readUrl": "https://fhsu.pressbooks.pub/orientationpolisci/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE2NTcsInB1ciI6ImJsb2JfaWQifX0=--61a77fbd7ff88f36385afe48cd92b1b489bf05db/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-09-14%20at%2010.46.43%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/politics-power-and-purpose-an-orientation-to-political-science"
   },
   {
     "id": "open-textbook-library-2111",
@@ -461,7 +521,10 @@
     "subject": "Linguistics",
     "year": 2026,
     "isbn13": "9783961105854",
-    "readUrl": "https://langsci-press.org/catalog/book/555"
+    "readUrl": "https://langsci-press.org/catalog/book/555",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE2NDcsInB1ciI6ImJsb2JfaWQifX0=--b14565a25482546e3989496cdd9be43d4353e656/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_555_501_coverImage_en_US.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/language-landscapes-the-esl-teachers-guide-to-how-english-works"
   },
   {
     "id": "open-textbook-library-2109",
@@ -484,7 +547,10 @@
     "subject": "Civil Engineering",
     "year": 2026,
     "isbn13": "9789465183169",
-    "readUrl": "https://doi.org/10.59490/mt.259"
+    "readUrl": "https://doi.org/10.59490/mt.259",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE1NzksInB1ciI6ImJsb2JfaWQifX0=--3176ca0bacc8ace7b8f8c13d5de8ce1f52ce7891/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_259_279_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/integrated-infrastructure-design-guide-methods-techniques-strategies-perspectives-featured-designs"
   },
   {
     "id": "open-textbook-library-2103",
@@ -507,7 +573,10 @@
     "subject": "Business",
     "year": 2026,
     "isbn13": "9798996140732",
-    "readUrl": "https://nyu.manifoldapp.org/projects/applied-business-analytics-for-marketing-decision-making"
+    "readUrl": "https://nyu.manifoldapp.org/projects/applied-business-analytics-for-marketing-decision-making",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA5MjAsInB1ciI6ImJsb2JfaWQifX0=--988f702308975ae5b4975f782f74096ae18eedad/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/image_processing20260728-1-mdls4d.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/applied-business-analytics-for-marketing-decision-making"
   },
   {
     "id": "open-textbook-library-2077",
@@ -529,7 +598,10 @@
     ],
     "subject": "Humanities",
     "year": 2025,
-    "readUrl": "https://lmu.pressbooks.pub/rhetoricalcommunities/"
+    "readUrl": "https://lmu.pressbooks.pub/rhetoricalcommunities/",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA1NjAsInB1ciI6ImJsb2JfaWQifX0=--87942fc4c4ed244a0220c40c9b4d880acca6960b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/RhetoricAl-Communities-900-x-1200-px-768x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/rhetorical-communities-understanding-language-power-and-communication-across-contexts"
   },
   {
     "id": "open-textbook-library-2065",
@@ -552,7 +624,10 @@
     "subject": "Mathematics",
     "year": 2026,
     "readUrl": "https://learnwithoutwalls.com/statistics-textbook.html",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NzcsInB1ciI6ImJsb2JfaWQifX0=--6287c7c7e66d3016bb53f42ad42506830e6fdb7c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-29%20at%2010.21.29%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/youre-smarter-than-you-think-statistics"
   },
   {
     "id": "open-textbook-library-2064",
@@ -575,7 +650,10 @@
     "subject": "Business",
     "year": 2026,
     "readUrl": "https://biz.libretexts.org/Courses/Aurora_University/Data_Analytics_with_Applications_in_Business",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NzIsInB1ciI6ImJsb2JfaWQifX0=--9dddcea1d77e41252a2cbd44156c1eb1c3db3614/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-29%20at%2010.06.32%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/data-analytics-with-applications-in-business"
   },
   {
     "id": "open-textbook-library-2063",
@@ -598,7 +676,10 @@
     "subject": "Business",
     "year": 2026,
     "readUrl": "https://biz.libretexts.org/Courses/Aurora_University/Principles_of_Financial_Management",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NjcsInB1ciI6ImJsb2JfaWQifX0=--da749710e11358b732930244564ea6bb48422993/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.53.28%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/principles-of-financial-management"
   },
   {
     "id": "open-textbook-library-2062",
@@ -621,7 +702,10 @@
     "subject": "Earth Sciences",
     "year": 2026,
     "readUrl": "https://human.libretexts.org/Courses/Aurora_University/Introduction_to_Environmental_Studies",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NjIsInB1ciI6ImJsb2JfaWQifX0=--4030958e12407f58fdac391af172b224628ab828/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.43.55%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-environmental-studies"
   },
   {
     "id": "open-textbook-library-2061",
@@ -644,7 +728,10 @@
     "subject": "Medicine",
     "year": 2026,
     "readUrl": "https://bio.libretexts.org/Courses/Aurora_University/Introduction_to_Animal_Science",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NTcsInB1ciI6ImJsb2JfaWQifX0=--421d5137fd43fe41bf4f4a53527803b198960855/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.36.39%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-animal-science"
   },
   {
     "id": "open-textbook-library-2058",
@@ -667,7 +754,10 @@
     "subject": "Engineering & Technology",
     "year": 2026,
     "readUrl": "https://github.com/kgdunn/pid-book",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NDEsInB1ciI6ImJsb2JfaWQifX0=--014909b769b592ff5df1b62b711ff8fdd83b0e46/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-27%20at%2010.49.00%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/process-improvement-using-data"
   },
   {
     "id": "open-textbook-library-2040",
@@ -692,7 +782,10 @@
     "year": 2020,
     "edition": "Version 1.0",
     "readUrl": "https://commons.libretexts.org/book/socialsci-42484",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDAxMzAsInB1ciI6ImJsb2JfaWQifX0=--5dae85aaa305723544fdeb4a78e4d0f6cca65d3c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-06-24%20at%203.12.49%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/observation-and-assessment-in-early-childhood-education-version-1-0"
   },
   {
     "id": "open-textbook-library-2033",
@@ -715,7 +808,10 @@
     "year": 2019,
     "isbn13": "9781550586657",
     "readUrl": "https://pressbooks.bccampus.ca/technicalwriting/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk1NDUsInB1ciI6ImJsb2JfaWQifX0=--1ba7e5fb369086d7a425cf0cdce12f21b4983749/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/TWE-Cover-2-350x456.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/technical-writing-essentials-introduction-to-professional-communications-in-the-technical-fields"
   },
   {
     "id": "open-textbook-library-2029",
@@ -739,7 +835,10 @@
     "subject": "Distance Education",
     "year": 2024,
     "readUrl": "https://openpress.sussex.ac.uk/fromlabtolaptop/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk1MjUsInB1ciI6ImJsb2JfaWQifX0=--35796421d309d479f04c6ff91a4bd88fb1bfb5c8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ALN-book-cover-from-lab-laptop-final-350x467.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/from-lab-to-laptop-case-studies-in-teaching-practical-courses-online"
   },
   {
     "id": "open-textbook-library-2025",
@@ -762,7 +861,10 @@
     "subject": "Languages",
     "year": 2026,
     "readUrl": "https://human.libretexts.org/Courses/Aurora_University/Ahora_Entendemos",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk0MzksInB1ciI6ImJsb2JfaWQifX0=--0e9893f9fbcc37dd3a8f384f0743b93532a52a81/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-05-24%20at%2010.48.18%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/ahora-entendemos"
   },
   {
     "id": "open-textbook-library-2023",
@@ -785,7 +887,10 @@
     "year": 2026,
     "isbn13": "9781946011398",
     "readUrl": "https://iopn.library.illinois.edu/books/windsor-downs/catalog/book/32",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk0MzQsInB1ciI6ImJsb2JfaWQifX0=--3a45817a50d16a255576f53584251cf34aa73371/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Epi_webbookcover.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/principles-of-epidemiology-a-primer"
   },
   {
     "id": "open-textbook-library-2021",
@@ -808,7 +913,10 @@
     "subject": "Library Science and Museum Studies",
     "year": 2026,
     "readUrl": "https://iro.uiowa.edu/esploro/outputs/textbook/9985146605602771",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNzAsInB1ciI6ImJsb2JfaWQifX0=--35c2804a494760aa01c398936e25d568aba1597d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/PUST-Cover-683x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/public-user-services-technology-a-primer-for-librarians"
   },
   {
     "id": "open-textbook-library-2019",
@@ -831,7 +939,10 @@
     "subject": "Business",
     "year": 2026,
     "readUrl": "https://pressbooks.openedmb.ca/management/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNTYsInB1ciI6ImJsb2JfaWQifX0=--f2cd9e3eea89e326d9faa12179f063b8644494cb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Management-texbook-cover_final-1-683x1024.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/management-financial-social-and-ecological-well-being"
   },
   {
     "id": "open-textbook-library-2018",
@@ -855,7 +966,10 @@
     "year": 2021,
     "edition": "V2",
     "readUrl": "https://saman2ccc.github.io/PythonForStat/Python_for_Introductory_Statistics_V2_published.html",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNTIsInB1ciI6ImJsb2JfaWQifX0=--cce9fdaccdcfce21237c4af73f8edc77d698edf0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-05-20%20at%2012.21.47%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/python-for-introductory-statistics"
   },
   {
     "id": "open-textbook-library-2002",
@@ -879,7 +993,10 @@
     "year": 2026,
     "isbn13": "9781959870227",
     "readUrl": "https://open.lib.umn.edu/orgdev/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzcyOTksInB1ciI6ImJsb2JfaWQifX0=--72477765635f18ea46f71a34bfc490a5446d048b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/5-768x994.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/becoming-a-change-facilitator"
   },
   {
     "id": "open-textbook-library-1999",
@@ -902,7 +1019,10 @@
     "subject": "Biology",
     "year": 2026,
     "readUrl": "https://paadopt.org/bookshelf/virology-lab-exercises-for-undergraduates/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzcyODQsInB1ciI6ImJsb2JfaWQifX0=--eb985b26e1b8c46168f3972971de2617487f67be/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-03-24%20at%203.25.17%E2%80%AFPM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/virology-lab-exercises-for-undergraduates"
   },
   {
     "id": "open-textbook-library-1985",
@@ -926,7 +1046,10 @@
     "year": 2025,
     "isbn13": "9781957068411",
     "readUrl": "https://www.wistechopen.org/textbook/foundations-of-early-childhood-education",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzY3MTQsInB1ciI6ImJsb2JfaWQifX0=--48e40e72882914a10c545c1de6a2e696401d38e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ECE-Foundations-Cover-768x994.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/foundations-of-early-childhood-education"
   },
   {
     "id": "open-textbook-library-1984",
@@ -950,7 +1073,10 @@
     "year": 2025,
     "isbn13": "9781957068435",
     "readUrl": "https://www.wistechopen.org/textbook/family-community-relationships",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzY3MDksInB1ciI6ImJsb2JfaWQifX0=--d7edc9e8fae59ad2ba3dcd10d747b9b2d1273715/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ECE-Family-Cover-768x994.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/family-community-relationships"
   },
   {
     "id": "open-textbook-library-1981",
@@ -973,7 +1099,10 @@
     "subject": "Languages",
     "year": 2026,
     "readUrl": "https://iro.uiowa.edu/esploro/outputs/textbook/9985133447502771",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYzMTUsInB1ciI6ImJsb2JfaWQifX0=--b8a67aaab2b5c37814f4bb0e648b491ca27670b5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-Semillas-2-768x993.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/semillas-elementary-spanish-ii-2"
   },
   {
     "id": "open-textbook-library-1980",
@@ -995,7 +1124,10 @@
     "subject": "Journalism, Media Studies & Communications",
     "year": 2026,
     "readUrl": "https://manifold.open.umn.edu/projects/mediaandpower",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyODEsInB1ciI6ImJsb2JfaWQifX0=--a3da1db4bde97a52782bcac5c24283c592e9b013/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/medium-2bdf9fb0678207faeae1c8f201519713.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/media-and-power"
   },
   {
     "id": "open-textbook-library-1979",
@@ -1017,7 +1149,10 @@
     "subject": "Engineering & Technology",
     "year": 2026,
     "readUrl": "https://books.open.tudelft.nl/home/catalog/book/247",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyNjUsInB1ciI6ImJsb2JfaWQifX0=--23c84b114dad9b941dd9997fed6b4dcb24f282a5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_247_266_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/engineering-signal-analysis-from-fourier-to-filtering-theory"
   },
   {
     "id": "open-textbook-library-1978",
@@ -1039,7 +1174,10 @@
     "subject": "Education",
     "year": 2026,
     "readUrl": "https://zenodo.org/records/18425284",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyNTMsInB1ciI6ImJsb2JfaWQifX0=--14b65ba8a6b9550b61fd1aa7ee01ffc406708297/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-02-20%20at%2010.21.58%E2%80%AFAM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-learn-it-all-educator-a-guidebook-for-training-brains-not-replacing-them"
   },
   {
     "id": "open-textbook-library-1887",
@@ -1063,7 +1201,10 @@
     "subject": "Business",
     "year": 2024,
     "readUrl": "https://uark.pressbooks.pub/explorandonegocios/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjY3MzksInB1ciI6ImJsb2JfaWQifX0=--e21026df8eb1794393d49203ce5e6a757706fa2f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Spanish-43303-Cover-with-border2-350x453.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/negocios-y-desarrollo-profesional-perspectivas-en-espanol"
   },
   {
     "id": "open-textbook-library-1964",
@@ -1086,7 +1227,10 @@
     "year": 2020,
     "edition": "Second Edition",
     "readUrl": "https://pressbooks.openedmb.ca/chemistryandtheenvironment/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYxOTYsInB1ciI6ImJsb2JfaWQifX0=--f471d314441ce115b226eb45e4c389101cdb721e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Chemistry-and-the-Environment_900x1200-768x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/chemistry-and-the-environment-a-chemistry-perspective-for-discussion-of-environmental-issues"
   },
   {
     "id": "open-textbook-library-1778",
@@ -1108,7 +1252,10 @@
     "subject": "Medicine",
     "year": 2025,
     "readUrl": "https://pressbooks.lib.vt.edu/micropharmimmuno/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQwMDMsInB1ciI6ImJsb2JfaWQifX0=--8904b3e159f628bcad8ffb9f9d9a642eb4c39627/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-Microbio-smol.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/microbiology-pharmacology-and-immunology-for-pre-clinical-students"
   },
   {
     "id": "open-textbook-library-1409",
@@ -1133,7 +1280,10 @@
     "year": 2025,
     "isbn13": "9781956390476",
     "readUrl": "https://pressbooks.palni.org/leveragingdatavisualizationtocommunicateeffectively/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI1ODIsInB1ciI6ImJsb2JfaWQifX0=--7a19525f1e342fe88d582e10f2b1eee47b64b6f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UPDATED-Leveraging-Data-Visualization-to-Communicate-Effectively-1-768x994.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/leveraging-data-visualization-to-communicate-effectively"
   },
   {
     "id": "open-textbook-library-1777",
@@ -1156,7 +1306,10 @@
     "subject": "Statistics",
     "year": 2025,
     "readUrl": "https://pressbooks.lib.vt.edu/significantstatistics",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQwMTIsInB1ciI6ImJsb2JfaWQifX0=--8eacd0fad657f44611eea33a562d4f101c4c7513/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-SignificantStatistics-smol.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/significant-statistics"
   },
   {
     "id": "open-textbook-library-1961",
@@ -1180,7 +1333,10 @@
     "year": 2025,
     "isbn13": "9789465181950",
     "readUrl": "https://books.open.tudelft.nl/home/catalog/book/240",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNjcsInB1ciI6ImJsb2JfaWQifX0=--ca5f51a06388812f1a982034a53280b4f370ec25/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_240_259_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/geometrische-optica-authors"
   },
   {
     "id": "open-textbook-library-1960",
@@ -1204,7 +1360,10 @@
     "year": 2025,
     "isbn13": "9789465181516",
     "readUrl": "https://books.open.tudelft.nl/home/catalog/book/234",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNjIsInB1ciI6ImJsb2JfaWQifX0=--060fe0e8db6adfc10b1e30a3a4f10fd967efd998/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_234_253_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/grasduinen-in-waterbouw"
   },
   {
     "id": "open-textbook-library-1958",
@@ -1227,7 +1386,10 @@
     "subject": "Biology",
     "year": 2019,
     "readUrl": "https://ecampusontario.pressbooks.pub/animalphysiology/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNTAsInB1ciI6ImJsb2JfaWQifX0=--e2d0e6063a6b5d57902b7c72b4d4c0421ac48d4c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/introductory-animal-physiology-textbook-front-cover-768x994.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introductory-animal-physiology"
   },
   {
     "id": "open-textbook-library-1956",
@@ -1250,7 +1412,10 @@
     "subject": "Higher Education",
     "year": 2025,
     "readUrl": "https://umsystem.pressbooks.pub/information/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyMjIsInB1ciI6ImJsb2JfaWQifX0=--16c376f8fd49e7c1e9d4abdf0f30797092b13561/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/RIL-Cover-2-768x994.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/research-and-the-information-landscape"
   },
   {
     "id": "open-textbook-library-1950",
@@ -1273,7 +1438,10 @@
     "subject": "Social Sciences",
     "year": 2025,
     "readUrl": "https://openoregon.pressbooks.pub/raceandcrime1e/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQxMzQsInB1ciI6ImJsb2JfaWQifX0=--bf2a857a10b3501b26b6a7e2d867f28b053f71b2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/OpenOregon_RaceCrimeInjustice-683x1024.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/race-crime-and-injustice"
   },
   {
     "id": "open-textbook-library-1948",
@@ -1296,7 +1464,10 @@
     "year": 2025,
     "isbn13": "9789465181646",
     "readUrl": "https://books.open.tudelft.nl/home/catalog/book/235",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMzYsInB1ciI6ImJsb2JfaWQifX0=--a41233fa54ce7244aed7ed65bf77837d6c8be10e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_235_254_coverImage_en_t.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/elements-of-airplane-performance"
   },
   {
     "id": "open-textbook-library-1947",
@@ -1318,7 +1489,10 @@
     "subject": "Medicine",
     "year": 2025,
     "readUrl": "https://paadopt.org/bookshelf/human-anatomy-and-physiology-laboratory-booklet/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMzEsInB1ciI6ImJsb2JfaWQifX0=--5c33e0a52662774cdc18c4a8bfb59ee567d1cd8e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Farrell_Cover-769x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/human-anatomy-and-physiology-laboratory-booklet"
   },
   {
     "id": "open-textbook-library-1946",
@@ -1341,7 +1515,10 @@
     "subject": "Biology",
     "year": 2025,
     "readUrl": "https://paadopt.org/bookshelf/general-biology-laboratory-booklet/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMjYsInB1ciI6ImJsb2JfaWQifX0=--2693dac197ffc5edac298e2ade77aca975ae2632/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Farrell_Cover2-769x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/general-biology-laboratory-booklet"
   },
   {
     "id": "open-textbook-library-1906",
@@ -1365,7 +1542,10 @@
     "year": 2020,
     "edition": "V. 1",
     "readUrl": "https://socialsci.libretexts.org/Bookshelves/Early_Childhood_Education/The_Role_of_Equity_and_Diversity_in_Early_Childhood_Education_(Esquivel_Elam_Paris_and_Tafoya)",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzE0OTAsInB1ciI6ImJsb2JfaWQifX0=--072fc722ae6252a87d0a90cddf8573f55e4627f7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screen%20Shot%202025-10-01%20at%2010.46.50%20AM.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-role-of-equity-and-diversity-in-early-childhood-education-v-1"
   },
   {
     "id": "open-textbook-library-1903",
@@ -1387,7 +1567,10 @@
     "subject": "Humanities",
     "year": 2025,
     "readUrl": "https://paadopt.org/bookshelf/alternatives-to-agonism/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEzNjksInB1ciI6ImJsb2JfaWQifX0=--e972f79f071f247cbcd3fabb61dd43ae2d03089c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Fennelly_Cover-769x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/alternatives-to-agonism-ethical-approaches-to-argument-in-the-composition-classroom"
   },
   {
     "id": "open-textbook-library-1902",
@@ -1410,7 +1593,10 @@
     "subject": "Criminal Law",
     "year": 2025,
     "readUrl": "https://open.oregonstate.education/rightsoftheaccused/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEzNjIsInB1ciI6ImJsb2JfaWQifX0=--fe8d7bc853ff256afc054c0c4836df7ba3184a8f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/OER-Textbook-Cover-Template-Digital-rights-of-the-accused-350x453.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/rights-of-the-accused"
   },
   {
     "id": "open-textbook-library-1679",
@@ -1434,7 +1620,10 @@
     "subject": "Business",
     "year": 2025,
     "readUrl": "https://pressbooks.palni.org/gatewaytobusinessanalytics/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5NzMsInB1ciI6ImJsb2JfaWQifX0=--93181cd34d49eff01f911ebe713685044860259e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Gateway-to-Business-Analytics-mockup-6-x-9-350x525.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/gateway-to-business-analytics-with-microsoft-excel"
   },
   {
     "id": "open-textbook-library-1404",
@@ -1457,7 +1646,10 @@
     "year": 2025,
     "edition": "2nd ed.",
     "readUrl": "https://pressbooks.palni.org/publicspeakinganddemocraticparticipation/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwNDEsInB1ciI6ImJsb2JfaWQifX0=--8318ceaab5d8a3708d890b0bea16e0c8bf60d251/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Public-Speaking-and-Democratic-Participation-mockup-6-x-9-1-350x525.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/public-speaking-and-democratic-participation-speech-deliberation-and-analysis-in-the-civic-realm-2nd-ed"
   },
   {
     "id": "open-textbook-library-1406",
@@ -1479,7 +1671,10 @@
     "subject": "Political Science",
     "year": 2025,
     "readUrl": "https://pressbooks.palni.org/theexcitingdynamicsofstateandlocalgovernment/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwMjgsInB1ciI6ImJsb2JfaWQifX0=--938ef33f16f85f0d61c6ce671d0c214d3561510c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Exciting-Dynamics-of-State-and-Local-Government-mockup-6-x-9-350x525.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-exciting-dynamics-of-state-and-local-government"
   },
   {
     "id": "open-textbook-library-1407",
@@ -1502,7 +1697,10 @@
     "subject": "Languages",
     "year": 2025,
     "readUrl": "https://pressbooks.palni.org/culturaycivilizaciondelospaiseshispanos/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwMTIsInB1ciI6ImJsb2JfaWQifX0=--fb308bc003b135a6f675f5e5b7aac606d36b761b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cultura-y-Civilizacion-de-los-Paises-Hispanos-mockup-6-x-9-350x525.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/culturas-y-civilizaciones-de-los-paises-hispanos-cultures-and-civilizations-of-the-hispanic-countries"
   },
   {
     "id": "open-textbook-library-1410",
@@ -1525,7 +1723,10 @@
     "subject": "Curriculum & Instruction",
     "year": 2025,
     "readUrl": "https://pressbooks.palni.org/curriculumdevelopmentforchristianministry/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5ODMsInB1ciI6ImJsb2JfaWQifX0=--753cdd3adfadf521fdbc2c088d2e011e11112111/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Curriculum-Development-for-Christian-Ministry-mockup-6-x-9-350x525.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/curriculum-development-for-christian-ministry"
   },
   {
     "id": "open-textbook-library-1408",
@@ -1547,7 +1748,10 @@
     "subject": "Biology",
     "year": 2025,
     "readUrl": "https://pressbooks.palni.org/comparativevertebrateandhumananatomy/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI3MjUsInB1ciI6ImJsb2JfaWQifX0=--0bea39d6722950c9bea2d87fbb82aeeb7f8409cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UPDATED-Comparative-Vertebrate-and-Human-Anatomy-768x994.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/comparative-vertebrate-and-human-anatomy-ecology-evolution-and-function"
   },
   {
     "id": "open-textbook-library-1897",
@@ -1570,7 +1774,10 @@
     "subject": "Education",
     "year": 2021,
     "readUrl": "https://bookdown.org/nathalieyuen/understanding-the-whole-child/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5NzksInB1ciI6ImJsb2JfaWQifX0=--b3db7611f368f7e27ec2a338fd74f041e20063af/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/utwc.jpg?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/understanding-the-whole-child-prenatal-development-through-adolescence"
   },
   {
     "id": "open-textbook-library-1893",
@@ -1593,7 +1800,10 @@
     "subject": "Languages",
     "year": 2025,
     "readUrl": "https://paadopt.org/bookshelf/mi-voz-mi-historia-espanol-para-estudiantes-de-herencia/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA1MzIsInB1ciI6ImJsb2JfaWQifX0=--2092c404948dfd7676a3b42ce0ee4270358f14a6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Moctezuma_Cover-769x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/mi-voz-mi-historia-espanol-para-estudiantes-de-herencia"
   },
   {
     "id": "open-textbook-library-1892",
@@ -1616,6 +1826,9 @@
     "subject": "Journalism, Media Studies & Communications",
     "year": 2025,
     "readUrl": "https://paadopt.org/bookshelf/making-meaning-with-and-through-writing-an-approach-to-research-writing/",
-    "readFormat": "html"
+    "readFormat": "html",
+    "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA1MjYsInB1ciI6ImJsb2JfaWQifX0=--3606ac6ed1c10e47b2e88a1082ca0ae1d53565f9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Sancak-Marusa_Cover-769x1024.png?disposition=inline",
+    "coverType": "source-image-link",
+    "coverSourceUrl": "https://open.umn.edu/opentextbooks/textbooks/making-meaning-with-through-writing-an-approach-to-research-writing"
   }
 ]

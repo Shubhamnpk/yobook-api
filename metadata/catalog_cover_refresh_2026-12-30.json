@@ -1,0 +1,1747 @@
+{
+  "baseCommit": "f6c9f2555a87582220924c6e22bc168147ddbf45",
+  "activeBooks": 12918,
+  "changedBooks": 277,
+  "generatedCatalogCovers": 206,
+  "linkedOfficialOTLCovers": 71,
+  "notes": [
+    "Original artwork is an external catalog link. No publisher artwork or PDF is rehosted.",
+    "Generated metadata covers are original catalog illustrations, visibly labeled. All prior real cover URLs, nested paper thumbnails, audio icons and research records remain unchanged.",
+    "Four held raw exam records and six test-like BCcampus default covers intentionally untouched."
+  ],
+  "records": [
+    {
+      "id": "bccampus-tokyocovergirls",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-tokyocovergirls-bd714974.jpg"
+    },
+    {
+      "id": "bccampus-pressbooksprintguide",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-pressbooksprintguide-1374341e.jpg"
+    },
+    {
+      "id": "bccampus-algebratest",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-algebratest-484dc006.jpg"
+    },
+    {
+      "id": "bccampus-bccampuspressbook",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-bccampuspressbook-a7988989.jpg"
+    },
+    {
+      "id": "bccampus-harps",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-harps-67ec4712.jpg"
+    },
+    {
+      "id": "bccampus-pbupdatejuly5",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-pbupdatejuly5-a7eeecc7.jpg"
+    },
+    {
+      "id": "bccampus-digitalliteracychallenge",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-digitalliteracychallenge-d489e7c4.jpg"
+    },
+    {
+      "id": "bccampus-safercampusesstudents",
+      "reason": "generic Pressbooks placeholder",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/bccampus-safercampusesstudents-20d79be2.jpg"
+    },
+    {
+      "id": "nhpc-licensing-fdfc539eada7",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-fdfc539eada7-eaf6b186.jpg"
+    },
+    {
+      "id": "nhpc-licensing-35e5c57467de",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-35e5c57467de-bc3f242c.jpg"
+    },
+    {
+      "id": "nhpc-licensing-8c9b1957be4d",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-8c9b1957be4d-20c0575a.jpg"
+    },
+    {
+      "id": "nhpc-licensing-6a35523d7df4",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-6a35523d7df4-5bfd59ee.jpg"
+    },
+    {
+      "id": "nhpc-licensing-bd70f710aee0",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-bd70f710aee0-58e36218.jpg"
+    },
+    {
+      "id": "nhpc-licensing-1b26b3fb94ba",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-1b26b3fb94ba-40dd8e6c.jpg"
+    },
+    {
+      "id": "nhpc-licensing-877310a03d52",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-877310a03d52-a6196772.jpg"
+    },
+    {
+      "id": "nhpc-licensing-f691e0914d6d",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-f691e0914d6d-6f040688.jpg"
+    },
+    {
+      "id": "nhpc-licensing-5f435487e234",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-5f435487e234-7270714e.jpg"
+    },
+    {
+      "id": "nhpc-licensing-cf38cb52322a",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-cf38cb52322a-dbe45c48.jpg"
+    },
+    {
+      "id": "nhpc-licensing-43497cc6fa7b",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-43497cc6fa7b-77409a21.jpg"
+    },
+    {
+      "id": "nhpc-licensing-7bb8de8215b2",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-7bb8de8215b2-f78fc0a3.jpg"
+    },
+    {
+      "id": "nhpc-licensing-a2c9fc41390f",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-a2c9fc41390f-c61ef04f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-04d290038558",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-04d290038558-78ad1374.jpg"
+    },
+    {
+      "id": "nhpc-licensing-a6e95b0578a7",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-a6e95b0578a7-b9784919.jpg"
+    },
+    {
+      "id": "nhpc-licensing-d52221eea778",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-d52221eea778-ab8912e6.jpg"
+    },
+    {
+      "id": "nhpc-licensing-4dbc1a533037",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-4dbc1a533037-4a508fd3.jpg"
+    },
+    {
+      "id": "nhpc-licensing-77ff82cfb75d",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-77ff82cfb75d-ad486ffe.jpg"
+    },
+    {
+      "id": "nhpc-licensing-a703334e565c",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-a703334e565c-7069bd64.jpg"
+    },
+    {
+      "id": "nhpc-licensing-b55c460ab767",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-b55c460ab767-edd3582f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-6ae79f216b1e",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-6ae79f216b1e-d7c53422.jpg"
+    },
+    {
+      "id": "nhpc-licensing-a8e434a98ca0",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-a8e434a98ca0-b3cf7c2b.jpg"
+    },
+    {
+      "id": "nhpc-licensing-e27183b381f7",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-e27183b381f7-f4478743.jpg"
+    },
+    {
+      "id": "nhpc-licensing-b58f4735b8e0",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-b58f4735b8e0-b3632d1a.jpg"
+    },
+    {
+      "id": "nhpc-licensing-7a7723217e07",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-7a7723217e07-082334e3.jpg"
+    },
+    {
+      "id": "nhpc-licensing-4c1a79b470d0",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-4c1a79b470d0-201ac7d6.jpg"
+    },
+    {
+      "id": "nhpc-licensing-b841a864ab10",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-b841a864ab10-20e192ec.jpg"
+    },
+    {
+      "id": "nhpc-licensing-77e072ed08b6",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-77e072ed08b6-7b6861ac.jpg"
+    },
+    {
+      "id": "nhpc-licensing-8b664b16537c",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-8b664b16537c-71be0082.jpg"
+    },
+    {
+      "id": "nhpc-licensing-84a822d8510e",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-84a822d8510e-f268df80.jpg"
+    },
+    {
+      "id": "nhpc-licensing-6f7bc2d2422d",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-6f7bc2d2422d-555e4825.jpg"
+    },
+    {
+      "id": "nhpc-licensing-19e6f428ff4e",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-19e6f428ff4e-a3a89683.jpg"
+    },
+    {
+      "id": "nhpc-licensing-194c88f571bc",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-194c88f571bc-c38bf69d.jpg"
+    },
+    {
+      "id": "nhpc-licensing-686ff1daf26e",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-686ff1daf26e-7a3f106f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-1b4c584303c3",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-1b4c584303c3-20c5feba.jpg"
+    },
+    {
+      "id": "nhpc-licensing-2c7834596bd9",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-2c7834596bd9-4abc0641.jpg"
+    },
+    {
+      "id": "nhpc-licensing-d7f436fc3d62",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-d7f436fc3d62-7a76e664.jpg"
+    },
+    {
+      "id": "nhpc-licensing-ddecdaec0f75",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-ddecdaec0f75-90e6b8b6.jpg"
+    },
+    {
+      "id": "nhpc-licensing-d82a5870afda",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-d82a5870afda-1d5b3b97.jpg"
+    },
+    {
+      "id": "nhpc-licensing-2dbeabaf1de5",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-2dbeabaf1de5-45180d5f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-220d74a837eb",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-220d74a837eb-b4a35872.jpg"
+    },
+    {
+      "id": "nhpc-licensing-62789a5f9446",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-62789a5f9446-e2e19034.jpg"
+    },
+    {
+      "id": "nhpc-licensing-fc97701febc6",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-fc97701febc6-387d911d.jpg"
+    },
+    {
+      "id": "nhpc-licensing-f727078c2091",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-f727078c2091-51b86da9.jpg"
+    },
+    {
+      "id": "nhpc-licensing-5120abc04984",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-5120abc04984-01806cdb.jpg"
+    },
+    {
+      "id": "nhpc-licensing-f5784e8a772b",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-f5784e8a772b-5c0ff56f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-b4eae9754277",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-b4eae9754277-8af544c8.jpg"
+    },
+    {
+      "id": "nhpc-licensing-f5139f4decaf",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-f5139f4decaf-254b53f0.jpg"
+    },
+    {
+      "id": "nhpc-licensing-05b9f22cffaa",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-05b9f22cffaa-f2ee3d06.jpg"
+    },
+    {
+      "id": "nhpc-licensing-9ef484b6fa05",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-9ef484b6fa05-d3b67c8e.jpg"
+    },
+    {
+      "id": "nhpc-licensing-4fe68d4943cc",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-4fe68d4943cc-da1ba365.jpg"
+    },
+    {
+      "id": "nhpc-licensing-3d034fe09545",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-3d034fe09545-c7c0a5e9.jpg"
+    },
+    {
+      "id": "nhpc-licensing-c9de0dd7eb96",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-c9de0dd7eb96-0a36025f.jpg"
+    },
+    {
+      "id": "nhpc-licensing-5f68820ba01f",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-5f68820ba01f-74046a16.jpg"
+    },
+    {
+      "id": "nhpc-licensing-65a312c7b9b8",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nhpc-licensing-65a312c7b9b8-d86e9ad4.jpg"
+    },
+    {
+      "id": "npc-licensing-4bd525bd3fa5",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/npc-licensing-4bd525bd3fa5-5e2fa9cc.jpg"
+    },
+    {
+      "id": "npc-licensing-fafce43126a6",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/npc-licensing-fafce43126a6-76514f0a.jpg"
+    },
+    {
+      "id": "nnc-licensing-84767d7f0371",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nnc-licensing-84767d7f0371-b3ad74cc.jpg"
+    },
+    {
+      "id": "nnc-licensing-12cb971893a4",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nnc-licensing-12cb971893a4-b744ef50.jpg"
+    },
+    {
+      "id": "nnc-licensing-77c464b0d7ca",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nnc-licensing-77c464b0d7ca-b43deb94.jpg"
+    },
+    {
+      "id": "nnc-licensing-363ce8ae762d",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nnc-licensing-363ce8ae762d-0f5457b7.jpg"
+    },
+    {
+      "id": "nnc-licensing-98fec343944c",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nnc-licensing-98fec343944c-d8de023f.jpg"
+    },
+    {
+      "id": "cdc-official-678",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-678-4c2da904.jpg"
+    },
+    {
+      "id": "cdc-official-646",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-646-84cca169.jpg"
+    },
+    {
+      "id": "cdc-official-647",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-647-75236428.jpg"
+    },
+    {
+      "id": "cdc-official-608",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-608-fac13c06.jpg"
+    },
+    {
+      "id": "cdc-official-677",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-677-4ae593ee.jpg"
+    },
+    {
+      "id": "cdc-official-671",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-671-df05a719.jpg"
+    },
+    {
+      "id": "cdc-official-676",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-676-54cce0b6.jpg"
+    },
+    {
+      "id": "cdc-official-675",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-675-71b9be82.jpg"
+    },
+    {
+      "id": "cdc-official-674",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-674-f48e3e09.jpg"
+    },
+    {
+      "id": "cdc-official-673",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-673-bd52e970.jpg"
+    },
+    {
+      "id": "cdc-library-teachers-guide-r10004",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-library-teachers-guide-r10004-b7ce6c16.jpg"
+    },
+    {
+      "id": "cdc-library-teachers-guide-r10005",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-library-teachers-guide-r10005-1d64d4ee.jpg"
+    },
+    {
+      "id": "cehrd-education-889",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-889-1294023a.jpg"
+    },
+    {
+      "id": "cehrd-education-890",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-890-c165bd61.jpg"
+    },
+    {
+      "id": "cehrd-education-891",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-891-d7c77bcf.jpg"
+    },
+    {
+      "id": "cehrd-education-892",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-892-addf6e8f.jpg"
+    },
+    {
+      "id": "cehrd-education-879",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-879-a0e72d9f.jpg"
+    },
+    {
+      "id": "cehrd-education-880",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-880-a1feda8f.jpg"
+    },
+    {
+      "id": "cehrd-education-881",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-881-7bd29853.jpg"
+    },
+    {
+      "id": "cehrd-education-882",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-882-8061f143.jpg"
+    },
+    {
+      "id": "cehrd-education-883",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-883-68a86608.jpg"
+    },
+    {
+      "id": "cehrd-education-884",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-884-e3c3ee82.jpg"
+    },
+    {
+      "id": "cehrd-education-885",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-885-cfa6fc7b.jpg"
+    },
+    {
+      "id": "cehrd-education-886",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-886-03a8b458.jpg"
+    },
+    {
+      "id": "cehrd-education-887",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-887-77e977da.jpg"
+    },
+    {
+      "id": "cehrd-education-888",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-888-17aa8057.jpg"
+    },
+    {
+      "id": "cehrd-education-1061",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-1061-33c8e73c.jpg"
+    },
+    {
+      "id": "cehrd-education-1171",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-1171-a880bd10.jpg"
+    },
+    {
+      "id": "cehrd-education-1211",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cehrd-education-1211-0cd57bfc.jpg"
+    },
+    {
+      "id": "neb-official-232",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/neb-official-232-7c8b5fcb.jpg"
+    },
+    {
+      "id": "neb-official-233",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/neb-official-233-94bff7a0.jpg"
+    },
+    {
+      "id": "neb-official-234",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/neb-official-234-41c77741.jpg"
+    },
+    {
+      "id": "cdc-grade-10-model-questions-2083",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-grade-10-model-questions-2083-cb452967.jpg"
+    },
+    {
+      "id": "cdc-grade-9-model-questions-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-grade-9-model-questions-2082-4919afc4.jpg"
+    },
+    {
+      "id": "cdc-official-484",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-484-fa342a52.jpg"
+    },
+    {
+      "id": "cdc-official-576",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-576-4c5c4f8e.jpg"
+    },
+    {
+      "id": "cdc-official-577",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-577-17bf567f.jpg"
+    },
+    {
+      "id": "cdc-official-581",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-581-dda11b5e.jpg"
+    },
+    {
+      "id": "cdc-official-485",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-485-6b424aaa.jpg"
+    },
+    {
+      "id": "cdc-official-481",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-481-86695755.jpg"
+    },
+    {
+      "id": "cdc-official-483",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-483-9aaef091.jpg"
+    },
+    {
+      "id": "cdc-official-583",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-583-925aa805.jpg"
+    },
+    {
+      "id": "cdc-official-582",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-582-6988999c.jpg"
+    },
+    {
+      "id": "cdc-official-584",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-584-0d9b081b.jpg"
+    },
+    {
+      "id": "cdc-official-482",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-482-d1b4f4e0.jpg"
+    },
+    {
+      "id": "cdc-official-567",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-567-f6532594.jpg"
+    },
+    {
+      "id": "cdc-official-486",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-486-4c95c54d.jpg"
+    },
+    {
+      "id": "cdc-official-480",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-480-680b4e5f.jpg"
+    },
+    {
+      "id": "cdc-official-596",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-596-e9a2ee75.jpg"
+    },
+    {
+      "id": "cdc-official-590",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-590-c6140789.jpg"
+    },
+    {
+      "id": "cdc-official-592",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-592-784a9f63.jpg"
+    },
+    {
+      "id": "cdc-official-591",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-591-ebee38e8.jpg"
+    },
+    {
+      "id": "cdc-official-493",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-493-51134d86.jpg"
+    },
+    {
+      "id": "cdc-official-457",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-457-db620fd6.jpg"
+    },
+    {
+      "id": "cdc-official-568",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-568-52928cc9.jpg"
+    },
+    {
+      "id": "cdc-official-456",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-456-a85f7eba.jpg"
+    },
+    {
+      "id": "cdc-official-597",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-597-97359ae7.jpg"
+    },
+    {
+      "id": "cdc-official-569",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-569-27a5f277.jpg"
+    },
+    {
+      "id": "cdc-official-656",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-656-f064c986.jpg"
+    },
+    {
+      "id": "cdc-official-497",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-497-85bef3c6.jpg"
+    },
+    {
+      "id": "cdc-official-494",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-494-e19304be.jpg"
+    },
+    {
+      "id": "cdc-official-496",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-496-aebef9ab.jpg"
+    },
+    {
+      "id": "cdc-official-604",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-604-a66ada74.jpg"
+    },
+    {
+      "id": "cdc-official-603",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-603-c2840108.jpg"
+    },
+    {
+      "id": "cdc-official-605",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-605-a79ecfe5.jpg"
+    },
+    {
+      "id": "cdc-official-691",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-691-c4977932.jpg"
+    },
+    {
+      "id": "cdc-official-117",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-117-43c6c551.jpg"
+    },
+    {
+      "id": "cdc-official-116",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-116-24fc0ce6.jpg"
+    },
+    {
+      "id": "cdc-official-574",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-574-8a98b259.jpg"
+    },
+    {
+      "id": "cdc-official-587",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-587-1c66383c.jpg"
+    },
+    {
+      "id": "cdc-official-688",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-688-c17be0f1.jpg"
+    },
+    {
+      "id": "cdc-official-61",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-61-17ee325d.jpg"
+    },
+    {
+      "id": "cdc-official-585",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-585-de4f3bcf.jpg"
+    },
+    {
+      "id": "cdc-official-495",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-495-071ce20f.jpg"
+    },
+    {
+      "id": "cdc-official-463",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-463-59883c9a.jpg"
+    },
+    {
+      "id": "cdc-official-462",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-462-0c2771d9.jpg"
+    },
+    {
+      "id": "cdc-official-461",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-461-0511c6af.jpg"
+    },
+    {
+      "id": "cdc-official-459",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-459-2e9e77e5.jpg"
+    },
+    {
+      "id": "cdc-official-458",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-458-af5b9e4e.jpg"
+    },
+    {
+      "id": "cdc-official-460",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-460-f69a378e.jpg"
+    },
+    {
+      "id": "cdc-official-455",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-455-64b42f0d.jpg"
+    },
+    {
+      "id": "cdc-official-453",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-453-d0f2988d.jpg"
+    },
+    {
+      "id": "cdc-official-454",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/cdc-official-454-4d8cd70a.jpg"
+    },
+    {
+      "id": "ctevt-ha-year-2-nirmalr-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ctevt-ha-year-2-nirmalr-past-papers-b00320ae.jpg"
+    },
+    {
+      "id": "ctevt-ha-year-3-nirmalr-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ctevt-ha-year-3-nirmalr-past-papers-332e8894.jpg"
+    },
+    {
+      "id": "ctevt-nursing-year-1-scan-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ctevt-nursing-year-1-scan-papers-5fd5489a.jpg"
+    },
+    {
+      "id": "ctevt-nursing-year-3-scan-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ctevt-nursing-year-3-scan-papers-bdb13cf3.jpg"
+    },
+    {
+      "id": "ctevt-health-sciences-year-1-scan-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ctevt-health-sciences-year-1-scan-papers-7848ac64.jpg"
+    },
+    {
+      "id": "tu-iom-nursing-year-2-scan-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/tu-iom-nursing-year-2-scan-papers-29058306.jpg"
+    },
+    {
+      "id": "fwu-bbs-entrance-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/fwu-bbs-entrance-past-papers-fbb937aa.jpg"
+    },
+    {
+      "id": "mucl-ba-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-ba-question-papers-2081-34e9949b.jpg"
+    },
+    {
+      "id": "mucl-bba-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bba-question-papers-2081-1ce9942a.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2081-5d2d547f.jpg"
+    },
+    {
+      "id": "mucl-be-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-be-question-papers-2081-08eed326.jpg"
+    },
+    {
+      "id": "mucl-bed-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bed-question-papers-2081-ca8a7997.jpg"
+    },
+    {
+      "id": "mucl-bed-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bed-question-papers-2082-54072de8.jpg"
+    },
+    {
+      "id": "mucl-bsc-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bsc-question-papers-2081-a3357968.jpg"
+    },
+    {
+      "id": "mucl-bsc-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bsc-question-papers-2082-0480e8ee.jpg"
+    },
+    {
+      "id": "mucl-ma-question-papers-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-ma-question-papers-2081-c9553816.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2018-ad",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2018-ad-4cb21b30.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2019-ad",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2019-ad-df44fc8e.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2020-ad",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2020-ad-f8e537a4.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2073",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2073-1d3f5d70.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2079",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2079-d75291df.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2080",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2080-7a3b0f41.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2076",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2076-5266222c.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2075",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2075-41aa6b5a.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2078",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2078-10ed4251.jpg"
+    },
+    {
+      "id": "mucl-ballb-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-ballb-question-papers-2082-95a72c7c.jpg"
+    },
+    {
+      "id": "mucl-ballb-question-papers-2083",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-ballb-question-papers-2083-09c63e89.jpg"
+    },
+    {
+      "id": "mucl-bbs-question-papers-2083",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bbs-question-papers-2083-4e97ca3e.jpg"
+    },
+    {
+      "id": "mucl-bllb-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-bllb-question-papers-2082-a570d2de.jpg"
+    },
+    {
+      "id": "mucl-ma-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-ma-question-papers-2082-5d59a694.jpg"
+    },
+    {
+      "id": "mucl-mbs-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-mbs-question-papers-2082-0e99cf4a.jpg"
+    },
+    {
+      "id": "mucl-med-question-papers-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mucl-med-question-papers-2082-a39c9033.jpg"
+    },
+    {
+      "id": "psc-official-past-2063",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/psc-official-past-2063-0da4a00b.jpg"
+    },
+    {
+      "id": "psc-official-past-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/psc-official-past-2081-e496954c.jpg"
+    },
+    {
+      "id": "vishwapremi-neb-g12-past-2079",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2079-63cde3b4.jpg"
+    },
+    {
+      "id": "vishwapremi-neb-g12-past-2080",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2080-4112f37d.jpg"
+    },
+    {
+      "id": "vishwapremi-neb-g12-past-2081",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2081-2db50e28.jpg"
+    },
+    {
+      "id": "vishwapremi-neb-g12-past-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2082-a25fca58.jpg"
+    },
+    {
+      "id": "vishwapremi-neb-g12-past-2083",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/vishwapremi-neb-g12-past-2083-ccc44d03.jpg"
+    },
+    {
+      "id": "psc-official-past-2079",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/psc-official-past-2079-05752fc5.jpg"
+    },
+    {
+      "id": "npc-official-model-questions",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/npc-official-model-questions-b01230e6.jpg"
+    },
+    {
+      "id": "nwa-pokhara-bba-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nwa-pokhara-bba-past-papers-1ac702ab.jpg"
+    },
+    {
+      "id": "nwa-pokhara-bhm-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nwa-pokhara-bhm-past-papers-87bd000c.jpg"
+    },
+    {
+      "id": "open-textbook-library-2169",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1ODcsInB1ciI6ImJsb2JfaWQifX0=--f3bbcf9e3a822bb6e9615fa20183ec94ffe0f899/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/intro-Welding-768x995.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-welding"
+    },
+    {
+      "id": "open-textbook-library-2168",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1NzcsInB1ciI6ImJsb2JfaWQifX0=--405a83d39748b4eef2004c5ea5aeb3ccb5e9ec6a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-12-15%20at%2011.21.03%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/evolucion-a-la-vista-algoritmos-geneticos-en-un-laboratorio-interactivo-1-1"
+    },
+    {
+      "id": "open-textbook-library-2167",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM1NzEsInB1ciI6ImJsb2JfaWQifX0=--6193c5f07f7aad057ae8b76d3744f8e6274b6c57/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Your-Voice-Matters-5.5-x-8.33-in-677x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/your-voice-matters-first-year-writing-and-social-justice"
+    },
+    {
+      "id": "open-textbook-library-2164",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MzIsInB1ciI6ImJsb2JfaWQifX0=--234419615b26c3d8d5263116c904bff387584247/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Bach_USF_finale-705x1024.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/human-physiology"
+    },
+    {
+      "id": "open-textbook-library-2162",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MjIsInB1ciI6ImJsb2JfaWQifX0=--008896f56004e68e7c6f0d77fd70e1670b1af86d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/COUVERTURE-EN-683x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-cost-benefit-analysistheoretical-foundations-and-rules-of-practice"
+    },
+    {
+      "id": "open-textbook-library-2161",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDM0MTcsInB1ciI6ImJsb2JfaWQifX0=--b78c245c0bc0ed72dbc80ed5bbe416ccc4a5f87f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_273_295_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/classical-mechanics-special-relativity-for-starters"
+    },
+    {
+      "id": "open-textbook-library-2158",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNzEsInB1ciI6ImJsb2JfaWQifX0=--d2c2631995fbb3bd7975e07aa3394d368187873e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ManualNeurodivergentes.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/manual-para-estudiantes-neurodivergentes-estrategias-y-herramientas-para-la-educacion-superior"
+    },
+    {
+      "id": "open-textbook-library-2157",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNjYsInB1ciI6ImJsb2JfaWQifX0=--38911e26b0a8307add00b61dffcddcbf323cf54a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/E-Logistics_and_Procurement_Management_cover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/e-logistics-and-procurement-management"
+    },
+    {
+      "id": "open-textbook-library-2156",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNjEsInB1ciI6ImJsb2JfaWQifX0=--6d2e385556a1c63c3b9855a67263c95b35abb616/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/International_Purchasing_and_Supply_Management_cover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/international-purchasing-and-supply-management-first-edition"
+    },
+    {
+      "id": "open-textbook-library-2155",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNTYsInB1ciI6ImJsb2JfaWQifX0=--80c1d3ef5cdb13611fc4345aa978fba91c023df2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Warehousing_and_Inventory_Management_cover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/warehousing-and-inventory-management-first-edition"
+    },
+    {
+      "id": "open-textbook-library-2154",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDMxNTEsInB1ciI6ImJsb2JfaWQifX0=--5ed19a1c981223fe099dde5de93e9525b4075db7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Introduction_to_Sourcing_cover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-sourcing-first-edition"
+    },
+    {
+      "id": "open-textbook-library-2151",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI4OTYsInB1ciI6ImJsb2JfaWQifX0=--a707ea765aacbfbffe2189f410d3ddafb302cc0b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/FrONT-COVER-V2-1-1-768x768.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/fashion-product-development-foundations-processes-and-practice"
+    },
+    {
+      "id": "open-textbook-library-2146",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI2MTgsInB1ciI6ImJsb2JfaWQifX0=--6a879b240f827ff2444193226c3c1e65723eaa01/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/THTD-Front-Cover-683x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/transforming-healthcare-through-data"
+    },
+    {
+      "id": "open-textbook-library-2145",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI1MTMsInB1ciI6ImJsb2JfaWQifX0=--81c27320021f628c6fa4d58dc0d0a6d09cef0dcd/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Data%20Structures%20Cover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/data-structures-algorithms-and-the-wisdom-to-know-the-difference"
+    },
+    {
+      "id": "open-textbook-library-2136",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI0NDgsInB1ciI6ImJsb2JfaWQifX0=--46b73c699662ad730aa19edb74f485f17f6d7140/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-10-21%20at%202.16.00%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/voices-of-resistance-gender-identity-and-power-in-womens-literature"
+    },
+    {
+      "id": "open-textbook-library-2130",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI0MDEsInB1ciI6ImJsb2JfaWQifX0=--abbf0049d3d3eb7bced3a201307fe5714e1433c9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/cover-683x1024.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-the-social-sciences"
+    },
+    {
+      "id": "open-textbook-library-2121",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDIzNDYsInB1ciI6ImJsb2JfaWQifX0=--67bac0a6dcb94769537851ff970bfae667656748/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/hd208-683x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/career-life-planning-hd208"
+    },
+    {
+      "id": "open-textbook-library-1208",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE5MDEsInB1ciI6ImJsb2JfaWQifX0=--8699d6fe84d79576f1fb7e3e57638cd013b6b652/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/topics%20aqua.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/topics-in-aquatic-animal-health"
+    },
+    {
+      "id": "open-textbook-library-2114",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE4MzYsInB1ciI6ImJsb2JfaWQifX0=--6ec5950e8348eb6bbe8bdbc2d2d44f3b1ef21e33/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UML_OER_6_athletictherapy-683x1024.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/athletic-therapy-skills-support-techniques"
+    },
+    {
+      "id": "open-textbook-library-2112",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE2NTcsInB1ciI6ImJsb2JfaWQifX0=--61a77fbd7ff88f36385afe48cd92b1b489bf05db/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-09-14%20at%2010.46.43%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/politics-power-and-purpose-an-orientation-to-political-science"
+    },
+    {
+      "id": "open-textbook-library-2111",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE2NDcsInB1ciI6ImJsb2JfaWQifX0=--b14565a25482546e3989496cdd9be43d4353e656/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_555_501_coverImage_en_US.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/language-landscapes-the-esl-teachers-guide-to-how-english-works"
+    },
+    {
+      "id": "open-textbook-library-2109",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDE1NzksInB1ciI6ImJsb2JfaWQifX0=--3176ca0bacc8ace7b8f8c13d5de8ce1f52ce7891/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_259_279_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/integrated-infrastructure-design-guide-methods-techniques-strategies-perspectives-featured-designs"
+    },
+    {
+      "id": "open-textbook-library-2103",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA5MjAsInB1ciI6ImJsb2JfaWQifX0=--988f702308975ae5b4975f782f74096ae18eedad/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/image_processing20260728-1-mdls4d.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/applied-business-analytics-for-marketing-decision-making"
+    },
+    {
+      "id": "open-textbook-library-2077",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA1NjAsInB1ciI6ImJsb2JfaWQifX0=--87942fc4c4ed244a0220c40c9b4d880acca6960b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/RhetoricAl-Communities-900-x-1200-px-768x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/rhetorical-communities-understanding-language-power-and-communication-across-contexts"
+    },
+    {
+      "id": "open-textbook-library-2065",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NzcsInB1ciI6ImJsb2JfaWQifX0=--6287c7c7e66d3016bb53f42ad42506830e6fdb7c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-29%20at%2010.21.29%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/youre-smarter-than-you-think-statistics"
+    },
+    {
+      "id": "open-textbook-library-2064",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NzIsInB1ciI6ImJsb2JfaWQifX0=--9dddcea1d77e41252a2cbd44156c1eb1c3db3614/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-29%20at%2010.06.32%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/data-analytics-with-applications-in-business"
+    },
+    {
+      "id": "open-textbook-library-2063",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NjcsInB1ciI6ImJsb2JfaWQifX0=--da749710e11358b732930244564ea6bb48422993/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.53.28%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/principles-of-financial-management"
+    },
+    {
+      "id": "open-textbook-library-2062",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NjIsInB1ciI6ImJsb2JfaWQifX0=--4030958e12407f58fdac391af172b224628ab828/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.43.55%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-environmental-studies"
+    },
+    {
+      "id": "open-textbook-library-2061",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NTcsInB1ciI6ImJsb2JfaWQifX0=--421d5137fd43fe41bf4f4a53527803b198960855/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-28%20at%203.36.39%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-animal-science"
+    },
+    {
+      "id": "open-textbook-library-2058",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDA0NDEsInB1ciI6ImJsb2JfaWQifX0=--014909b769b592ff5df1b62b711ff8fdd83b0e46/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-07-27%20at%2010.49.00%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/process-improvement-using-data"
+    },
+    {
+      "id": "open-textbook-library-2040",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDAxMzAsInB1ciI6ImJsb2JfaWQifX0=--5dae85aaa305723544fdeb4a78e4d0f6cca65d3c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-06-24%20at%203.12.49%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/observation-and-assessment-in-early-childhood-education-version-1-0"
+    },
+    {
+      "id": "open-textbook-library-2033",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk1NDUsInB1ciI6ImJsb2JfaWQifX0=--1ba7e5fb369086d7a425cf0cdce12f21b4983749/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/TWE-Cover-2-350x456.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/technical-writing-essentials-introduction-to-professional-communications-in-the-technical-fields"
+    },
+    {
+      "id": "open-textbook-library-2029",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk1MjUsInB1ciI6ImJsb2JfaWQifX0=--35796421d309d479f04c6ff91a4bd88fb1bfb5c8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ALN-book-cover-from-lab-laptop-final-350x467.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/from-lab-to-laptop-case-studies-in-teaching-practical-courses-online"
+    },
+    {
+      "id": "open-textbook-library-2025",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk0MzksInB1ciI6ImJsb2JfaWQifX0=--0e9893f9fbcc37dd3a8f384f0743b93532a52a81/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-05-24%20at%2010.48.18%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/ahora-entendemos"
+    },
+    {
+      "id": "open-textbook-library-2023",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mzk0MzQsInB1ciI6ImJsb2JfaWQifX0=--3a45817a50d16a255576f53584251cf34aa73371/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Epi_webbookcover.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/principles-of-epidemiology-a-primer"
+    },
+    {
+      "id": "open-textbook-library-2021",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNzAsInB1ciI6ImJsb2JfaWQifX0=--35c2804a494760aa01c398936e25d568aba1597d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/PUST-Cover-683x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/public-user-services-technology-a-primer-for-librarians"
+    },
+    {
+      "id": "open-textbook-library-2019",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNTYsInB1ciI6ImJsb2JfaWQifX0=--f2cd9e3eea89e326d9faa12179f063b8644494cb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Management-texbook-cover_final-1-683x1024.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/management-financial-social-and-ecological-well-being"
+    },
+    {
+      "id": "open-textbook-library-2018",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzkzNTIsInB1ciI6ImJsb2JfaWQifX0=--cce9fdaccdcfce21237c4af73f8edc77d698edf0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-05-20%20at%2012.21.47%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/python-for-introductory-statistics"
+    },
+    {
+      "id": "open-textbook-library-2002",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzcyOTksInB1ciI6ImJsb2JfaWQifX0=--72477765635f18ea46f71a34bfc490a5446d048b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/5-768x994.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/becoming-a-change-facilitator"
+    },
+    {
+      "id": "open-textbook-library-1999",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzcyODQsInB1ciI6ImJsb2JfaWQifX0=--eb985b26e1b8c46168f3972971de2617487f67be/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-03-24%20at%203.25.17%E2%80%AFPM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/virology-lab-exercises-for-undergraduates"
+    },
+    {
+      "id": "open-textbook-library-1985",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzY3MTQsInB1ciI6ImJsb2JfaWQifX0=--48e40e72882914a10c545c1de6a2e696401d38e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ECE-Foundations-Cover-768x994.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/foundations-of-early-childhood-education"
+    },
+    {
+      "id": "open-textbook-library-1984",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzY3MDksInB1ciI6ImJsb2JfaWQifX0=--d7edc9e8fae59ad2ba3dcd10d747b9b2d1273715/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/ECE-Family-Cover-768x994.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/family-community-relationships"
+    },
+    {
+      "id": "open-textbook-library-1981",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYzMTUsInB1ciI6ImJsb2JfaWQifX0=--b8a67aaab2b5c37814f4bb0e648b491ca27670b5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-Semillas-2-768x993.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/semillas-elementary-spanish-ii-2"
+    },
+    {
+      "id": "open-textbook-library-1980",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyODEsInB1ciI6ImJsb2JfaWQifX0=--a3da1db4bde97a52782bcac5c24283c592e9b013/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/medium-2bdf9fb0678207faeae1c8f201519713.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/media-and-power"
+    },
+    {
+      "id": "open-textbook-library-1979",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyNjUsInB1ciI6ImJsb2JfaWQifX0=--23c84b114dad9b941dd9997fed6b4dcb24f282a5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_247_266_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/engineering-signal-analysis-from-fourier-to-filtering-theory"
+    },
+    {
+      "id": "open-textbook-library-1978",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYyNTMsInB1ciI6ImJsb2JfaWQifX0=--14b65ba8a6b9550b61fd1aa7ee01ffc406708297/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screenshot%202026-02-20%20at%2010.21.58%E2%80%AFAM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-learn-it-all-educator-a-guidebook-for-training-brains-not-replacing-them"
+    },
+    {
+      "id": "open-textbook-library-1887",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjY3MzksInB1ciI6ImJsb2JfaWQifX0=--e21026df8eb1794393d49203ce5e6a757706fa2f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Spanish-43303-Cover-with-border2-350x453.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/negocios-y-desarrollo-profesional-perspectivas-en-espanol"
+    },
+    {
+      "id": "open-textbook-library-1964",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzYxOTYsInB1ciI6ImJsb2JfaWQifX0=--f471d314441ce115b226eb45e4c389101cdb721e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Chemistry-and-the-Environment_900x1200-768x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/chemistry-and-the-environment-a-chemistry-perspective-for-discussion-of-environmental-issues"
+    },
+    {
+      "id": "open-textbook-library-1778",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQwMDMsInB1ciI6ImJsb2JfaWQifX0=--8904b3e159f628bcad8ffb9f9d9a642eb4c39627/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-Microbio-smol.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/microbiology-pharmacology-and-immunology-for-pre-clinical-students"
+    },
+    {
+      "id": "open-textbook-library-1409",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI1ODIsInB1ciI6ImJsb2JfaWQifX0=--7a19525f1e342fe88d582e10f2b1eee47b64b6f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UPDATED-Leveraging-Data-Visualization-to-Communicate-Effectively-1-768x994.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/leveraging-data-visualization-to-communicate-effectively"
+    },
+    {
+      "id": "open-textbook-library-1777",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQwMTIsInB1ciI6ImJsb2JfaWQifX0=--8eacd0fad657f44611eea33a562d4f101c4c7513/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cover-SignificantStatistics-smol.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/significant-statistics"
+    },
+    {
+      "id": "open-textbook-library-1961",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNjcsInB1ciI6ImJsb2JfaWQifX0=--ca5f51a06388812f1a982034a53280b4f370ec25/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_240_259_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/geometrische-optica-authors"
+    },
+    {
+      "id": "open-textbook-library-1960",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNjIsInB1ciI6ImJsb2JfaWQifX0=--060fe0e8db6adfc10b1e30a3a4f10fd967efd998/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_234_253_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/grasduinen-in-waterbouw"
+    },
+    {
+      "id": "open-textbook-library-1958",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNTAsInB1ciI6ImJsb2JfaWQifX0=--e2d0e6063a6b5d57902b7c72b4d4c0421ac48d4c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/introductory-animal-physiology-textbook-front-cover-768x994.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/introductory-animal-physiology"
+    },
+    {
+      "id": "open-textbook-library-1956",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyMjIsInB1ciI6ImJsb2JfaWQifX0=--16c376f8fd49e7c1e9d4abdf0f30797092b13561/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/RIL-Cover-2-768x994.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/research-and-the-information-landscape"
+    },
+    {
+      "id": "open-textbook-library-1950",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQxMzQsInB1ciI6ImJsb2JfaWQifX0=--bf2a857a10b3501b26b6a7e2d867f28b053f71b2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/OpenOregon_RaceCrimeInjustice-683x1024.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/race-crime-and-injustice"
+    },
+    {
+      "id": "open-textbook-library-1948",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMzYsInB1ciI6ImJsb2JfaWQifX0=--a41233fa54ce7244aed7ed65bf77837d6c8be10e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/submission_235_254_coverImage_en_t.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/elements-of-airplane-performance"
+    },
+    {
+      "id": "open-textbook-library-1947",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMzEsInB1ciI6ImJsb2JfaWQifX0=--5c33e0a52662774cdc18c4a8bfb59ee567d1cd8e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Farrell_Cover-769x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/human-anatomy-and-physiology-laboratory-booklet"
+    },
+    {
+      "id": "open-textbook-library-1946",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzQwMjYsInB1ciI6ImJsb2JfaWQifX0=--2693dac197ffc5edac298e2ade77aca975ae2632/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Farrell_Cover2-769x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/general-biology-laboratory-booklet"
+    },
+    {
+      "id": "open-textbook-library-1906",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzE0OTAsInB1ciI6ImJsb2JfaWQifX0=--072fc722ae6252a87d0a90cddf8573f55e4627f7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Screen%20Shot%202025-10-01%20at%2010.46.50%20AM.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-role-of-equity-and-diversity-in-early-childhood-education-v-1"
+    },
+    {
+      "id": "open-textbook-library-1903",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEzNjksInB1ciI6ImJsb2JfaWQifX0=--e972f79f071f247cbcd3fabb61dd43ae2d03089c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Fennelly_Cover-769x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/alternatives-to-agonism-ethical-approaches-to-argument-in-the-composition-classroom"
+    },
+    {
+      "id": "open-textbook-library-1902",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEzNjIsInB1ciI6ImJsb2JfaWQifX0=--fe8d7bc853ff256afc054c0c4836df7ba3184a8f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/OER-Textbook-Cover-Template-Digital-rights-of-the-accused-350x453.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/rights-of-the-accused"
+    },
+    {
+      "id": "open-textbook-library-1679",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5NzMsInB1ciI6ImJsb2JfaWQifX0=--93181cd34d49eff01f911ebe713685044860259e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Gateway-to-Business-Analytics-mockup-6-x-9-350x525.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/gateway-to-business-analytics-with-microsoft-excel"
+    },
+    {
+      "id": "open-textbook-library-1404",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwNDEsInB1ciI6ImJsb2JfaWQifX0=--8318ceaab5d8a3708d890b0bea16e0c8bf60d251/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Public-Speaking-and-Democratic-Participation-mockup-6-x-9-1-350x525.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/public-speaking-and-democratic-participation-speech-deliberation-and-analysis-in-the-civic-realm-2nd-ed"
+    },
+    {
+      "id": "open-textbook-library-1406",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwMjgsInB1ciI6ImJsb2JfaWQifX0=--938ef33f16f85f0d61c6ce671d0c214d3561510c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Exciting-Dynamics-of-State-and-Local-Government-mockup-6-x-9-350x525.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/the-exciting-dynamics-of-state-and-local-government"
+    },
+    {
+      "id": "open-textbook-library-1407",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzEwMTIsInB1ciI6ImJsb2JfaWQifX0=--fb308bc003b135a6f675f5e5b7aac606d36b761b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Cultura-y-Civilizacion-de-los-Paises-Hispanos-mockup-6-x-9-350x525.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/culturas-y-civilizaciones-de-los-paises-hispanos-cultures-and-civilizations-of-the-hispanic-countries"
+    },
+    {
+      "id": "open-textbook-library-1410",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5ODMsInB1ciI6ImJsb2JfaWQifX0=--753cdd3adfadf521fdbc2c088d2e011e11112111/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Curriculum-Development-for-Christian-Ministry-mockup-6-x-9-350x525.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/curriculum-development-for-christian-ministry"
+    },
+    {
+      "id": "open-textbook-library-1408",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDI3MjUsInB1ciI6ImJsb2JfaWQifX0=--0bea39d6722950c9bea2d87fbb82aeeb7f8409cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/UPDATED-Comparative-Vertebrate-and-Human-Anatomy-768x994.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/comparative-vertebrate-and-human-anatomy-ecology-evolution-and-function"
+    },
+    {
+      "id": "open-textbook-library-1897",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA5NzksInB1ciI6ImJsb2JfaWQifX0=--b3db7611f368f7e27ec2a338fd74f041e20063af/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/utwc.jpg?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/understanding-the-whole-child-prenatal-development-through-adolescence"
+    },
+    {
+      "id": "open-textbook-library-1893",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA1MzIsInB1ciI6ImJsb2JfaWQifX0=--2092c404948dfd7676a3b42ce0ee4270358f14a6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Moctezuma_Cover-769x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/mi-voz-mi-historia-espanol-para-estudiantes-de-herencia"
+    },
+    {
+      "id": "open-textbook-library-1892",
+      "reason": "empty cover",
+      "coverType": "source-image-link",
+      "coverUrl": "https://open.umn.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzA1MjYsInB1ciI6ImJsb2JfaWQifX0=--3606ac6ed1c10e47b2e88a1082ca0ae1d53565f9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjoiNDkweDEwMDAifSwicHVyIjoidmFyaWF0aW9uIn19--421ab82856ce4ced5bdaa37f96bcb9060315a4c7/Sancak-Marusa_Cover-769x1024.png?disposition=inline",
+      "sourceUrl": "https://open.umn.edu/opentextbooks/textbooks/making-meaning-with-through-writing-an-approach-to-research-writing"
+    },
+    {
+      "id": "nrb-official-past-exams",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/nrb-official-past-exams-fc03e11f.jpg"
+    },
+    {
+      "id": "tsc-lower-secondary-exams",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/tsc-lower-secondary-exams-41672bc3.jpg"
+    },
+    {
+      "id": "ntc-psc-past-exams",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/ntc-psc-past-exams-b1f7cf40.jpg"
+    },
+    {
+      "id": "joint-banks-psc-past-exams",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/joint-banks-psc-past-exams-a50cedcc.jpg"
+    },
+    {
+      "id": "stmarys-grade-12-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/stmarys-grade-12-past-papers-719b9db7.jpg"
+    },
+    {
+      "id": "stmarys-grade-10-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/stmarys-grade-10-past-papers-62a2be9c.jpg"
+    },
+    {
+      "id": "stmarys-grade-8-past-papers",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/stmarys-grade-8-past-papers-1686a16f.jpg"
+    },
+    {
+      "id": "tu-cdft-btech-food-model-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/tu-cdft-btech-food-model-2082-dba6cffe.jpg"
+    },
+    {
+      "id": "tu-cdft-mtech-food-entrance-model",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/tu-cdft-mtech-food-entrance-model-1a29d76a.jpg"
+    },
+    {
+      "id": "mtu-mhhm-model-questions-2082",
+      "reason": "empty cover",
+      "coverType": "generated-catalog-artwork",
+      "coverUrl": "/covers/catalog-generated/mtu-mhhm-model-questions-2082-8f5fa0f5.jpg"
+    }
+  ]
+}

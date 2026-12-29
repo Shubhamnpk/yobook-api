@@ -241,5 +241,74 @@
     "editionStatus": "No current/historical status asserted",
     "educationLevel": "Early Childhood Education",
     "rightsNote": "Item-specific redistribution permission not confirmed; official public link only"
+  },
+  {
+    "id": "cehrd-education-1061",
+    "title": "AI Literacy and Teacher Digital Competency — Module 1.1 syllabus",
+    "source": "cehrd-learning",
+    "author": "CEHRD (source attribution)",
+    "publisher": "Government of Nepal, Sikai Chautari",
+    "country": "np",
+    "sourceUrl": "https://learning.cehrd.gov.np/mod/resource/view.php?id=1061",
+    "readUrl": "https://learning.cehrd.gov.np/pluginfile.php/113648/mod_resource/content/4/Module_1_1_Syllabus.pdf",
+    "category": "Teaching Materials",
+    "materialType": "Curriculum",
+    "subject": "AI Literacy and Teacher Digital Competency",
+    "educationLevel": "Teacher Professional Development",
+    "license": "Item-specific redistribution permission not confirmed; official public link only",
+    "accessType": "external-link-only",
+    "keywords": [
+      "CEHRD",
+      "Teacher Development",
+      "AI Literacy",
+      "Digital Competency"
+    ],
+    "rightsNote": "Official government course public PDF link only; no redistribution permission assumed."
+  },
+  {
+    "id": "cehrd-education-1171",
+    "title": "AI Literacy and Teacher Digital Competency — Module 1.3 Syllabus / मोड्युल १.३ पाठ्ययोजना",
+    "source": "cehrd-learning",
+    "author": "CEHRD (source attribution)",
+    "publisher": "Government of Nepal, Sikai Chautari",
+    "country": "np",
+    "sourceUrl": "https://learning.cehrd.gov.np/mod/resource/view.php?id=1171",
+    "readUrl": "https://learning.cehrd.gov.np/pluginfile.php/113953/mod_resource/content/4/Module_1.3.pdf",
+    "category": "Teaching Materials",
+    "materialType": "Curriculum",
+    "subject": "AI Literacy and Teacher Digital Competency",
+    "educationLevel": "Teacher Professional Development",
+    "license": "Item-specific redistribution permission not confirmed; official public link only",
+    "accessType": "external-link-only",
+    "keywords": [
+      "CEHRD",
+      "Teacher Development",
+      "AI Literacy",
+      "Digital Competency"
+    ],
+    "rightsNote": "Official government course public PDF link only; no redistribution permission assumed."
+  },
+  {
+    "id": "cehrd-education-1211",
+    "title": "AI Literacy and Teacher Digital Competency — Module 1.4 syllabus — one-page reference / मोड्युल १.४ पाठ्ययोजना — एक-पृष्ठीय सन्दर्भ",
+    "source": "cehrd-learning",
+    "author": "CEHRD (source attribution)",
+    "publisher": "Government of Nepal, Sikai Chautari",
+    "country": "np",
+    "sourceUrl": "https://learning.cehrd.gov.np/mod/resource/view.php?id=1211",
+    "readUrl": "https://learning.cehrd.gov.np/pluginfile.php/114018/mod_resource/content/5/Module_1_4_Bilingual_Moodle_Pack_Syllabus_English.pdf",
+    "category": "Teaching Materials",
+    "materialType": "Curriculum",
+    "subject": "AI Literacy and Teacher Digital Competency",
+    "educationLevel": "Teacher Professional Development",
+    "license": "Item-specific redistribution permission not confirmed; official public link only",
+    "accessType": "external-link-only",
+    "keywords": [
+      "CEHRD",
+      "Teacher Development",
+      "AI Literacy",
+      "Digital Competency"
+    ],
+    "rightsNote": "Official government course public PDF link only; no redistribution permission assumed."
   }
 ]

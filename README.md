@@ -30,7 +30,7 @@ YoBook is an open-source educational catalog, web library and REST API for Nepal
 
 | Catalog records | Research works | Individual paper links | Paper collections |
 | :---: | :---: | :---: | :---: |
-| **12,734** | **25,005** | **1,018** | **97** |
+| **12,918** | **25,005** | **1,174** | **122** |
 | Books and education resources | Thesis and report records | Past, model and other exam resources | Original grouped catalog entries |
 
 > [!NOTE]
@@ -236,7 +236,7 @@ YoBook favors official educational publishers and verified public collections. C
 
 CEHRD stories, non-formal education, and audio are also indexed. Archived datasets, where present, include older CDC metadata, Internet Archive and Open Library; they are not active catalog sources.
 
-The expansion under review adds or extends CDC official materials, CEHRD education resources, Open Textbook Library, NEB, CDC model-question, Mid-West University, TU CDFT, MTU, Vishwapremi NEB, PSC and NWA college’s Pokhara University exam collections, as represented in the source records. Check `/api/sources` for accurate source identifiers and coverage for a particular deployment. Metadata, access and redistribution rights vary by publisher.
+The expansion under review adds or extends CDC official materials, CEHRD education resources, Open Textbook Library, NEB, CDC model-question, Mid-West University, TU CDFT, MTU, Vishwapremi NEB, PSC and NWA college’s Pokhara University exam collections, as represented in the source records. Check `/api/sources` for accurate source identifiers and coverage for a particular deployment. The next verified batch extends past-exam history with CTEVT Health Assistant and nursing scans, TU Institute of Medicine, Mid-West and Far Western Universities, Pokhara University semester bundles, school exams, PSC recruitment, and Nepal Rastra Bank. It also adds official Nepal Health Professional Council, Nursing Council and Pharmacy Council study materials, CDC textbook editions, Open Textbook Library titles, Global Digital Library Nepali books and CEHRD training syllabi. Original administered exams are separate from model questions and licensing study materials. Metadata, access and redistribution rights vary by publisher.
 
 > [!IMPORTANT]
 > Publicly accessible metadata or files do not automatically grant redistribution rights. Preserve the original publisher, source URL, edition/date and any license conditions. Source-only records intentionally link to the original page rather than rehosting a copy. Original exam papers, model questions and supplementary resources must remain distinguishable.

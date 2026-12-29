@@ -1367,10 +1367,13 @@ def paper_rows(books):
             # The verified school archive uses /download routes without .pdf.
             direct_is_pdf = bool(direct_url and (
                 re.search(r"\.pdf(?:[/?#]|$)", direct_url, re.I)
+                or (_str(paper.get("readFormat")).lower() == "pdf" and paper.get("readUrl") == direct_url)
                 or (group.get("source") == "vishwapremi-neb-past-papers" and paper.get("readUrl") == direct_url)
             ))
             identity = _str(paper.get("id")) or json.dumps([title, year, direct_url, source_url], ensure_ascii=False)
-            key = hashlib.sha256(f"{group_id}:{identity}".encode("utf-8")).hexdigest()[:20]
+            # Freeze the prior derived key when correcting mutable legacy metadata.
+            stable_key = _str(paper.get("stableKey"))
+            key = stable_key if re.fullmatch(r"[0-9a-f]{20}", stable_key) else hashlib.sha256(f"{group_id}:{identity}".encode("utf-8")).hexdigest()[:20]
             occurrence = seen_ids.get(key, 0)
             seen_ids[key] = occurrence + 1
             rows.append({

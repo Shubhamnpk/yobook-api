@@ -28,13 +28,22 @@
     "/api/papers": {
       "get": {
         "summary": "Browse individual exam-paper resources",
-        "description": "Additive resource-level list; existing grouped books remain unchanged. Each resource may be a bundle. Facet counts are global. Use exact facet values; unrecorded metadata is not guessed. Source page links are not direct downloads.",
+        "description": "Additive resource-level list; existing grouped books remain unchanged. Each resource may be a bundle. Facet counts are global. Use exact facet values; unrecorded metadata is not guessed. Source page links are not direct downloads. Only an individual paper's own cataloged HTTP(S) image is shown as coverUrl; absent or held records return null, never collection artwork.",
         "parameters": [
           {
             "name": "q",
             "in": "query",
             "required": false,
             "description": "Search title, group, authority, subject, publisher, year and classification",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "collection",
+            "in": "query",
+            "required": false,
+            "description": "Exact collection facet value (the row's groupCollection), or __unknown__ when unrecorded",
             "schema": {
               "type": "string"
             }
@@ -203,6 +212,11 @@
                             "type": "string",
                             "nullable": true
                           },
+                          "coverUrl": {
+                            "type": "string",
+                            "nullable": true,
+                            "description": "Individual paper's cataloged HTTP(S) image URL, or null when absent or held; never the parent collection cover."
+                          },
                           "format": {
                             "type": "string",
                             "nullable": true
@@ -217,6 +231,28 @@
                     "facets": {
                       "type": "object",
                       "properties": {
+                        "collection": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "value",
+                              "label",
+                              "count"
+                            ],
+                            "properties": {
+                              "value": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "count": {
+                                "type": "integer"
+                              }
+                            }
+                          }
+                        },
                         "authority": {
                           "type": "array",
                           "items": {

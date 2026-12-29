@@ -1234,6 +1234,10 @@ PAPER_KIND_LABELS = {
     "unknown": "Not classified",
 }
 PAPER_UNKNOWN = "__unknown__"
+PAPER_FILTER_FIELDS = (
+    ("collection", "groupCollection"), ("authority", "authority"),
+    ("subject", "subject"), ("year", "yearKey"), ("kind", "kind"),
+)
 
 
 def paper_external_url(value):
@@ -1363,6 +1367,10 @@ def paper_rows(books):
             subject, subject_basis = _paper_subject(paper, group)
             year, calendar, year_key = _paper_year(paper, group)
             source_url = paper_external_url(paper.get("sourceUrl")) or paper_external_url(group.get("sourceUrl"))
+            # Only expose the individual resource's own cataloged image URL.
+            # A collection cover is not a scan of any of its individual papers.
+            held = _str(paper.get("verificationStatus")).strip().casefold().startswith("held")
+            cover_url = "" if held else paper_external_url(paper.get("coverUrl"))
             direct_url = next((url for key in ("readUrl", "downloadUrl", "url") if (url := paper_external_url(paper.get(key)))), "")
             # The verified school archive uses /download routes without .pdf.
             direct_is_pdf = bool(direct_url and (
@@ -1396,6 +1404,7 @@ def paper_rows(books):
                 "source": group.get("source"),
                 "sourceUrl": source_url or None,
                 "readUrl": direct_url or None,
+                "coverUrl": cover_url or None,
                 "format": "PDF" if direct_is_pdf else "File" if direct_url else "Source page" if source_url else None,
                 "rightsNote": _str(paper.get("rightsNote") or group.get("rightsNote")) or None,
             })
@@ -1427,16 +1436,15 @@ def _paper_facet(rows, key):
 def get_papers():
     """Paginated, per-paper catalog search with global facet counts."""
     rows = paper_rows(load_all_books())
-    facets = {name: _paper_facet(rows, key) for name, key in (
-        ("authority", "authority"), ("subject", "subject"), ("year", "yearKey"), ("kind", "kind")
-    )}
+    facets = {name: _paper_facet(rows, key) for name, key in PAPER_FILTER_FIELDS}
     q_terms = request.args.get("q", "").casefold().split()
     selected = {name: request.args.get(name, "").strip() for name in facets}
     filtered = []
     for row in rows:
-        if any(selected[name] and selected[name] != (row.get(key) or PAPER_UNKNOWN) for name, key in (
-            ("authority", "authority"), ("subject", "subject"), ("year", "yearKey"), ("kind", "kind")
-        )):
+        if any(
+            selected[name] and selected[name] != (row.get(key) or PAPER_UNKNOWN)
+            for name, key in PAPER_FILTER_FIELDS
+        ):
             continue
         if q_terms and not all(term in " ".join(
             _str(row.get(k)) for k in ("title", "groupTitle", "groupCollection", "authority", "subject", "publisher", "year", "classification")

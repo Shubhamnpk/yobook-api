@@ -171,24 +171,26 @@ Use `downloadUrl` instead of the old `pdfUrl` for new catalog records. Do not ad
 
 </details>
 
-### Papers: explore by exam, subject and year
+### Papers: explore by collection, exam, subject and year
 
 The new Papers browser on the review branch exposes individual linked resources without changing their original grouped book records.
 
 ```bash
 curl "http://127.0.0.1:5000/api/papers?q=chemistry&kind=past&page=1&limit=24"
 curl "http://127.0.0.1:5000/api/papers?authority=Mid-West%20University&subject=BA&year=BS%3A2081&kind=past"
+curl "http://127.0.0.1:5000/api/papers?collection=Health%20Loksewa&kind=past&page=1&limit=24"
 ```
 
 | Parameter | Values |
 | --- | --- |
+| `collection` | Exact collection facet value; matches the row’s `groupCollection` |
 | `authority` | Exact university/exam authority facet value |
 | `subject` | Exact subject/program/collection topic facet value |
 | `year` | `BS:2082`, `AD:2024`, or `unspecified:2082` when the calendar is unknown |
 | `kind` | `past`, `model`, `supplementary`, `unknown` |
 | `q`, `page`, `limit` | Keyword search and pagination |
 
-The response contains `data`, `meta` and global `facets` for authority, subject, year and kind. `meta.total` is the filtered count; `meta.catalogTotal` is the full individual-resource count. Use `__unknown__` for unrecorded authority, subject or year. Each paper's UI identifier is distinct from its legacy collection `groupId`; `groupDetailUrl` opens that original collection.
+The response contains `data`, `meta` and global `facets` for collection, authority, subject, year and kind. `meta.total` is the filtered count; `meta.catalogTotal` is the full individual-resource count. Use `__unknown__` for unrecorded collection, authority, subject or year. Each paper's UI identifier is distinct from its legacy collection `groupId`; `groupDetailUrl` opens that original collection. The `coverUrl` field is the individual resource’s own cataloged HTTP(S) image when available; it is `null` for absent or held images. A collection’s cover is never substituted for an individual paper.
 
 Source attribution and classification matter. Model papers are not past exams. Legacy archive-title authority labels are not proof of the administering authority, and program/topic fallback labels are marked via `authorityBasis` and `subjectBasis`. A resource may bundle several examinations. Source-only links open their publisher pages and never go through the PDF proxy.
 

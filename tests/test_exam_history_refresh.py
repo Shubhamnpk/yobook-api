@@ -36,6 +36,7 @@ def test_reviewed_resources_and_legacy_paper_ids():
         if correction["action"].startswith("hold_"):
             assert flat["kind"] == "supplementary"
             assert flat["readUrl"] is None and flat["format"] == "Source page"
+            assert flat["coverUrl"] is None
             assert not any(nested.get(k) for k in ("readUrl", "downloadUrl", "url", "coverUrl"))
             # Legacy direct book detail remains reachable without a misleading file.
             raw = books.get(correction["rawId"])

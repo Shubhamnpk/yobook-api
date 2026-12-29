@@ -328,6 +328,11 @@ def test_papers_flatten_all_groups_with_stable_ids_and_exact_filters():
     for key, facets in first["facets"].items():
         assert sum(f["count"] for f in facets) == count
         assert len(facets) == len({f["value"] for f in facets})
+    collection_counts = {}
+    for row in rows:
+        key = row["groupCollection"] or "__unknown__"
+        collection_counts[key] = collection_counts.get(key, 0) + 1
+    assert collection_counts == {f["value"]: f["count"] for f in first["facets"]["collection"]}
     q = {"authority": "Mid-West University", "subject": "BA", "year": "BS:2081", "kind": "past"}
     expected = [p for p in rows if p["authority"] == q["authority"] and p["subject"] == q["subject"]
                 and p["yearKey"] == q["year"] and p["kind"] == q["kind"]]
@@ -337,6 +342,15 @@ def test_papers_flatten_all_groups_with_stable_ids_and_exact_filters():
     assert filtered["data"] == expected[:2]
     next_page = c.get("/api/papers", query_string={**q, "limit": 2, "page": 2}).json["data"]
     assert next_page == expected[2:4]
+    collection = expected[0]["groupCollection"]
+    combined_expected = [row for row in expected if row["groupCollection"] == collection]
+    combined = c.get("/api/papers", query_string={**q, "collection": collection, "limit": 1}).json
+    assert combined["meta"]["total"] == len(combined_expected)
+    assert combined["data"] == combined_expected[:1]
+    assert combined["facets"] == first["facets"]
+    assert c.get("/api/papers", query_string={**q, "collection": collection, "limit": 1, "page": 2}).json["data"] == combined_expected[1:2]
+    assert c.get("/api/papers?collection=not-a-collection").json["meta"]["total"] == 0
+    assert c.get("/api/papers?collection=health%20loksewa").json["meta"]["total"] == 0
     searched = c.get("/api/papers", query_string={**q, "q": "language", "limit": 200}).json
     assert 0 < searched["meta"]["total"] <= len(expected)
     assert all(p["id"] in {row["id"] for row in expected} for p in searched["data"])
@@ -370,3 +384,32 @@ def test_papers_keep_unknown_calendar_kind_and_source_access_separate():
     assert unknown["yearKey"] == "unspecified:2017" and unknown["readUrl"] is None
     retyped = rows["Publisher reformatted questions"]
     assert retyped["kind"] == "supplementary" and retyped["sourceUrl"] is None
+
+
+def test_papers_expose_only_individual_source_images():
+    from api import load_all_books, paper_rows
+
+    group = {
+        "id": "fixture",
+        "title": "Exam collection",
+        "coverUrl": "https://publisher.example/group.jpg",
+        "question_papers": [
+            {"title": "Original cover", "coverUrl": " https://publisher.example/scan.jpg "},
+            {"title": "No cover"},
+            {"title": "Held", "verificationStatus": "held: wrong file", "coverUrl": "https://publisher.example/old.jpg"},
+            {"title": "Invalid scheme", "coverUrl": "javascript:alert(1)"},
+            {"title": "Relative", "coverUrl": "//publisher.example/scan.jpg"},
+            {"title": "Credentials", "coverUrl": "https://user:pass@publisher.example/scan.jpg"},
+        ],
+    }
+    rows = {row["title"]: row for row in paper_rows([group])}
+    assert rows["Original cover"]["coverUrl"] == "https://publisher.example/scan.jpg"
+    assert all(row["coverUrl"] is None for title, row in rows.items() if title != "Original cover")
+
+    books = {b["id"]: b for b in load_all_books()}
+    nested = books["slg-ahw-7767d87533"]
+    source = next(p for p in nested["question_papers"] if p.get("coverUrl"))
+    flattened = {p["title"]: p for p in paper_rows([nested])}
+    assert flattened[source["title"]]["coverUrl"] == source["coverUrl"]
+    assert flattened[source["title"]]["coverUrl"] != nested["coverUrl"]
+    assert app.test_client().get("/api/books/slg-ahw-7767d87533").json["data"] == nested

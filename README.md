@@ -1,8 +1,8 @@
 ﻿# YoBook API
 
-An open-source Nepal school textbook catalog and API.
+An open-source educational catalog and API for Nepal, including school textbooks, teaching resources, research, audio, and question-paper collections.
 
-YoBook API collects public educational-book metadata from official and public sources, keeps CEHRD first in API ordering, includes curated Pustakalaya learning collections and grouped question-paper collections, generates real cover images from downloadable book files, and serves everything through a simple Flask API and browser UI.
+YoBook API collects public educational-book metadata from official and public sources, keeps CEHRD first in API ordering, includes curated Pustakalaya learning collections and grouped question-paper collections, generates real cover images from downloadable book files, and serves the catalog through a Flask API and browser UI. Metadata availability and source rights vary by collection.
 
 ## Open Source License
 
@@ -37,23 +37,33 @@ Pustakalaya collections are grouped by their site sections and stored in folder-
 | Pustakalaya Course Materials | Active | Subject, textbook, and technical course-material collections |
 | Pustakalaya Teaching Materials | Active | Teacher support, curriculum, guides, and training collections |
 | Pustakalaya Other Educational Materials | Active | Health, civics, environment, agriculture, law, computer, and related collections |
+| NCERT Official | Active | Official Indian curriculum/textbook resources |
+| CDC Library | Active | Curated official Nepal Curriculum Development Centre textbook and teacher-guide records |
+| BCcampus | Active | Open textbook records |
+| Shisir Library | Active | Public health and reference catalog metadata (`SL`) |
+| TU Central Library | Research API | Thesis, dissertation, and report metadata through `/api/research` |
 | OpenStax | Active | Openly licensed textbook downloads from `openstax.org` |
 | Standard Ebooks | Active | Public-domain literature with multiple ebook download formats from `standardebooks.org` |
 | Question Bank Nepal | Active | Grouped exam question-paper collections |
 | Shisir grouped question papers | Active | Grouped health exam question-paper collections |
-| CDC Nepal | Archived | Official CDC publication links and curated textbook records |
+| CDC Nepal legacy dataset | Archived | Older CDC publication metadata; the separate `cdc-library` source is active |
 | Internet Archive | Archived | Digitized Nepal-related books and documents |
 | Open Library | Archived | Additional public catalog metadata |
+
+### Additional source catalog refresh (proposed)
+
+The reviewed catalog refresh covers `cdc-official`, `open-textbook-library`, `neb-official`, `cdc-model-questions`, `mucl-question-papers`, `tu-cdft-model-questions`, `mtu-model-questions`, `vishwapremi-neb-past-papers`, `psc-official-past-papers`, and `nwa-pokhara-past-papers`, plus official CEHRD teaching and parent-learning materials under the existing `cehrd-learning` source. These are proposed additions, not a claim about the currently deployed catalog; check `/api/sources` for the sources actually available in a deployment. Model/sample questions are practice materials and must not be presented as past examination papers. Archived exam PDFs preserve exam authority, year (BS or AD where known), subject, source attribution, and original-versus-model classification. A semester bundle counts as one linked resource, not one per question. New source-only scan links point to publisher pages, not to the PDF proxy. Preserve the official source link and any publication/license attribution; public metadata or an accessible file does not itself grant permission to redistribute the publisher's content.
 
 ## Features
 
 - Flask API with JSON responses
 - Browser UI for searching and filtering books
-- CEHRD-first default catalog
+- CEHRD-first catalog ordering; the website initially selects CEHRD Learning, with All Sources available
 - Grade, subject, source, language, and keyword filters
 - Real generated book covers from downloadable book files
 - Local static cover serving through `/covers/<file>`
-- Swagger UI at `/docs`
+- Research and thesis discovery; grade-wise audio
+- Interactive API playground at `/playground.html` and Swagger UI at `/docs`
 - No database required
 
 ## Quick Start
@@ -63,11 +73,7 @@ pip install -r requirements.txt
 python api.py
 ```
 
-Open:
-
-```text
-http://127.0.0.1:5000/
-```
+Open the [public website](https://yobook-api.vercel.app/), [API playground](https://yobook-api.vercel.app/playground.html), or the local server at `http://127.0.0.1:5000/`. The website and playground use the API on the same origin, including preview and local deployments.
 
 ## Scraping
 
@@ -151,12 +157,16 @@ Useful filters:
 | `source` | `/api/books?source=pustakalaya-course` |
 | `source` | `/api/books?source=questionbanknepal` |
 | `source` | `/api/books?source=shisir-library-grouped` |
-| `grade` | `/api/books?grade=10` |
+| `grade` | `/api/books?grade=10` (also accepts `Grade 10` / `Class 10`) |
 | `subject` | `/api/books?subject=Science` |
+| `language` | `/api/books?language=ne` |
+| `category` | `/api/books?category=Textbook` |
 | `q` | `/api/books?q=mathematics` |
 | `limit` | `/api/books?limit=20` |
 | `page` | `/api/books?page=2` |
 | `full` | `/api/books?full=true` |
+
+Grade matching accepts numeric grades and equivalent `Grade N` / `Class N` labels without modifying the source records. Teacher guides with a missing grade receive one in the API response only when the title or localized title explicitly identifies a single school grade (1–12, including Devanagari or Roman numerals). Ranges, ambiguous titles, and existing grades stay unchanged. This does not merge distinct editions or rewrite source JSON. With a source selected, both the grade and source filters apply; choose All Sources to search across the whole catalog. List responses use `{ success, data, meta }`, where `meta` includes `page`, `limit`, `total`, `pages`, `endpoint`, and `detail` (`compact` or `full`). The default page size is 50 and the maximum is 200.
 
 Compact list item:
 
@@ -190,15 +200,30 @@ Grouped question-paper list item:
 ### Other Endpoints
 
 ```http
+GET /api
 GET /api/books/<id>
-GET /api/gradewise-audio
+GET /api/search?q=mathematics
+GET /api/textbooks?grade=10
+GET /api/course-materials
+GET /api/teacher-guides
+GET /api/curriculum
+GET /api/ncert
+GET /api/research
+GET /api/research/<id>
+GET /api/theses
+GET /api/theses/<id>
 GET /api/gradewise-audio?grade=4&subject=English
 GET /api/download?url=<catalog-download-url>
+GET /api/pdf?url=<catalog-download-url>
 GET /api/audio?url=<catalog-audio-url>
 GET /api/sources
 GET /api/stats
+GET /api/health
+GET /openapi.json
 GET /docs
 ```
+
+The specialized book lists support the same filters and pagination as `/api/books`. `/api/research` exposes TU theses and reports; `/api/theses` defaults to thesis records. Their list filters include `q`, `category` (research), `subcategory`, `academicLevel`, `institute`, `author`, `year`, `language`, `page`, `limit`, and `full`.
 
 `/api/download` only streams download/read URLs that already exist in the catalog, including nested `question_papers[].readUrl` and `question_papers[].url` entries. The browser reader uses it to load PDF-style resources through the same origin for the flip-book UI. `/api/pdf` remains available as a compatibility alias for older clients.
 `/api/gradewise-audio` returns Pustakalaya grade-wise audio grouped by grade, subject, and chapter. `/api/audio` streams catalog audio URLs and grade-wise audio URLs.
@@ -215,6 +240,9 @@ Public consumers should use the stable `/api/*` contract. Recommended public end
 
 - `GET /api/books`
 - `GET /api/books/<id>`
+- `GET /api/papers` (individual question-paper resources; grouped book detail remains unchanged)
+- `GET /api/search`, `/api/textbooks`, `/api/course-materials`, `/api/teacher-guides`, `/api/curriculum`, `/api/ncert`
+- `GET /api/research`, `/api/research/<id>`, `/api/theses`, `/api/theses/<id>`
 - `GET /api/gradewise-audio`
 - `GET /api/sources`
 - `GET /api/stats`
@@ -228,7 +256,7 @@ Proxy endpoints are intentionally restricted and rate-limited:
 - `GET /api/pdf?url=<catalog-download-url>` legacy alias
 - `GET /api/audio?url=<catalog-audio-url>`
 
-Both proxy routes only allow URLs that are already in the catalog and must pass host allowlisting, timeout, and payload-size limits.
+These proxy routes only allow URLs that are already in the catalog and must pass host allowlisting, timeout, and payload-size limits.
 
 ### What fields are exposed
 
@@ -240,7 +268,15 @@ List responses are compact and optimized for browsing:
 - `coverUrl`, `downloadUrl`, `audioUrl`, `detailUrl`
 - `questionPaperCount` for grouped question-paper collections
 
-Detail responses (`/api/books/<id>`) return the full record for that book.
+### Papers: individual exam resources
+
+Open the website's **Papers** tab (or `/?view=papers`) to search and filter resources by exam authority/university, subject/program/collection topic, year and resource type. Legacy groups are still available via their original book IDs and detail routes.
+
+`GET /api/papers?q=chemistry&kind=past&page=1&limit=24` returns paginated nested resources, `meta.total` (matches), `meta.catalogTotal` (all resources), and global `facets` for `authority`, `subject`, `year`, and `kind`. Filters use exact facet values; e.g. `year=BS:2082`, `year=AD:2024`, or `year=unspecified:2082` where the calendar is unknown. Use `__unknown__` for missing authority/subject/year; `kind=unknown` for unclassified resource types. Other kinds are `past`, `model`, and `supplementary`. The `id` is a resource-level UI identifier; `groupId` links to the original collection. One result is a catalog resource, not necessarily a single exam if its PDF bundles several papers.
+
+Verified source credits and explicit metadata are retained. The authority basis is disclosed via `authorityBasis`; legacy titles that explicitly name a province and Loksewa are identified as archive-title labels, not proof of an administered exam. Where a paper has no exact subject, an identified program or collection topic can be used and is labeled by `subjectBasis`; unspecified values are not guessed. An external publisher `sourceUrl` is never used as a direct `readUrl`.
+
+Detail responses (`/api/books/<id>`) return the full record for that book. Question-paper groups may include entries that provide only an absolute HTTP(S) `sourceUrl` to a publisher page. These display a **Source** link rather than a direct file, never go through the download/PDF proxy, and retain any supplied classification (original scan, publisher solution, model paper, etc.). Existing direct PDF entries retain their Read and File actions.
 
 ### Grouped Question-Paper Collections
 
@@ -307,6 +343,10 @@ Best practice for API clients:
 - Consume `/api/*` endpoints, not raw data files.
 - Assume API schemas are stable and versioned through OpenAPI.
 - Use `ETag`/`Last-Modified` for cache-aware clients.
+
+## API playground
+
+The playground offers the public API list, detail, research, audio, health, and documentation routes with endpoint-specific query fields. The **API checks** button runs the lightweight endpoints; streaming proxies require a catalog file URL to be entered explicitly and the large raw dataset is available individually. Proxy tests request a small byte range and display response headers rather than fetching the entire file. Use the same playground on a preview deployment to validate that deployment before merging.
 
 ## Data Shape
 

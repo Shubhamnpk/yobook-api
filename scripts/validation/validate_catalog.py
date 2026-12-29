@@ -9,6 +9,7 @@ import json
 import os
 import sys
 from collections import Counter
+from urllib.parse import urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA_DIR = os.path.join(ROOT, "data")
@@ -37,6 +38,25 @@ def load_json(path):
         return json.load(f)
 
 
+def is_external_source_url(value):
+    """Allow only an absolute HTTP(S) publisher page, never a proxy access URL."""
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = urlsplit(value.strip())
+        # Accessing port validates malformed ports (urlsplit alone does not).
+        _ = parsed.port
+        return bool(
+            parsed.scheme in ("http", "https")
+            and parsed.hostname
+            and not any(char.isspace() for char in parsed.hostname)
+            and not parsed.username
+            and not parsed.password
+        )
+    except ValueError:
+        return False
+
+
 def has_access_url(book):
     if (
         book.get("readUrl")
@@ -49,6 +69,7 @@ def has_access_url(book):
     for paper in book.get("question_papers", []):
         if isinstance(paper, dict) and (
             paper.get("readUrl") or paper.get("downloadUrl") or paper.get("url")
+            or is_external_source_url(paper.get("sourceUrl"))
         ):
             return True
 
@@ -107,7 +128,7 @@ def main():
                 )
 
             if not has_access_url(book):
-                warnings.append(f"{relpath}[{index}]: missing readUrl/downloadUrl/audioUrl")
+                warnings.append(f"{relpath}[{index}]: missing readable resource or publisher source link")
 
             source_counts[book.get("source") or "unknown"] += 1
 

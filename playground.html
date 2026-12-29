@@ -480,7 +480,7 @@
                 <h2 class="section-title">Run</h2>
                 <div class="suite-actions">
                     <button id="runSelectedBtn"><i data-lucide="play"></i> Selected</button>
-                    <button class="secondary" id="runAllBtn"><i data-lucide="list-checks"></i> All endpoints</button>
+                    <button class="secondary" id="runAllBtn"><i data-lucide="list-checks"></i> API checks</button>
                 </div>
             </section>
 
@@ -517,6 +517,7 @@
                         <div>
                             <label for="source">Source</label>
                             <select id="source">
+                                <option value="">All sources</option>
                                 <option value="cehrd-learning">cehrd-learning</option>
                                 <option value="cehrd-audio">cehrd-audio</option>
                                 <option value="cehrd-stories">cehrd-stories</option>
@@ -526,7 +527,14 @@
                                 <option value="pustakalaya-course">pustakalaya-course</option>
                                 <option value="pustakalaya-teaching">pustakalaya-teaching</option>
                                 <option value="pustakalaya-other-educational">pustakalaya-other-educational</option>
-                                <option value="">All</option>
+                                <option value="ncert-official">ncert-official</option>
+                                <option value="openstax">openstax</option>
+                                <option value="standard-ebooks">standard-ebooks</option>
+                                <option value="cdc-library">cdc-library</option>
+                                <option value="bccampus">bccampus</option>
+                                <option value="SL">SL (Shisir Library)</option>
+                                <option value="questionbanknepal">questionbanknepal</option>
+                                <option value="shisir-library-grouped">shisir-library-grouped</option>
                             </select>
                         </div>
                         <div>
@@ -571,11 +579,21 @@
                             <label for="limit">Limit</label>
                             <input id="limit" type="number" min="1" max="200" value="10">
                         </div>
+                        <div><label for="full">Record format</label><select id="full"><option value="">Compact</option><option value="true">Full</option></select></div>
+                        <div><label for="researchId">Research or thesis ID</label><input id="researchId" value="tucl-ae5d3c86-4271-4e23-8d32-67dfa4bef9c0"></div>
+                        <div><label for="subcategory">Subcategory</label><input id="subcategory"></div>
+                        <div><label for="academicLevel">Academic level</label><input id="academicLevel"></div>
+                        <div><label for="institute">Institute</label><input id="institute"></div>
+                        <div><label for="author">Author</label><input id="author"></div>
+                        <div><label for="year">Year (Papers: e.g. BS:2082)</label><input id="year"></div>
+                        <div><label for="authority">Exam authority / university</label><input id="authority" placeholder="Exact Papers facet value"></div>
+                        <div><label for="kind">Paper type</label><select id="kind"><option value="">All</option><option value="past">Past exam</option><option value="model">Model</option><option value="supplementary">Supplementary</option><option value="unknown">Not classified</option></select></div>
+                        <div><label for="url">Catalog file URL</label><input id="url" type="url" placeholder="Paste a URL from a catalog record"></div>
                     </div>
                 </div>
 
                 <div class="url-bar">
-                    <code class="url-output" id="requestUrl">/api/books?source=cehrd-learning&page=1&limit=10</code>
+                    <code class="url-output" id="requestUrl">/api/books?page=1&limit=10</code>
                     <button class="ghost" id="resetBtn"><i data-lucide="rotate-ccw"></i> Reset</button>
                     <button id="sendBtn"><i data-lucide="send"></i> Send</button>
                 </div>
@@ -616,94 +634,59 @@
     </main>
 
     <script>
-        const API_BASE_URL = 'https://yobook-api.vercel.app';
+        const API_BASE_URL = window.location.origin;
         const apiUrl = (path) => `${API_BASE_URL}${path}`;
+        const bookParams = ['q', 'source', 'grade', 'subject', 'language', 'category', 'page', 'limit', 'full'];
+        const researchParams = ['q', 'category', 'subcategory', 'academicLevel', 'institute', 'author', 'year', 'language', 'page', 'limit', 'full'];
 
-        const endpoints = [
-            {
-                id: 'api-root',
-                name: 'API Info',
-                method: 'GET',
-                path: '/api',
-                build: () => '/api',
-                expectsJson: true
-            },
-            {
-                id: 'books',
-                name: 'Books',
-                method: 'GET',
-                path: '/api/books',
-                build: () => {
-                    const params = new URLSearchParams();
-                    for (const key of ['q', 'source', 'grade', 'subject', 'language', 'category', 'page', 'limit']) {
-                        const value = fields[key].value.trim();
-                        if (value) params.set(key, value);
-                    }
-                    const query = params.toString();
-                    return query ? `/api/books?${query}` : '/api/books';
-                },
-                expectsJson: true
-            },
-            {
-                id: 'book-detail',
-                name: 'Book Detail',
-                method: 'GET',
-                path: '/api/books/{id}',
-                build: () => `/api/books/${encodeURIComponent(fields.bookId.value.trim() || defaultValues.bookId)}`,
-                expectsJson: true
-            },
-            {
-                id: 'sources',
-                name: 'Sources',
-                method: 'GET',
-                path: '/api/sources',
-                build: () => '/api/sources',
-                expectsJson: true
-            },
-            {
-                id: 'stats',
-                name: 'Stats',
-                method: 'GET',
-                path: '/api/stats',
-                build: () => '/api/stats',
-                expectsJson: true
-            },
-            {
-                id: 'openapi',
-                name: 'OpenAPI',
-                method: 'GET',
-                path: '/openapi.json',
-                build: () => '/openapi.json',
-                expectsJson: true
-            },
-            {
-                id: 'dataset',
-                name: 'Dataset',
-                method: 'GET',
-                path: '/data/all_books.json',
-                build: () => '/data/all_books.json',
-                expectsJson: true
-            },
-            {
-                id: 'docs',
-                name: 'Docs',
-                method: 'GET',
-                path: '/docs',
-                build: () => '/docs',
-                expectsJson: false
+        const query = (path, keys) => {
+            const params = new URLSearchParams();
+            for (const key of keys) {
+                const value = fields[key].value.trim();
+                if (value) params.set(key, value);
             }
+            return params.size ? `${path}?${params}` : path;
+        };
+        const get = (id, name, path, params = [], options = {}) => ({
+            id, name, method: 'GET', path, params, build: () => query(path, params), expectsJson: true,
+            ...options
+        });
+        const detail = (id, name, path, field) => get(id, name, `${path}/{id}`, [field], {
+            build: () => `${path}/${encodeURIComponent(fields[field].value.trim() || defaultValues[field])}`
+        });
+        const proxy = (id, name, path) => get(id, name, path, ['url'], { expectsJson: false, manualOnly: true, binary: true });
+        const endpoints = [
+            get('api-root', 'API Info', '/api'),
+            get('books', 'Books', '/api/books', bookParams),
+            get('papers', 'Papers (individual resources)', '/api/papers', ['q', 'authority', 'subject', 'year', 'kind', 'page', 'limit']),
+            detail('book-detail', 'Book Detail', '/api/books', 'bookId'),
+            get('search', 'Search', '/api/search', bookParams),
+            get('textbooks', 'Textbooks', '/api/textbooks', bookParams),
+            get('course-materials', 'Course Materials', '/api/course-materials', bookParams),
+            get('teacher-guides', 'Teacher Guides', '/api/teacher-guides', bookParams),
+            get('curriculum', 'Curriculum', '/api/curriculum', bookParams),
+            get('ncert', 'NCERT Books', '/api/ncert', bookParams),
+            get('research', 'Research', '/api/research', researchParams),
+            detail('research-detail', 'Research Detail', '/api/research', 'researchId'),
+            get('theses', 'Theses', '/api/theses', researchParams),
+            detail('thesis-detail', 'Thesis Detail', '/api/theses', 'researchId'),
+            get('gradewise-audio', 'Grade-wise Audio', '/api/gradewise-audio', ['grade', 'subject']),
+            get('sources', 'Sources', '/api/sources'),
+            get('stats', 'Stats', '/api/stats'),
+            get('health', 'Health', '/api/health'),
+            proxy('download', 'Download Stream', '/api/download'),
+            proxy('pdf', 'PDF Stream (legacy)', '/api/pdf'),
+            proxy('audio', 'Audio Stream', '/api/audio'),
+            get('openapi', 'OpenAPI', '/openapi.json'),
+            get('dataset', 'Dataset', '/data/all_books.json', [], { manualOnly: true }),
+            get('docs', 'Docs', '/docs', [], { expectsJson: false })
         ];
 
         const defaultValues = {
             bookId: 'cehrd-learning-g1-english-42',
-            q: '',
-            source: 'cehrd-learning',
-            grade: '',
-            subject: '',
-            language: '',
-            category: '',
-            page: '1',
-            limit: '10'
+            researchId: 'tucl-ae5d3c86-4271-4e23-8d32-67dfa4bef9c0',
+            q: '', source: '', grade: '', subject: '', language: '', category: '',
+            page: '1', limit: '10', full: '', subcategory: '', academicLevel: '', institute: '', author: '', year: '', authority: '', kind: '', url: ''
         };
 
         const fields = Object.fromEntries(
@@ -735,7 +718,7 @@
             endpointList.innerHTML = endpoints.map((endpoint) => {
                 const result = endpointResults.get(endpoint.id);
                 const badgeClass = result ? (result.ok ? 'ok' : 'bad') : '';
-                const badgeText = result ? `${result.status} ${result.ms}ms` : 'Ready';
+                const badgeText = result ? `${result.status} ${result.ms}ms` : endpoint.manualOnly ? 'Manual' : 'Ready';
                 return `
                     <button class="endpoint-card ${endpoint.id === selectedEndpoint.id ? 'active' : ''}" data-endpoint="${endpoint.id}">
                         <span class="method">${endpoint.method}</span>
@@ -766,21 +749,24 @@
             const url = buildUrl();
             requestUrl.textContent = url;
             openUrlBtn.href = url;
-            paramsPanel.style.display = ['books', 'book-detail'].includes(selectedEndpoint.id) ? 'block' : 'none';
+            paramsPanel.style.display = selectedEndpoint.params.length ? 'block' : 'none';
+            for (const [name, field] of Object.entries(fields)) {
+                field.parentElement.hidden = !selectedEndpoint.params.includes(name);
+            }
             renderEndpointList();
-            lucide.createIcons();
+            window.lucide?.createIcons();
         }
 
         function setStatus(label, ok = null) {
             statusPill.classList.toggle('ok', ok === true);
             statusPill.classList.toggle('bad', ok === false);
             statusPill.innerHTML = `<i data-lucide="${ok === false ? 'circle-x' : ok === true ? 'circle-check' : 'circle'}"></i> ${label}`;
-            lucide.createIcons();
+            window.lucide?.createIcons();
         }
 
         function setContentType(value) {
             contentTypePill.innerHTML = `<i data-lucide="${value.includes('json') ? 'braces' : 'file-text'}"></i> ${value || 'unknown'}`;
-            lucide.createIcons();
+            window.lucide?.createIcons();
         }
 
         function formatPayload(payload, contentType) {
@@ -794,13 +780,20 @@
         async function requestEndpoint(endpoint, showResponse = true) {
             const url = buildUrl(endpoint);
             const started = performance.now();
-            const response = await fetch(url, { headers: { Accept: endpoint.expectsJson ? 'application/json' : '*/*' } });
+            if (endpoint.binary && !fields.url.value.trim()) throw new Error('Enter a file URL from a catalog record');
+            const headers = { Accept: endpoint.expectsJson ? 'application/json' : '*/*' };
+            if (endpoint.binary) headers.Range = 'bytes=0-1023';
+            const response = await fetch(url, { headers });
             const ms = Math.round(performance.now() - started);
             const contentType = response.headers.get('content-type') || '';
             let payload;
 
             if (contentType.includes('application/json')) {
                 payload = await response.json();
+            } else if (endpoint.binary) {
+                // Inspect streaming response metadata without downloading the full book/audio file.
+                payload = { status: response.status, headers: Object.fromEntries(response.headers.entries()) };
+                await response.body?.cancel();
             } else {
                 payload = await response.text();
             }
@@ -843,7 +836,8 @@
             const started = performance.now();
             const results = [];
 
-            for (const endpoint of endpoints) {
+            // Proxies require an explicit catalog URL; the raw dataset is large.
+            for (const endpoint of endpoints.filter((entry) => !entry.manualOnly)) {
                 try {
                     results.push(await requestEndpoint(endpoint, false));
                 } catch (error) {
@@ -858,6 +852,7 @@
                 total: results.length,
                 passed: results.filter((result) => result.ok).length,
                 failed: results.filter((result) => !result.ok).length,
+                manualEndpoints: endpoints.filter((entry) => entry.manualOnly).map((entry) => entry.path),
                 results: results.map((result) => ({
                     name: result.endpoint.name,
                     path: result.endpoint.path,
@@ -907,6 +902,13 @@
             field.addEventListener('change', refreshSelection);
         });
 
+        // Keep sources synchronized with the same deployed API; static options are a fallback.
+        fetch(apiUrl('/api/sources')).then(response => response.json()).then(data => {
+            if (!data.success || !Array.isArray(data.data)) return;
+            const previous = fields.source.value;
+            fields.source.replaceChildren(new Option('All sources', ''), ...data.data.map(item => new Option(item.source, item.source)));
+            fields.source.value = previous;
+        }).catch(console.warn);
         renderEndpointList();
         refreshSelection();
         updateSummary();

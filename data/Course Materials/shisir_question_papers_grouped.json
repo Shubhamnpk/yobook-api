@@ -17,7 +17,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "AHW question papers grouped from Shisir Library.",
+    "description": "AHW question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले 2082/01/27 गते लिएको AHW/Cold Chain Assistant पदको परीक्षामा सोधिएका प्रश्नहरु",
@@ -114,6 +114,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/305/310",
         "coverUrl": "https://i.ibb.co/FqgzVgWM/ahw-gandaki-province-level-question-2078-08-05-de68944d5b7c18f9.jpg",
         "fileSize": "2.74 MB"
+      },
+      {
+        "title": "Koshi PSC AHW First Paper (2083-01-12 BS)",
+        "year": "2083",
+        "examDate": "2083-01-12",
+        "sourceUrl": "https://merohealthline.com/past-questions-koshi-province-first-paper-ahw-paper-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Koshi PSC",
+        "paper": "First Paper",
+        "setKey": "C",
+        "sourceImageCount": 4,
+        "classification": "original scan with unofficial answer markings",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -135,7 +149,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "ANM question papers grouped from Shisir Library.",
+    "description": "ANM question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले 2082/01/29 गते लिएको ANM पदको परीक्षामा सोधिएका प्रश्नहरुको समाधान",
@@ -208,6 +222,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/304/309",
         "coverUrl": "https://i.ibb.co/xtCxGTMj/anm-gandaki-local-level-question-2078-08-18-db20e7277dfe55ab.jpg",
         "fileSize": "3.91 MB"
+      },
+      {
+        "title": "Gandaki PSC ANM Second Paper (2083-01-19 BS)",
+        "year": "2083",
+        "examDate": "2083-01-19",
+        "sourceUrl": "https://merohealthline.com/anm-second-paper-gandaki-province/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Gandaki PSC",
+        "paper": "Second Paper",
+        "setKey": null,
+        "sourceImageCount": 1,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -555,7 +583,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Health Assistant (HA) question papers grouped from Shisir Library.",
+    "description": "Health Assistant (HA) question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "नेपाली सेना, सैनिक प्राविधिक, प्रा.अम. मेडिकल (CMA/HA) पदको मिति २०८२-०५-१७ गते भएको परीक्षामा सोधिएका प्रश्न",
@@ -716,6 +744,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/388/514",
         "coverUrl": "https://i.ibb.co/WQGjnR4/health-assistant-exam-2076-03-15-kathmandu-metropolitan-city-ecbb4193e42560ea.jpg",
         "fileSize": "2.55 MB"
+      },
+      {
+        "title": "Bagmati PSC Health Assistant Second Paper (2082-04-31 BS)",
+        "year": "2082",
+        "examDate": "2082-04-31",
+        "sourceUrl": "https://merohealthline.com/health-assistant-bagmati-province-2nd-paper-2082/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Bagmati PSC",
+        "paper": "Second Paper",
+        "setKey": null,
+        "sourceImageCount": 1,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -1413,7 +1455,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Pharmacy question papers grouped from Shisir Library.",
+    "description": "Pharmacy question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले आज (2082-01-12 गते) लिएको फार्मेसी सुपरभाइजर पदको प्रथम पत्रमा सोधिएका प्रश्नहरु",
@@ -1454,6 +1496,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/322/409",
         "coverUrl": "https://i.ibb.co/0VyJpTLR/pharmacy-officer-question-paper-loksewa-aayog-2077-062812345bd43ead.jpg",
         "fileSize": "0.14 MB"
+      },
+      {
+        "title": "Federal PSC Pharmacy Officer First Paper (2083-01-13 BS)",
+        "year": "2083",
+        "examDate": "2083-01-13",
+        "sourceUrl": "https://pharmainfonepal.com/pharmacy-officer-loksewa-question-paper-central-loksewa-2083/",
+        "publisher": "Pharma Info Nepal",
+        "examAuthority": "Federal PSC",
+        "paper": "First Paper",
+        "setKey": "A",
+        "sourceImageCount": 8,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -1535,7 +1591,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Public Health Officer (PHO) question papers grouped from Shisir Library.",
+    "description": "Public Health Officer (PHO) question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "संघीय लोक सेवा आयोगले मिति २०८०-१२-२४ मा लिएको हे.ई. समूह, सातौँ तह, जनस्वास्थ्य अधिकृत (Public Health Officer) पदको प्रथम पत्रमा सोधिएका प्रश्नहरु",
@@ -1544,6 +1600,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/312/388",
         "coverUrl": "https://i.ibb.co/yFtygBQQ/public-health-officer-4edcabbe384db2de.jpg",
         "fileSize": "4 MB"
+      },
+      {
+        "title": "Sudurpashchim PSC Public Health Officer First Paper (2083-05-24 BS)",
+        "year": "2083",
+        "examDate": "2083-05-24",
+        "sourceUrl": "https://merohealthline.com/past-questions-su-pa-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Sudurpashchim PSC",
+        "paper": "First Paper",
+        "setKey": "B",
+        "sourceImageCount": 8,
+        "classification": "original scan with unofficial answer markings",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -1663,7 +1733,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Staff Nurse question papers grouped from Shisir Library.",
+    "description": "Staff Nurse question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "संघीय लोक सेवा आयोगले 2082-02-06 गते लिएको स्टाफ नर्स पदको परीक्षामा सोधिएका प्रश्नहरु",
@@ -1768,6 +1838,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/193/97",
         "coverUrl": "https://i.ibb.co/pB3kTSb1/shisir-pdf-d0d2a12ea8b26e3f.jpg",
         "fileSize": "11.22 MB"
+      },
+      {
+        "title": "Federal PSC Staff Nurse First Paper (2083-03-09 BS)",
+        "year": "2083",
+        "examDate": "2083-03-09",
+        "sourceUrl": "https://merohealthline.com/staff-nurse-loksewa-past-question-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Federal PSC",
+        "paper": "First Paper",
+        "setKey": "B",
+        "sourceImageCount": 4,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },

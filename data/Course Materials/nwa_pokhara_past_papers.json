@@ -1,0 +1,88 @@
+[
+  {
+    "id": "nwa-pokhara-bba-past-papers",
+    "title": "Pokhara University BBA Past Question Paper Bundles",
+    "collection_name": "BBA Past Question Papers",
+    "author": "Nepal Western Management and Engineering College (NWA)",
+    "language": "en",
+    "country": "np",
+    "source": "nwa-pokhara-past-papers",
+    "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+    "category": "Question Papers",
+    "keywords": [
+      "Pokhara University",
+      "BBA",
+      "past examination",
+      "question papers"
+    ],
+    "scrapedAt": "2026-12-29T07:55:50.298382+00:00",
+    "description": "Institution-hosted semester bundles. Each nested entry is one PDF bundle of multiple past subject papers; individual course overlap across programs is possible. Year is AD as printed by Pokhara University. No PDF hosted by YoBook.",
+    "question_papers": [
+      {
+        "title": "Pokhara University BBA BBA-FIn-2024 past-paper bundle",
+        "year": "2024",
+        "yearCalendar": "AD",
+        "semester": "Fall",
+        "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+        "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-Finance/BBA_BBA-FIn-2024.pdf",
+        "publisher": "Nepal Western Management and Engineering College (NWA)",
+        "examAuthority": "Pokhara University",
+        "pageCount": 14,
+        "sourceType": "institution-hosted past-exam PDF bundle",
+        "rightsNote": "NWA college public PDF link only; no redistribution license established; no rehosting.",
+        "verification": {
+          "httpStatus": 200,
+          "pdfMagic": "%PDF-1.7",
+          "examHeaders": [
+            {
+              "page": 1,
+              "header": [
+                "Level: Bachelor Semester: Fall Year: 2024",
+                "Programme: BBA/BBA (Finance) Full Marks: 100",
+                "Course: Basic Mathematics Pass Marks: 45"
+              ]
+            },
+            {
+              "page": 5,
+              "header": [
+                "Level: Bachelor Semester: Fall Year: 2024",
+                "Programme: BBA/BBA(Finance)/BBA-TT Full Marks: 100",
+                "Course: Behavioral Science Pass Marks: 45"
+              ]
+            },
+            {
+              "page": 8,
+              "header": [
+                "Level: Bachelor Semester: Fall Year: 2024",
+                "Programme: BBA/BBA(Finance)/BBA-TT Full Marks: 100",
+                "Course: English (New) Pass Marks: 45"
+              ]
+            },
+            {
+              "page": 10,
+              "header": [
+                "Level: Bachelor Semester: Fall Year: 2024",
+                "Programme: BBA/BBA-TT/BBA (Finance) Full Marks: 100",
+                "Course: IT for Business Pass Marks: 45"
+              ]
+            },
+            {
+              "page": 12,
+              "header": [
+                "Level: Bachelor Semester: Fall Year: 2024",
+                "Programme: BBA/BBA(Finance)/BBA-TT Full Marks: 100",
+                "Course: Principles of Management (New) Pass Marks: 45"
+              ]
+            }
+          ]
+        },
+        "program": "BBA",
+        "accessType": "external-link-only",
+        "classification": "Administered university exam bundle (five courses)"
+      }
+    ],
+    "publisher": "Nepal Western Management and Engineering College (NWA)",
+    "materialType": "Past Question Paper",
+    "accessType": "external-link-only"
+  }
+]

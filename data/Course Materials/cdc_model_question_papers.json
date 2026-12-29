@@ -1,0 +1,94 @@
+[
+  {
+    "id": "cdc-grade-10-model-questions-2083",
+    "title": "CDC Grade 10 Model Question Papers (2083 BS)",
+    "collection_name": "Grade 10 Model Questions",
+    "author": "Curriculum Development Centre, Government of Nepal",
+    "language": "ne",
+    "country": "np",
+    "source": "cdc-model-questions",
+    "sourceUrl": "https://www.moecdc.gov.np/category/73/?page=1",
+    "category": "Question Papers",
+    "keywords": [
+      "CDC Nepal",
+      "Grade 10",
+      "Model Questions",
+      "Specification Table",
+      "2083"
+    ],
+    "scrapedAt": "2026-12-28T19:49:15.212688+00:00",
+    "description": "Official CDC specification tables and model questions, not actual administered exams. Documents are linked from the original government source, not hosted. Years are Bikram Sambat; Grade 9 Economics is marked 2082 in the official source even though published on the website in 2083.",
+    "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+    "question_papers": [
+      {
+        "title": "Grade 10 Economics: Specification Table and Model Questions",
+        "year": "2083",
+        "readUrl": "https://giwmscdnone.gov.np/media/pdf_upload/GRID-ECO-10-083_potd9to.pdf",
+        "sourceUrl": "https://www.moecdc.gov.np/content/700/grid-10-economics-83/",
+        "publisher": "Curriculum Development Centre, Ministry of Education, Science and Technology, Government of Nepal",
+        "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+        "subject": "Economics"
+      },
+      {
+        "title": "Grade 10 Optional Mathematics: Specification Table, Model Question Paper and Answer Key",
+        "year": "2083",
+        "readUrl": "https://giwmscdnone.gov.np/media/pdf_upload/grid-Opt.%20Math-G10_tbyfxae.pdf",
+        "sourceUrl": "https://www.moecdc.gov.np/content/659/class-10th-optional-mathematics-specification-table--model/",
+        "publisher": "Curriculum Development Centre, Ministry of Education, Science and Technology, Government of Nepal",
+        "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+        "subject": "Optional Mathematics"
+      },
+      {
+        "title": "Grade 10 Optional Computer Science: Specification Table, Model Question Paper and Answer Key",
+        "year": "2083",
+        "readUrl": "https://giwmscdnone.gov.np/media/pdf_upload/Computer%20Science%20grid_9080yt7.pdf",
+        "sourceUrl": "https://www.moecdc.gov.np/content/658/class-10-computer-science-optional-subject-specification/",
+        "publisher": "Curriculum Development Centre, Ministry of Education, Science and Technology, Government of Nepal",
+        "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+        "subject": "Optional Computer Science"
+      }
+    ],
+    "grade": 10,
+    "curriculum": "CDC Nepal",
+    "materialType": "Model Question Paper / Specification Table",
+    "publisher": "Curriculum Development Centre, Government of Nepal",
+    "accessType": "external-link-only"
+  },
+  {
+    "id": "cdc-grade-9-model-questions-2082",
+    "title": "CDC Grade 9 Model Question Papers (2082 BS)",
+    "collection_name": "Grade 9 Model Questions",
+    "author": "Curriculum Development Centre, Government of Nepal",
+    "language": "ne",
+    "country": "np",
+    "source": "cdc-model-questions",
+    "sourceUrl": "https://www.moecdc.gov.np/category/73/?page=1",
+    "category": "Question Papers",
+    "keywords": [
+      "CDC Nepal",
+      "Grade 9",
+      "Model Questions",
+      "Specification Table",
+      "2082"
+    ],
+    "scrapedAt": "2026-12-28T19:49:15.212688+00:00",
+    "description": "Official CDC specification tables and model questions, not actual administered exams. Documents are linked from the original government source, not hosted. Years are Bikram Sambat; Grade 9 Economics is marked 2082 in the official source even though published on the website in 2083.",
+    "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+    "question_papers": [
+      {
+        "title": "Grade 9 Economics: Specification Table and Model Questions",
+        "year": "2082",
+        "readUrl": "https://giwmscdnone.gov.np/media/pdf_upload/RS11136_%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%20%E0%A5%AF%20%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A4%BE%20%E0%A4%B0%20%E0%A4%A8%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A4%B9%E0%A4%B0%E0%A5%81%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8_3ew2awb.pdf",
+        "sourceUrl": "https://www.moecdc.gov.np/content/452/septemo-schedule-and-sample-questions-2082--class/",
+        "publisher": "Curriculum Development Centre, Ministry of Education, Science and Technology, Government of Nepal",
+        "rightsNote": "Public government source link; redistribution license not established. Link only, no PDF copy or rehosting.",
+        "subject": "Economics"
+      }
+    ],
+    "grade": 9,
+    "curriculum": "CDC Nepal",
+    "materialType": "Model Question Paper / Specification Table",
+    "publisher": "Curriculum Development Centre, Government of Nepal",
+    "accessType": "external-link-only"
+  }
+]

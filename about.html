@@ -3,349 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About YoBook API</title>
-    <meta name="description" content="About YoBook API, its education data sources, and how developers can use the public API.">
+    <title>About YoBook API | Open learning catalog</title>
+    <meta name="description" content="Discover how YoBook organizes and connects public educational resources in Nepal, from school textbooks to examination papers and research.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/svg+xml" href="/assets/yobook-logo.svg">
+    <link rel="shortcut icon" href="/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="icon" type="image/svg+xml" href="/assets/yobook-logo.svg">
-    <link rel="shortcut icon" href="/favicon.ico">
     <style>
         :root {
+            color-scheme: dark;
             --bg: #0f172a;
-            --surface: rgba(30, 41, 59, 0.72);
-            --surface-2: rgba(255, 255, 255, 0.06);
-            --line: rgba(255, 255, 255, 0.12);
+            --card: #162238;
+            --border: #314056;
             --text: #f8fafc;
-            --muted: #94a3b8;
-            --primary: #3b82f6;
-            --accent: #10b981;
+            --muted: #b0bfd2;
+            --blue: #93c5fd;
+            --accent: #6ee7b7;
+            --warm: #fed7aa;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; }
+        html { scroll-padding-top: 6rem; }
         body {
-            min-height: 100vh;
-            background:
-                radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 34rem),
-                radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.14), transparent 32rem),
-                var(--bg);
-            color: var(--text);
-            font-family: Inter, sans-serif;
+            margin: 0; min-height: 100vh; color: var(--text);
+            font-family: Inter, system-ui, sans-serif; line-height: 1.65;
+            background: radial-gradient(ellipse at 20% -10%, #1e3a5f 0, transparent 42%),
+                        radial-gradient(ellipse at 95% 25%, #163b3b 0, transparent 30%), var(--bg);
         }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            border-bottom: 1px solid var(--line);
-            background: rgba(15, 23, 42, 0.86);
-            backdrop-filter: blur(14px);
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .brand,
-        .nav-link,
-        .button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            text-decoration: none;
-            font-weight: 800;
-        }
-
-        .brand {
-            color: var(--primary);
-            font-family: Outfit, sans-serif;
-            font-size: 1.35rem;
-        }
-
-        .brand-logo {
-            width: 2.35rem;
-            height: 2.35rem;
-            border-radius: 0.75rem;
-            box-shadow: 0 10px 28px rgba(59, 130, 246, 0.25);
-        }
-
-        .brand-text {
-            display: grid;
-            gap: 0.05rem;
-        }
-
-        .brand-subtitle {
-            color: var(--muted);
-            font-family: Inter, sans-serif;
-            font-size: 0.68rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 0.65rem;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-        }
-
-        .nav-link,
-        .button {
-            color: var(--text);
-            border: 1px solid var(--line);
-            background: var(--surface-2);
-            border-radius: 0.75rem;
-            padding: 0.65rem 0.8rem;
-            font-size: 0.88rem;
-        }
-
-        .nav-link.primary,
-        .button.primary {
-            background: var(--primary);
-            border-color: var(--primary);
-            color: white;
-        }
-
-        .nav-link:hover,
-        .button:hover {
-            border-color: var(--primary);
-        }
-
-        main {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: clamp(2rem, 5vw, 4rem) 2rem 3rem;
-        }
-
-        .hero {
-            min-height: 54vh;
-            display: grid;
-            align-content: center;
-            gap: 1.4rem;
-            padding-bottom: 2rem;
-        }
-
-        .eyebrow {
-            width: fit-content;
-            color: #bfdbfe;
-            border: 1px solid rgba(59, 130, 246, 0.36);
-            background: rgba(59, 130, 246, 0.12);
-            border-radius: 999px;
-            padding: 0.45rem 0.75rem;
-            font-size: 0.78rem;
-            font-weight: 800;
-            text-transform: uppercase;
-        }
-
-        h1,
-        h2 {
-            font-family: Outfit, sans-serif;
-            line-height: 1.08;
-        }
-
-        h1 {
-            max-width: 920px;
-            font-size: clamp(2.6rem, 7vw, 5.8rem);
-        }
-
-        h2 {
-            font-size: 1.35rem;
-            margin-bottom: 0.7rem;
-        }
-
-        p {
-            color: var(--muted);
-            line-height: 1.7;
-            max-width: 820px;
-        }
-
-        .hero p {
-            font-size: 1.08rem;
-        }
-
-        .actions {
-            display: flex;
-            gap: 0.75rem;
-            flex-wrap: wrap;
-            margin-top: 0.35rem;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 0.9rem;
-            margin: 1rem 0 1.6rem;
-        }
-
-        .stat,
-        .panel {
-            border: 1px solid var(--line);
-            background: var(--surface);
-            border-radius: 0.9rem;
-        }
-
-        .stat {
-            padding: 1rem;
-        }
-
-        .stat strong {
-            display: block;
-            font-family: Outfit, sans-serif;
-            font-size: 1.65rem;
-            margin-bottom: 0.25rem;
-        }
-
-        .stat span {
-            color: var(--muted);
-            font-size: 0.78rem;
-            font-weight: 800;
-            text-transform: uppercase;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 1rem;
-        }
-
-        .panel {
-            padding: 1.25rem;
-        }
-
-        .panel ul {
-            display: grid;
-            gap: 0.7rem;
-            padding-left: 1.1rem;
-            color: var(--muted);
-            line-height: 1.6;
-        }
-
-        .code {
-            display: block;
-            margin-top: 0.9rem;
-            padding: 0.9rem;
-            border: 1px solid var(--line);
-            background: #0b1220;
-            border-radius: 0.7rem;
-            color: #dbeafe;
-            overflow-x: auto;
-            font-family: Consolas, "SFMono-Regular", monospace;
-            font-size: 0.9rem;
-        }
-
-        .note {
-            margin-top: 1rem;
-            border-left: 3px solid var(--accent);
-        }
-
-        footer {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 2rem 2.5rem;
-            color: var(--muted);
-        }
-
-        footer a {
-            color: var(--text);
-        }
-
-        @media (max-width: 820px) {
-            nav {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .grid,
-            .stats {
-                grid-template-columns: 1fr;
-            }
-        }
+        a { color: var(--blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+        p { margin: 0; color: var(--muted); }
+        h1, h2, h3 { margin: 0; line-height: 1.18; font-family: Outfit, Inter, system-ui, sans-serif; }
+        .wrap { max-width: 1160px; width: calc(100% - 3rem); margin-inline: auto; }
+        .skip { position: absolute; top: -5rem; left: 1rem; z-index: 20; padding: .6rem 1rem; color: #0f172a; background: var(--accent); }
+        .skip:focus { top: 1rem; }
+        header { position: sticky; top: 0; z-index: 10; background: #0f172af2; border-bottom: 1px solid var(--border); backdrop-filter: blur(12px); }
+        nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-block: .85rem; }
+        .brand { color: var(--text); font: 700 1.25rem Outfit, system-ui, sans-serif; display: inline-flex; align-items: center; gap: .7rem; }
+        .brand img { border-radius: .65rem; }
+        .brand small { display: block; color: var(--muted); font: 500 .7rem Inter, system-ui, sans-serif; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: .4rem; }
+        .nav-links a { color: var(--muted); padding: .45rem .75rem; border: 1px solid transparent; border-radius: .65rem; font-weight: 600; font-size: .88rem; }
+        .nav-links a[aria-current="page"] { color: var(--text); background: #1f3351; border-color: #355174; }
+        main { padding-block: clamp(2rem, 5vw, 4rem) 4rem; }
+        section { margin-top: 3.25rem; }
+        .hero { margin: 0; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+        .tag { display: inline-flex; align-items: center; gap: .45rem; color: var(--accent); font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; }
+        .tag::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); }
+        h1 { font-size: clamp(2.55rem, 5.6vw, 4.75rem); margin: .75rem 0 1.1rem; letter-spacing: -.035em; }
+        h1 span { color: var(--blue); }
+        .lede { font-size: clamp(1.03rem, 1.5vw, 1.2rem); max-width: 62ch; }
+        .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+        .button { display: inline-flex; align-items: center; gap: .5rem; padding: .65rem 1rem; min-height: 2.8rem; border-radius: .7rem; background: #20314a; border: 1px solid #3d536f; color: var(--text); font-size: .9rem; font-weight: 700; }
+        .button.primary { color: #102542; background: var(--blue); border-color: var(--blue); }
+        .hero-card { position: relative; overflow: hidden; padding: 1.75rem; background: linear-gradient(140deg, #263854, #19283c 55%, #16403e); border: 1px solid #36546b; border-radius: 1.4rem; }
+        .hero-card img { display: block; width: 90px; height: 90px; margin-bottom: 1.25rem; }
+        .hero-card h2 { font-size: 1.5rem; }
+        .hero-card p { margin-top: .7rem; }
+        .labels { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.3rem; }
+        .labels span { font-size: .75rem; font-weight: 650; border: 1px solid #48647a; border-radius: 2rem; padding: .28rem .65rem; color: #d5e6f7; }
+        .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.15rem; }
+        .section-heading h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); margin-bottom: .3rem; }
+        .section-heading p { font-size: .93rem; max-width: 66ch; }
+        .stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .8rem; }
+        .stat, .card { border: 1px solid var(--border); border-radius: 1rem; padding: 1.2rem; background: var(--card); min-width: 0; }
+        .stat strong { color: var(--blue); display: block; font: 700 clamp(1.65rem, 3vw, 2.25rem) Outfit, system-ui, sans-serif; line-height: 1.2; }
+        .stat span { display: block; margin: .45rem 0 .15rem; font-size: .91rem; color: var(--text); font-weight: 650; }
+        .stat small { color: var(--muted); font-size: .77rem; }
+        .status { font-size: .78rem; color: var(--muted); margin-top: .65rem; }
+        .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
+        .card .number { display: inline-flex; border-radius: .5rem; color: var(--accent); padding: .2rem .55rem; background: #153c39; font-weight: 800; font-size: .75rem; margin-bottom: .8rem; }
+        .card h3 { font-size: 1.3rem; margin-bottom: .5rem; }
+        .card p { font-size: .94rem; }
+        .split { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+        .source-list { padding: 0; list-style: none; margin: 1rem 0 0; display: grid; gap: .65rem; }
+        .source-list li { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem .65rem; padding-bottom: .65rem; border-bottom: 1px solid var(--border); }
+        .source-list li:last-child { padding-bottom: 0; border: 0; }
+        .source-list strong { color: var(--text); font-size: .92rem; }
+        .source-list span { color: var(--muted); font-size: .83rem; }
+        .consumer { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,.8fr); gap: 1.5rem; background: linear-gradient(120deg, #1c304b, #183937); border-color: #38646a; padding: clamp(1.25rem, 3vw, 2rem); }
+        .consumer h3 { font-size: 1.8rem; margin-top: .55rem; }
+        .consumer p { max-width: 66ch; }
+        .consumer aside { align-self: center; display: grid; gap: .55rem; padding: .9rem; background: #102536a6; border: 1px solid #38566a; border-radius: .75rem; }
+        .consumer aside span { font-size: .74rem; font-weight: 750; color: var(--accent); letter-spacing: .07em; text-transform: uppercase; }
+        code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; color: #dbeafe; font-size: .82rem; }
+        .example { display: block; background: #0b1425; border: 1px solid var(--border); border-radius: .65rem; padding: .85rem; margin-top: .75rem; }
+        .notice { border-left: 4px solid var(--warm); }
+        footer { border-top: 1px solid var(--border); background: #101b2c; padding: 1.5rem 0; font-size: .85rem; }
+        .footer-row { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+        @media (max-width: 800px) { .hero, .consumer { grid-template-columns: 1fr; } .stats, .grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .hero-card { padding: 1.3rem; } header { position: static; } }
+        @media (max-width: 520px) { .wrap { width: calc(100% - 2rem); } nav { gap: .55rem; } .nav-links { gap: .2rem; } .nav-links a { padding: .4rem .5rem; font-size: .79rem; } .stats { gap: .55rem; } .stat { padding: .85rem; } .grid, .split { grid-template-columns: 1fr; } section { margin-top: 2.35rem; } .actions .button { justify-content: center; flex: 1 1 auto; } }
     </style>
 </head>
 <body>
-    <nav>
-        <a href="/" class="brand">
-            <img class="brand-logo" src="/assets/yobook-logo.svg" alt="" width="38" height="38">
-            <span class="brand-text">
-                <span>YoBook API</span>
-                <span class="brand-subtitle">Open learning catalog</span>
-            </span>
-        </a>
-        <div class="nav-links">
-            <a class="nav-link" href="/"><i data-lucide="book-open"></i> Catalog</a>
-            <a class="nav-link primary" href="/about.html"><i data-lucide="info"></i> About</a>
-            <a class="nav-link" href="/playground.html"><i data-lucide="terminal"></i> Playground</a>
-            <a class="nav-link" href="/docs" target="_blank"><i data-lucide="file-code-2"></i> Docs</a>
-            <a class="nav-link" href="/data/all_books.json" target="_blank"><i data-lucide="database"></i> Dataset</a>
-        </div>
-    </nav>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <nav class="wrap" aria-label="Main navigation">
+            <a href="/" class="brand"><img src="/assets/yobook-logo.svg" alt="" width="39" height="39"><span>YoBook API<small>Open learning catalog</small></span></a>
+            <div class="nav-links">
+                <a href="/">Catalog</a>
+                <a href="/about.html" aria-current="page">About</a>
+                <a href="/playground.html">Playground</a>
+                <a href="/docs">Docs</a>
+                <a href="/data/all_books.json">Dataset</a>
+            </div>
+        </nav>
+    </header>
 
-    <main>
-        <section class="hero">
-            <span class="eyebrow">About the project</span>
-            <h1>Reliable public education metadata, shaped for real learning tools.</h1>
-            <p>YoBook API keeps public textbook and learning-resource metadata searchable, testable, and reusable for students, teachers, schools, researchers, and developers building around Nepal education resources.</p>
-            <div class="actions">
-                <a class="button primary" href="/"><i data-lucide="search"></i> Browse catalog</a>
-                <a class="button" href="/playground.html"><i data-lucide="play"></i> Test the API</a>
+    <main id="main" class="wrap">
+        <section class="hero" aria-labelledby="hero-title">
+            <div>
+                <span class="tag">Education, made discoverable</span>
+                <h1 id="hero-title">Open resources.<br><span>Better access.</span></h1>
+                <p class="lede">YoBook helps learners, educators and developers discover Nepal's public educational resources through one searchable catalog and a simple, open-source API.</p>
+                <div class="actions">
+                    <a href="/" class="button primary">Explore the catalog &rarr;</a>
+                    <a href="/playground.html" class="button">Try the API</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <img src="/assets/yobook-logo-sunrise.svg" alt="" width="90" height="90">
+                <h2>Learning resources, connected.</h2>
+                <p>From school textbooks and teaching guides to exams, research and audio. Explore links to original publishers, all organized in one catalog.</p>
+                <div class="labels"><span>Open source</span><span>Publisher credit</span><span>Developer friendly</span></div>
             </div>
         </section>
 
-        <section class="stats" aria-label="Project highlights">
-            <article class="stat"><strong>14k+</strong><span>Raw records checked</span></article>
-            <article class="stat"><strong>16</strong><span>Active sources</span></article>
-            <article class="stat"><strong>12</strong><span>School grades</span></article>
-            <article class="stat"><strong>Open</strong><span>API and dataset</span></article>
+        <section aria-labelledby="stats-title">
+            <div class="section-heading"><div><h2 id="stats-title">Catalog at a glance</h2><p>Inventory for the deployment you are browsing. Books and research are separate collections.</p></div><a href="/api/stats">View catalog statistics &rarr;</a></div>
+            <div class="stats">
+                <article class="stat"><strong id="book-count">—</strong><span>Catalog records</span><small>Books and learning materials</small></article>
+                <article class="stat"><strong id="research-count">—</strong><span>Research records</span><small>Theses and reports</small></article>
+                <article class="stat"><strong id="source-count">—</strong><span>Catalog sources</span><small>From source metadata</small></article>
+                <article class="stat"><strong>1–12</strong><span>School grades</span><small>Primary and secondary education</small></article>
+            </div>
+            <p class="status" id="stats-status" role="status">Live catalog totals load when the API is available.</p>
         </section>
 
-        <section class="grid">
-            <article class="panel">
-                <h2>What YoBook Does</h2>
-                <p>It turns scattered public education records into a browsable catalog and simple API. The project indexes metadata and source links; original books and media remain with their publishers and providers.</p>
-            </article>
+        <section aria-labelledby="how-title">
+            <div class="section-heading"><div><h2 id="how-title">From source to learner</h2><p>YoBook's purpose is to connect resource discovery with the original source, not replace it.</p></div></div>
+            <div class="grid">
+                <article class="card"><span class="number">01 / Collect</span><h3>Find the resources</h3><p>Collect metadata and links from official education providers and public catalogs, prioritizing CEHRD's grade-wise structure.</p></article>
+                <article class="card"><span class="number">02 / Organize</span><h3>Keep the context</h3><p>Preserve source credit, grade, language, subjects and collection identities. Distinguish model questions from past papers and retain historical editions.</p></article>
+                <article class="card"><span class="number">03 / Connect</span><h3>Make it usable</h3><p>Expose useful search and filters, stable detail links, and eligible file access through the website and the public REST API.</p></article>
+            </div>
+        </section>
 
-            <article class="panel">
-                <h2>Source Priority</h2>
-                <p>CEHRD remains the primary/default source. Other public collections, including Pustakalaya, CDC Library, NCERT, OpenStax, Standard Ebooks, and question-paper collections, are included with clear source attribution.</p>
-            </article>
+        <section aria-labelledby="sources-title">
+            <div class="section-heading"><div><h2 id="sources-title">Rooted in real sources</h2><p>Official and public education collections, with the source information retained wherever available.</p></div><a href="/api/sources">All catalog sources &rarr;</a></div>
+            <div class="split">
+                <article class="card"><h3>Education in Nepal</h3><ul class="source-list">
+                    <li><strong>CEHRD Learning</strong><span>Grade-wise official resources</span></li>
+                    <li><strong>CDC Library</strong><span>Textbooks, teacher guides and curricula</span></li>
+                    <li><strong>E-Pustakalaya</strong><span>Literature, courses, teaching and reference collections</span></li>
+                    <li><strong>TU Central Library</strong><span>Theses and reports</span></li>
+                </ul></article>
+                <article class="card"><h3>Beyond the classroom</h3><ul class="source-list">
+                    <li><strong>NCERT</strong><span>Indian curriculum resources</span></li>
+                    <li><strong>OpenStax &amp; BCcampus</strong><span>Open textbooks</span></li>
+                    <li><strong>Standard Ebooks</strong><span>Public-domain literature</span></li>
+                    <li><strong>Shisir &amp; Question Bank Nepal</strong><span>Grouped education and exam resources</span></li>
+                </ul></article>
+            </div>
+        </section>
 
-            <article class="panel">
-                <h2>What You Can Build</h2>
-                <ul>
-                    <li>Textbook search and discovery pages.</li>
-                    <li>Teacher-resource dashboards and data checks.</li>
-                    <li>Grade, subject, source, and language filters.</li>
-                    <li>Reader experiences for cataloged PDF resources.</li>
-                </ul>
-            </article>
-
-            <article class="panel">
-                <h2>API Example</h2>
-                <p>Use normal HTTP GET requests from any app, website, script, or learning tool.</p>
-                <code class="code">GET /api/books?grade=10&amp;subject=Science</code>
-                <code class="code">GET /api/books?source=ncert-official</code>
+        <section aria-labelledby="built-title">
+            <div class="section-heading"><div><h2 id="built-title">Built with YoBook</h2><p>An education API becomes more useful when applications build on it.</p></div></div>
+            <article class="card consumer">
+                <div>
+                    <span class="tag">Digital learning library</span>
+                    <h3>BitLibrary</h3>
+                    <p>BitLibrary uses YoBook's catalog, individual book records and research-source discovery to help its users find educational and research resources in Nepal.</p>
+                    <div class="actions"><a class="button primary" href="https://bitlibrary.bitnepal.net/" target="_blank" rel="noopener noreferrer">Visit BitLibrary &nearr;</a></div>
+                </div>
+                <aside aria-label="Example integration routes">
+                    <span>Powered by YoBook API</span>
+                    <code>/api/books</code>
+                    <code>/api/books/&lt;id&gt;</code>
+                    <code>/api/research</code>
+                </aside>
             </article>
         </section>
 
-        <section class="panel note">
-            <h2>Attribution And Ownership</h2>
-            <p>The code, normalization logic, and API structure are open source. Textbook PDFs, cover images, trademarks, and original metadata remain owned by their publishers and source providers. If you use the API publicly, crediting "Powered by YoBook API" is appreciated.</p>
+        <section aria-labelledby="developer-title">
+            <div class="section-heading"><div><h2 id="developer-title">For developers</h2><p>Integrate with ordinary HTTP requests. Explore the actual response contracts before building.</p></div></div>
+            <div class="split">
+                <article class="card"><h3>Search the catalog</h3><p>Find books by grade, subject, source and keyword. Use the list item's detail URL for its full record.</p><code class="example">GET /api/books?grade=10&amp;subject=Science</code><div class="actions"><a class="button" href="/playground.html">API playground &rarr;</a></div></article>
+                <article class="card"><h3>Build a learning tool</h3><p>Use stable API endpoints for book details, research, audio and eligible catalog file access.</p><code class="example">GET /api/research?q=education&amp;limit=5</code><div class="actions"><a class="button" href="/docs">API docs &rarr;</a><a class="button" href="/openapi.json">OpenAPI JSON</a></div></article>
+            </div>
+        </section>
+
+        <section class="card notice" aria-labelledby="rights-title">
+            <h3 id="rights-title">Open source, responsible access</h3>
+            <p style="margin-top:.65rem">YoBook's code and catalog normalization are open source. Original textbooks, examination material, covers and publisher metadata remain subject to their providers' terms. Public access is not a redistribution license. Keep source attribution, preserve the project license and notice, and credit applications with “Powered by YoBook API”.</p>
+            <div class="actions"><a class="button" href="https://github.com/Shubhamnpk/yobook-api">View source on GitHub &rarr;</a></div>
         </section>
     </main>
 
-    <footer>
-        <p>Build, test, and inspect everything from the <a href="/playground.html">API playground</a>.</p>
-    </footer>
+    <footer><div class="wrap footer-row"><p>YoBook API · Open learning catalog</p><div class="footer-links"><a href="/">Catalog</a><a href="/playground.html">Playground</a><a href="/docs">Docs</a><a href="https://github.com/Shubhamnpk/yobook-api">GitHub</a></div></div></footer>
 
     <script>
-        lucide.createIcons();
+        (async function loadOverview() {
+            const format = new Intl.NumberFormat('en');
+            const setCount = (id, value) => {
+                if (!Number.isInteger(value) || value < 0) return false;
+                document.getElementById(id).textContent = format.format(value);
+                return true;
+            };
+            const getJson = async (path) => {
+                const response = await fetch(path);
+                if (!response.ok) throw new Error('Catalog unavailable');
+                const result = await response.json();
+                if (!result.success) throw new Error('Catalog unavailable');
+                return result;
+            };
+            const results = await Promise.allSettled([getJson('/api/stats'), getJson('/api/research?limit=1')]);
+            let updated = 0;
+            if (results[0].status === 'fulfilled') {
+                const data = results[0].value.data || {};
+                if (setCount('book-count', data.totalBooks)) updated++;
+                if (data.bySource && typeof data.bySource === 'object' && !Array.isArray(data.bySource)) {
+                    if (setCount('source-count', Object.keys(data.bySource).length)) updated++;
+                }
+            }
+            if (results[1].status === 'fulfilled' && setCount('research-count', results[1].value.meta?.total)) updated++;
+            document.getElementById('stats-status').textContent = updated === 3
+                ? 'Inventory loaded from this deployment’s API.'
+                : updated ? 'Some live totals are unavailable; available totals are shown.'
+                    : 'Live totals are temporarily unavailable. Browse the catalog or API statistics to try again.';
+        })();
     </script>
 </body>
 </html>

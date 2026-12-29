@@ -68,7 +68,14 @@ CATALOG_HELPER_JSON_FILES = {
 }
 THESIS_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tucl_thesis_dissertations.json")
 REPORT_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tu_reports.json")
-TU_RESEARCH_DATA_FILES = (THESIS_DATA_FILE, REPORT_DATA_FILE)
+# Load reviewed additions first so future scraper output takes precedence by ID.
+TU_REFRESH_DIR = os.path.join(DATA_DIR, "Reference Materials", "refresh-2026-12-29")
+TU_RESEARCH_DATA_FILES = (
+    os.path.join(TU_REFRESH_DIR, "tucl_thesis_dissertations.json"),
+    os.path.join(TU_REFRESH_DIR, "tu_reports.json"),
+    THESIS_DATA_FILE,
+    REPORT_DATA_FILE,
+)
 SOURCE_PRIORITY = {
     "cehrd-learning": 0,
     "cehrd-stories": 1,

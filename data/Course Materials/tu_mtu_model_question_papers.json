@@ -1,0 +1,126 @@
+[
+  {
+    "id": "tu-cdft-btech-food-model-2082",
+    "title": "TU B.Tech Food Technology Model Questions (2082 BS)",
+    "collection_name": "B.Tech Food Technology Model Questions",
+    "author": "Tribhuvan University, Central Department of Food Technology",
+    "language": "en",
+    "country": "np",
+    "source": "tu-cdft-model-questions",
+    "sourceUrl": "https://cdft.tu.edu.np/pages/old-questions-2576",
+    "category": "Question Papers",
+    "keywords": [
+      "Nepal",
+      "TU",
+      "Food Technology",
+      "Model Questions",
+      "2082"
+    ],
+    "scrapedAt": "2026-12-28T19:57:33.355886+00:00",
+    "description": "Official model-question bundle for B.Tech Food, second year, fourth semester. The document itself identifies 2082 BS.",
+    "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+    "question_papers": [
+      {
+        "title": "B.Tech Food, Second Year Fourth Semester Model Question Bundle",
+        "year": "2082",
+        "readUrl": "https://portal.tu.edu.np/medias/2026_08_21_15_40_51.pdf",
+        "sourceUrl": "https://cdft.tu.edu.np/pages/old-questions-2576",
+        "publisher": "Tribhuvan University, Central Department of Food Technology",
+        "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+        "accessType": "external-link-only",
+        "materialType": "Model Question Paper"
+      }
+    ],
+    "publisher": "Tribhuvan University, Central Department of Food Technology",
+    "accessType": "external-link-only",
+    "materialType": "Model Question Paper",
+    "level": "Higher Education"
+  },
+  {
+    "id": "tu-cdft-mtech-food-entrance-model",
+    "title": "TU M.Tech Food Technology Entrance Model Questions",
+    "collection_name": "M.Tech Food Technology Entrance Model Questions",
+    "author": "Tribhuvan University, Central Department of Food Technology",
+    "language": "en",
+    "country": "np",
+    "source": "tu-cdft-model-questions",
+    "sourceUrl": "https://cdft.tu.edu.np/pages/old-questions-2576",
+    "category": "Question Papers",
+    "keywords": [
+      "Nepal",
+      "TU",
+      "M.Tech",
+      "Food Technology",
+      "Entrance",
+      "Model Questions"
+    ],
+    "scrapedAt": "2026-12-28T19:57:33.355886+00:00",
+    "description": "Official published entrance model resources for M.Tech Food Technology and bridge-course entrance. Exam year is unspecified in their published title, so year remains null.",
+    "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+    "question_papers": [
+      {
+        "title": "M.Tech Food Technology Entrance Exam Model Question",
+        "year": null,
+        "readUrl": "https://portal.tu.edu.np/medias/2025_12_09_10_06_43.pdf",
+        "sourceUrl": "https://cdft.tu.edu.np/pages/old-questions-2576",
+        "publisher": "Tribhuvan University, Central Department of Food Technology",
+        "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+        "accessType": "external-link-only",
+        "materialType": "Model Question Paper"
+      },
+      {
+        "title": "M.Tech Food Technology Bridge Course Entrance Exam Model Question",
+        "year": null,
+        "readUrl": "https://portal.tu.edu.np/medias/2026_02_05_16_32_00.pdf",
+        "sourceUrl": "https://cdft.tu.edu.np/pages/old-questions-2576",
+        "publisher": "Tribhuvan University, Central Department of Food Technology",
+        "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+        "accessType": "external-link-only",
+        "materialType": "Model Question Paper"
+      }
+    ],
+    "publisher": "Tribhuvan University, Central Department of Food Technology",
+    "accessType": "external-link-only",
+    "materialType": "Model Question Paper",
+    "level": "Higher Education"
+  },
+  {
+    "id": "mtu-mhhm-model-questions-2082",
+    "title": "MTU Master of Hospital and Healthcare Management Model Questions (2082 BS)",
+    "collection_name": "MHHM Model Questions",
+    "author": "Manmohan Technical University, Office of the Controller of Examinations",
+    "language": "en",
+    "country": "np",
+    "source": "mtu-model-questions",
+    "sourceUrl": "https://mtu.edu.np/exam",
+    "category": "Question Papers",
+    "keywords": [
+      "Nepal",
+      "Hospital",
+      "Healthcare",
+      "Management",
+      "MHHM",
+      "Model Questions",
+      "2082"
+    ],
+    "scrapedAt": "2026-12-28T19:57:33.355886+00:00",
+    "description": "Official second-semester model-question bundle, exam year 2082 BS as printed on first paper (Bhadra), regardless of later website publication date.",
+    "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+    "question_papers": [
+      {
+        "title": "Master of Hospital and Healthcare Management, second semester model-question bundle",
+        "year": "2082",
+        "readUrl": "https://mtu.edu.np/storage/model_questions/u3TjNphHPhVYY5RZ5JykAeCuHakCUrkHAFspKsMZ.pdf",
+        "sourceUrl": "https://mtu.edu.np/exam",
+        "publisher": "Manmohan Technical University, Office of the Controller of Examinations",
+        "rightsNote": "Original public institutional link. Redistribution rights not established; no file is copied or rehosted.",
+        "accessType": "external-link-only",
+        "materialType": "Model Question Paper"
+      }
+    ],
+    "publisher": "Manmohan Technical University, Office of the Controller of Examinations",
+    "accessType": "external-link-only",
+    "materialType": "Model Question Paper",
+    "level": "Higher Education"
+  }
+]

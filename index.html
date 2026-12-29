@@ -270,6 +270,8 @@
         }
 
         .chip {
+            color: inherit;
+            font-family: inherit;
             background: var(--glass);
             border: 1px solid var(--glass-border);
             border-radius: 0.75rem;
@@ -1376,6 +1378,47 @@
                 grid-template-columns: 1fr;
             }
         }
+        [hidden] { display: none !important; }
+        .catalog-nav { max-width: 1400px; padding: 0 2rem; margin: 1.4rem auto 0; display: flex; gap: .6rem; }
+        .catalog-tab { display: inline-flex; align-items: center; gap: .55rem; padding: .75rem 1.2rem; background: var(--glass); color: var(--text-muted); border: 1px solid var(--glass-border); border-radius: .8rem; font-size: .95rem; font-weight: 800; cursor: pointer; }
+        .catalog-tab.active { color: var(--text-main); background: rgba(59,130,246,.18); border-color: var(--primary); }
+        .catalog-tab:focus-visible, .paper-action:focus-visible, .paper-control:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+        .papers-catalog { max-width: 1400px; margin: 1.3rem auto 3rem; padding: 0 2rem; }
+        .papers-hero { display: flex; justify-content: space-between; align-items: center; gap: 1.4rem; padding: 1.7rem; border: 1px solid var(--glass-border); border-radius: 1.2rem; background: linear-gradient(110deg, rgba(59,130,246,.15), rgba(16,185,129,.065)); }
+        .paper-eyebrow { color: #93c5fd; font-size: .72rem; letter-spacing: .15em; font-weight: 800; }
+        .papers-hero h1 { font-family: 'Outfit', Inter, sans-serif; font-size: clamp(1.7rem, 3vw, 2.5rem); margin: .35rem 0; }
+        .papers-hero p { color: var(--text-muted); max-width: 720px; line-height: 1.6; }
+        .papers-total { border-left: 1px solid var(--glass-border); padding-left: 1.5rem; flex-shrink: 0; display: grid; gap: .35rem; }
+        .papers-total strong { font-size: 2rem; color: #93c5fd; }
+        .papers-total span { font-size: .78rem; color: var(--text-muted); font-weight: 700; }
+        .papers-filter-panel { margin-top: 1rem; padding: 1.3rem; border: 1px solid var(--glass-border); border-radius: 1.1rem; background: var(--bg-card); }
+        .paper-search-row { display: flex; align-items: end; gap: .75rem; }
+        .paper-search-label { flex: 1; }
+        .paper-facets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; margin-top: 1rem; }
+        .papers-filter-panel label { display: grid; gap: .45rem; min-width: 0; color: var(--text-muted); font-size: .79rem; font-weight: 800; }
+        .paper-control { width: 100%; min-height: 44px; padding: .75rem; color: var(--text-main); background: #172237; border: 1px solid var(--glass-border); border-radius: .65rem; font-size: .87rem; }
+        .paper-control option { background: #172237; color: var(--text-main); }
+        #paperClear { min-height: 44px; flex-shrink: 0; }
+        .paper-hint { color: var(--text-muted); font-size: .77rem; margin-top: .9rem; line-height: 1.5; }
+        .papers-results-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin: 1.5rem 0 .7rem; color: var(--text-muted); font-size: .85rem; }
+        .papers-results-head p { color: var(--text-main); font-weight: 700; }
+        .paper-card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .9rem; }
+        .paper-result-card { padding: 1.15rem; min-width: 0; display: flex; flex-direction: column; gap: .75rem; background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: 1rem; }
+        .paper-result-card h2 { font-size: 1.02rem; line-height: 1.5; overflow-wrap: anywhere; }
+        .paper-badges { display: flex; flex-wrap: wrap; gap: .4rem; }
+        .paper-tag { background: var(--glass); color: var(--text-muted); font-size: .69rem; font-weight: 800; border-radius: 1rem; padding: .3rem .6rem; }
+        .paper-tag.past { color: #86efac; background: rgba(34,197,94,.12); }
+        .paper-tag.model { color: #fde68a; background: rgba(234,179,8,.12); }
+        .paper-tag.supplementary { color: #c4b5fd; background: rgba(139,92,246,.12); }
+        .paper-result-details { display: grid; gap: .4rem; color: var(--text-muted); font-size: .8rem; line-height: 1.4; overflow-wrap: anywhere; }
+        .paper-result-details strong { color: var(--text-main); font-weight: 700; }
+        .paper-result-card .paper-actions { justify-content: flex-start; margin-top: auto; padding-top: .4rem; }
+        .paper-result-card .paper-action { min-height: 42px; }
+        .paper-status { grid-column: 1/-1; text-align: center; padding: 2.5rem; color: var(--text-muted); border: 1px dashed var(--glass-border); border-radius: 1rem; }
+        .paper-pagination { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1.35rem; color: var(--text-muted); font-size: .85rem; }
+        .paper-pagination button:disabled { opacity: .45; cursor: default; }
+        @media (max-width: 1000px) { .paper-facets { grid-template-columns: repeat(2,minmax(0,1fr)); } .paper-card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+        @media (max-width: 560px) { .catalog-nav,.papers-catalog { padding: 0 1rem; } .papers-hero { flex-direction: column; align-items: flex-start; padding: 1rem; } .papers-total { border-left: 0; padding: 0; } .paper-facets,.paper-card-grid { grid-template-columns: 1fr; } .paper-search-row { align-items: stretch; flex-direction: column; } .papers-results-head span { display: none; } }
     </style>
 </head>
 <body>
@@ -1388,7 +1431,7 @@
                 <span class="brand-subtitle">Open learning catalog</span>
             </span>
         </a>
-        <div class="nav-center">
+        <div class="nav-center" id="bookNavSearch">
             <div class="search-container">
                 <i data-lucide="search" class="search-icon"></i>
                 <input type="text" id="searchInput" class="search-input" placeholder="Search CEHRD books, subjects, grades, keywords...">
@@ -1424,25 +1467,62 @@
         </div>
     </nav>
 
-    <main>
+    <section class="catalog-nav" aria-label="Browse catalog">
+        <button type="button" id="booksTab" class="catalog-tab active" aria-pressed="true" aria-controls="booksCatalog"><i data-lucide="library-big" size="18"></i> Books</button>
+        <button type="button" id="papersTab" class="catalog-tab" aria-pressed="false" aria-controls="papersCatalog"><i data-lucide="files" size="18"></i> Papers</button>
+    </section>
+    <section id="papersCatalog" class="papers-catalog" hidden aria-labelledby="papersHeading">
+        <header class="papers-hero">
+            <div>
+                <div class="paper-eyebrow">EXAM RESOURCE LIBRARY</div>
+                <h1 id="papersHeading">Find question papers</h1>
+                <p>Explore past exams, model questions and institutional collections. Each result represents one catalog resource; some files contain a bundle of papers.</p>
+            </div>
+            <div class="papers-total"><strong id="paperCatalogTotal">—</strong><span>Catalog resources</span></div>
+        </header>
+        <div class="papers-filter-panel">
+            <div class="paper-search-row">
+                <label class="paper-search-label" for="paperSearch">Search papers
+                    <input id="paperSearch" class="paper-control" type="search" placeholder="Search a subject, exam, university, or title...">
+                </label>
+                <button id="paperClear" class="paper-action" type="button"><i data-lucide="rotate-ccw" size="15"></i> Clear filters</button>
+            </div>
+            <div class="paper-facets">
+                <label for="paperAuthority">Exam authority / university<select id="paperAuthority" class="paper-control"><option value="">All authorities</option></select></label>
+                <label for="paperSubject">Subject / program / topic<select id="paperSubject" class="paper-control"><option value="">All subjects and programs</option></select></label>
+                <label for="paperYear">Year<select id="paperYear" class="paper-control"><option value="">All years</option></select></label>
+                <label for="paperKind">Resource type<select id="paperKind" class="paper-control"><option value="">All resource types</option></select></label>
+            </div>
+            <p class="paper-hint">Unknown metadata remains unclassified. Year labels distinguish BS (Bikram Sambat), AD and records where the calendar is not recorded.</p>
+        </div>
+        <div class="papers-results-head"><p id="paperResultMeta" role="status" aria-live="polite">Loading papers…</p><span>Source-linked access</span></div>
+        <div id="paperGrid" class="paper-card-grid" aria-label="Question paper results"></div>
+        <div class="paper-pagination" aria-label="Paper results pages">
+            <button id="paperPrev" type="button" class="paper-action" disabled>Previous</button>
+            <span id="paperPageStatus">Page 1</span>
+            <button id="paperNext" type="button" class="paper-action" disabled>Next</button>
+        </div>
+    </section>
+
+    <main id="booksCatalog">
         <!-- Sidebar Filters -->
         <aside class="filters">
             <div class="filter-group">
                 <h3><i data-lucide="graduation-cap" size="16"></i> Grades</h3>
                 <div class="grade-chips" id="gradeFilter">
-                    <div class="chip active" data-grade="">All</div>
-                    <div class="chip" data-grade="1">1</div>
-                    <div class="chip" data-grade="2">2</div>
-                    <div class="chip" data-grade="3">3</div>
-                    <div class="chip" data-grade="4">4</div>
-                    <div class="chip" data-grade="5">5</div>
-                    <div class="chip" data-grade="6">6</div>
-                    <div class="chip" data-grade="7">7</div>
-                    <div class="chip" data-grade="8">8</div>
-                    <div class="chip" data-grade="9">9</div>
-                    <div class="chip" data-grade="10">10</div>
-                    <div class="chip" data-grade="11">11</div>
-                    <div class="chip" data-grade="12">12</div>
+                    <button type="button" class="chip active" data-grade="" aria-pressed="true">All</button>
+                    <button type="button" class="chip" data-grade="1" aria-pressed="false">1</button>
+                    <button type="button" class="chip" data-grade="2" aria-pressed="false">2</button>
+                    <button type="button" class="chip" data-grade="3" aria-pressed="false">3</button>
+                    <button type="button" class="chip" data-grade="4" aria-pressed="false">4</button>
+                    <button type="button" class="chip" data-grade="5" aria-pressed="false">5</button>
+                    <button type="button" class="chip" data-grade="6" aria-pressed="false">6</button>
+                    <button type="button" class="chip" data-grade="7" aria-pressed="false">7</button>
+                    <button type="button" class="chip" data-grade="8" aria-pressed="false">8</button>
+                    <button type="button" class="chip" data-grade="9" aria-pressed="false">9</button>
+                    <button type="button" class="chip" data-grade="10" aria-pressed="false">10</button>
+                    <button type="button" class="chip" data-grade="11" aria-pressed="false">11</button>
+                    <button type="button" class="chip" data-grade="12" aria-pressed="false">12</button>
                 </div>
             </div>
 
@@ -1589,13 +1669,13 @@
 
     <script>
         // API Base
-        const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
-            ? window.location.origin
-            : 'https://yobook-api.vercel.app';
+        const API_BASE_URL = window.location.origin;
         const API_URL = `${API_BASE_URL}/api`;
         
         // State
         let currentBooks = [];
+        let booksRequestId = 0;
+        let booksController;
         let activePageFlip = null;
         let activeReaderId = 0;
         let readerCleanupFns = [];
@@ -1621,10 +1701,12 @@
 
         // Initial Load
         async function init() {
-            lucide.createIcons();
-            await loadSources();
-            await fetchBooks();
+            window.lucide?.createIcons();
+            // Sources and the selected catalog can load independently.
+            await Promise.all([loadSources().catch(console.warn), fetchBooks()]);
         }
+
+        sourceFilter.querySelector('.source-item[data-source=""]').onclick = () => setFilter('source', '');
 
         // Fetch List of Sources
         async function loadSources() {
@@ -1645,7 +1727,6 @@
                 document.getElementById('overviewSources').textContent = json.data.length;
                 document.getElementById('overviewGrades').textContent = grades.size || 12;
                 document.getElementById('overviewTeacher').textContent = compactNumber(teachingCount);
-                document.querySelector('#sourceFilter .source-item[data-source=""]').onclick = () => setFilter('source', '');
                 document.querySelector('#sourceFilter .source-item[data-source=""]').classList.toggle('active', filters.source === '');
                 
                 json.data.forEach(source => {
@@ -1664,33 +1745,44 @@
 
         // Fetch Books with current filters
         async function fetchBooks() {
+            const requestId = ++booksRequestId;
+            booksController?.abort();
+            booksController = new AbortController();
+            const selected = { ...filters };
             bookGrid.innerHTML = Array(8).fill(0).map(() => '<div class="book-card skeleton" style="height: 350px"></div>').join('');
+            resultMeta.textContent = 'Loading books…';
             
             const params = new URLSearchParams();
-            if (filters.q) params.append('q', filters.q);
-            if (filters.grade) params.append('grade', filters.grade);
-            if (filters.source) params.append('source', filters.source);
+            if (selected.q) params.append('q', selected.q);
+            if (selected.grade) params.append('grade', selected.grade);
+            if (selected.source) params.append('source', selected.source);
             params.append('limit', 100);
 
             try {
-                const resp = await fetch(`${API_URL}/books?${params}`);
+                const resp = await fetch(`${API_URL}/books?${params}`, { signal: booksController.signal });
                 const data = await resp.json();
-                
-                if (data.success) {
-                    currentBooks = data.data;
-                    renderBooks(currentBooks);
-                    const total = data.pagination?.total ?? data.meta?.total ?? currentBooks.length;
-                    resultMeta.innerHTML = filters.q 
-                        ? `Found <strong>${total}</strong> results for "${filters.q}"` 
-                        : `Showing <strong>${total}</strong> books from catalog`;
-                }
+                if (requestId !== booksRequestId) return;
+                if (!resp.ok || !data.success || !Array.isArray(data.data)) throw new Error('Unable to load catalog');
+                currentBooks = data.data;
+                renderBooks(currentBooks);
+                const total = data.meta?.total ?? data.pagination?.total ?? currentBooks.length;
+                const scope = [selected.grade ? `Grade ${selected.grade}` : 'All grades', selected.source ? formatSourceName(selected.source) : 'All sources'].join(' · ');
+                resultMeta.textContent = `${selected.q ? `Found ${total} results for "${selected.q}"` : `Showing ${total} books`} · ${scope}`;
             } catch (err) {
+                if (requestId !== booksRequestId || err.name === 'AbortError') return;
+                currentBooks = [];
+                resultMeta.textContent = 'Unable to load books';
                 bookGrid.innerHTML = `<div style="grid-column: 1/-1; padding: 4rem; text-align: center;">
                     <i data-lucide="alert-circle" size="48" color="var(--error)"></i>
                     <p style="margin-top: 1rem;">Failed to load books. Please try again.</p>
                 </div>`;
-                lucide.createIcons();
+                window.lucide?.createIcons();
             }
+        }
+
+        function formatGrade(grade) {
+            const label = String(grade).trim();
+            return /^\d+$/.test(label) ? `Grade ${label}` : label;
         }
 
         function renderBooks(books) {
@@ -1699,13 +1791,13 @@
                     <i data-lucide="search-x" size="64" style="color: var(--text-muted)"></i>
                     <p style="margin-top: 1rem; color: var(--text-muted);">No books found matching your criteria.</p>
                 </div>`;
-                lucide.createIcons();
+                window.lucide?.createIcons();
                 return;
             }
 
             bookGrid.innerHTML = books.map((book, idx) => `
                 <div class="book-card" onclick="openBook('${book.id}')" style="animation-delay: ${idx * 0.05}s">
-                    ${book.grade ? `<span class="grade-badge">Grade ${book.grade}</span>` : ''}
+                    ${book.grade ? `<span class="grade-badge">${formatGrade(book.grade)}</span>` : ''}
                     ${book.audioUrl ? `<span class="grade-badge"><i data-lucide="headphones" size="12"></i> Audio</span>` : ''}
                     ${book.questionPaperCount ? `<span class="grade-badge"><i data-lucide="files" size="12"></i> ${book.questionPaperCount} Papers</span>` : ''}
                     <div class="book-thumbnail">
@@ -1727,7 +1819,7 @@
                     </div>
                 </div>
             `).join('');
-            lucide.createIcons();
+            window.lucide?.createIcons();
         }
 
         // Filtering Logic
@@ -1737,7 +1829,9 @@
             // Update UI
             if (type === 'grade') {
                 document.querySelectorAll('#gradeFilter .chip').forEach(c => {
-                    c.classList.toggle('active', (c.dataset.grade || '') === String(value));
+                    const active = (c.dataset.grade || '') === String(value);
+                    c.classList.toggle('active', active);
+                    c.setAttribute('aria-pressed', String(active));
                 });
             }
             if (type === 'source') {
@@ -1776,6 +1870,149 @@
             });
         });
 
+        // Resource-level exam library, independent of the existing Books filters.
+        const papersTab = document.getElementById('papersTab');
+        const booksTab = document.getElementById('booksTab');
+        const papersCatalog = document.getElementById('papersCatalog');
+        const booksCatalog = document.getElementById('booksCatalog');
+        const paperGrid = document.getElementById('paperGrid');
+        const paperSearch = document.getElementById('paperSearch');
+        const paperResultMeta = document.getElementById('paperResultMeta');
+        const paperPrev = document.getElementById('paperPrev');
+        const paperNext = document.getElementById('paperNext');
+        const paperSelectors = {
+            authority: document.getElementById('paperAuthority'),
+            subject: document.getElementById('paperSubject'),
+            year: document.getElementById('paperYear'),
+            kind: document.getElementById('paperKind'),
+        };
+        const paperDefaults = { authority: 'All authorities', subject: 'All subjects and programs', year: 'All years', kind: 'All resource types' };
+        const paperKinds = { past: 'Past exam / original scan', model: 'Model / sample', supplementary: 'Solved / supplementary', unknown: 'Not classified' };
+        let paperPage = 1;
+        let paperPages = 1;
+        let paperRequestId = 0;
+        let paperController;
+        let paperSearchTimer;
+        let paperLoaded = false;
+        let papersMode = false;
+
+        function switchCatalog(mode) {
+            papersMode = mode === 'papers';
+            booksCatalog.hidden = papersMode;
+            papersCatalog.hidden = !papersMode;
+            document.getElementById('bookNavSearch').hidden = papersMode;
+            papersTab.classList.toggle('active', papersMode);
+            booksTab.classList.toggle('active', !papersMode);
+            papersTab.setAttribute('aria-pressed', String(papersMode));
+            booksTab.setAttribute('aria-pressed', String(!papersMode));
+            if (papersMode && !paperLoaded) return fetchPapers();
+        }
+
+        function paperYearLabel(paper) {
+            if (!paper.year) return 'Year not recorded';
+            return paper.year + (paper.yearCalendar ? ' ' + paper.yearCalendar : ' · calendar not recorded');
+        }
+
+        function renderPaperCards(papers) {
+            if (!papers.length) {
+                paperGrid.innerHTML = '<div class="paper-status">No papers match these filters. Try choosing fewer filters or clearing your search.</div>';
+                return;
+            }
+            paperGrid.innerHTML = papers.map(paper => {
+                const source = questionPaperSourceUrl({sourceUrl: paper.sourceUrl});
+                const direct = questionPaperSourceUrl({sourceUrl: paper.readUrl});
+                const kind = Object.hasOwn(paperKinds, paper.kind) ? paper.kind : 'unknown';
+                return `
+                    <article class="paper-result-card">
+                        <div class="paper-badges">
+                            <span class="paper-tag ${kind}">${escapeHtml(paperKinds[kind])}</span>
+                            <span class="paper-tag">${escapeHtml(paperYearLabel(paper))}</span>
+                            ${paper.format ? `<span class="paper-tag">${escapeHtml(paper.format)}</span>` : ''}
+                        </div>
+                        <h2>${escapeHtml(paper.title)}</h2>
+                        <div class="paper-result-details">
+                            <div><strong>Authority:</strong> ${escapeHtml(paper.authority || 'Not recorded')}${paper.authorityBasis === 'archive title' ? ' (archive title)' : ''}</div>
+                            <div><strong>${escapeHtml(paper.subjectBasis || 'Subject / program')}:</strong> ${escapeHtml(paper.subject || 'Not recorded')}</div>
+                            <div><strong>Collection:</strong> ${escapeHtml(paper.groupTitle)}</div>
+                            <div><strong>Source credit:</strong> ${escapeHtml(paper.publisher || formatSourceName(paper.source))}</div>
+                            ${paper.classification ? `<div>${escapeHtml(paper.classification)}</div>` : ''}
+                        </div>
+                        <div class="paper-actions">
+                            ${direct ? `<a class="paper-action" href="${escapeHtml(direct)}" target="_blank" rel="noopener noreferrer">Open ${paper.format === 'PDF' ? 'PDF' : 'file'} <i data-lucide="external-link" size="14"></i></a>` : ''}
+                            ${source ? `<a class="paper-action" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">Source <i data-lucide="external-link" size="14"></i></a>` : ''}
+                            <button type="button" class="paper-action" data-paper-group="${escapeHtml(paper.groupId)}">Collection <i data-lucide="files" size="14"></i></button>
+                        </div>
+                    </article>`;
+            }).join('');
+            window.lucide?.createIcons();
+        }
+
+        async function fetchPapers() {
+            const requestId = ++paperRequestId;
+            paperController?.abort();
+            paperController = new AbortController();
+            const params = new URLSearchParams({ page: String(paperPage), limit: '24' });
+            if (paperSearch.value.trim()) params.set('q', paperSearch.value.trim());
+            for (const [name, element] of Object.entries(paperSelectors)) {
+                if (element.value) params.set(name, element.value);
+            }
+            paperResultMeta.textContent = 'Loading papers…';
+            paperGrid.innerHTML = '<div class="paper-status">Loading question papers…</div>';
+            paperPrev.disabled = true;
+            paperNext.disabled = true;
+            try {
+                const response = await fetch(`${API_URL}/papers?${params}`, {signal: paperController.signal});
+                const payload = await response.json();
+                if (requestId !== paperRequestId) return;
+                if (!response.ok || !payload.success || !Array.isArray(payload.data)) throw new Error('Unable to load papers');
+                paperLoaded = true;
+                document.getElementById('paperCatalogTotal').textContent = Number(payload.meta.catalogTotal).toLocaleString();
+                for (const [name, element] of Object.entries(paperSelectors)) {
+                    const value = element.value;
+                    const options = payload.facets[name] || [];
+                    element.innerHTML = `<option value="">${escapeHtml(paperDefaults[name])}</option>` +
+                        options.map(option => `<option value="${escapeHtml(option.value)}">${escapeHtml(option.label)} (${escapeHtml(option.count)})</option>`).join('');
+                    element.value = value;
+                }
+                paperPages = Math.max(1, payload.meta.pages);
+                paperPage = payload.meta.page;
+                paperPrev.disabled = paperPage <= 1;
+                paperNext.disabled = paperPage >= paperPages;
+                document.getElementById('paperPageStatus').textContent = `Page ${paperPage} of ${paperPages}`;
+                const count = payload.meta.total;
+                paperResultMeta.textContent = `${Number(count).toLocaleString()} matching resources · ${payload.data.length} on this page`;
+                renderPaperCards(payload.data);
+            } catch (error) {
+                if (requestId !== paperRequestId || error.name === 'AbortError') return;
+                paperLoaded = false;
+                paperResultMeta.textContent = 'Unable to load papers';
+                paperGrid.innerHTML = '<div class="paper-status">Could not load papers. Clear filters or try the Papers tab again.</div>';
+            }
+        }
+
+        papersTab.addEventListener('click', () => switchCatalog('papers'));
+        booksTab.addEventListener('click', () => switchCatalog('books'));
+        for (const element of Object.values(paperSelectors)) {
+            element.addEventListener('change', () => { clearTimeout(paperSearchTimer); paperPage = 1; fetchPapers(); });
+        }
+        paperSearch.addEventListener('input', () => {
+            clearTimeout(paperSearchTimer);
+            paperSearchTimer = setTimeout(() => { paperPage = 1; fetchPapers(); }, 300);
+        });
+        document.getElementById('paperClear').addEventListener('click', () => {
+            clearTimeout(paperSearchTimer);
+            paperSearch.value = '';
+            Object.values(paperSelectors).forEach(element => { element.value = ''; });
+            paperPage = 1;
+            fetchPapers();
+        });
+        paperPrev.addEventListener('click', () => { if (paperPage > 1) { paperPage--; fetchPapers(); } });
+        paperNext.addEventListener('click', () => { if (paperPage < paperPages) { paperPage++; fetchPapers(); } });
+        paperGrid.addEventListener('click', event => {
+            const button = event.target.closest('[data-paper-group]');
+            if (button) openBook(button.dataset.paperGroup);
+        });
+
         // Grade Chip Handling
         gradeFilter.addEventListener('click', (e) => {
             const chip = e.target.closest('.chip');
@@ -1785,7 +2022,6 @@
         // Modal Logic
         async function openBook(id) {
             let book = currentBooks.find(b => b.id === id);
-            if (!book) return;
 
             try {
                 const resp = await fetch(`${API_URL}/books/${encodeURIComponent(id)}`);
@@ -1797,6 +2033,10 @@
                 console.warn('Using compact book record because detail fetch failed.', err);
             }
 
+            if (!book) {
+                if (papersMode) paperResultMeta.textContent = 'Unable to open the original collection. Source links remain available.';
+                return;
+            }
             const isAudio = Boolean(book.audioUrl);
             const questionPapers = Array.isArray(book.question_papers) ? book.question_papers : [];
             const isPaperCollection = questionPapers.length > 0;
@@ -1807,7 +2047,7 @@
             document.getElementById('detailTitle').textContent = book.titleLocal || book.title;
             document.getElementById('detailSubject').textContent = book.collection_name || book.subject || 'General Reference';
             document.getElementById('detailSource').textContent = formatSourceName(book.source);
-            document.getElementById('detailGrade').textContent = isPaperCollection ? `${questionPapers.length} papers` : (book.grade ? `Class ${book.grade}` : (isAudio ? 'Audio' : 'N/A'));
+            document.getElementById('detailGrade').textContent = isPaperCollection ? `${questionPapers.length} papers` : (book.grade ? formatGrade(book.grade) : (isAudio ? 'Audio' : 'N/A'));
             document.getElementById('detailAuthor').textContent = book.author || 'Unknown';
             document.getElementById('detailLanguage').textContent = formatLanguage(book.language);
 
@@ -1821,7 +2061,7 @@
                 coverEl.innerHTML = `<img src="${book.coverUrl}">`;
             } else {
                 coverEl.innerHTML = `<i data-lucide="book-open" size="64"></i>`;
-                lucide.createIcons();
+                window.lucide?.createIcons();
             }
 
             // Buttons
@@ -1883,7 +2123,7 @@
             } else if (hasResourceItems) {
                 renderBookResources(book, resourceItems);
             }
-            lucide.createIcons();
+            window.lucide?.createIcons();
 
             bookModal.classList.add('active');
             document.body.style.overflow = 'hidden';
@@ -1900,6 +2140,7 @@
                 <div class="paper-list">
                     ${papers.map((paper, index) => {
                         const url = questionPaperUrl(paper);
+                        const sourceUrl = questionPaperSourceUrl(paper);
                         const cover = paper.coverUrl
                             ? `<img class="paper-cover" src="${escapeHtml(paper.coverUrl)}" alt="">`
                             : `<div class="paper-cover" style="display:flex;align-items:center;justify-content:center;"><i data-lucide="file-text" size="20"></i></div>`;
@@ -1908,11 +2149,12 @@
                                 ${cover}
                                 <div>
                                     <div class="paper-title">${escapeHtml(paper.title || `Question Paper ${index + 1}`)}</div>
-                                    <div class="paper-meta">${escapeHtml([paper.year, paper.fileSize].filter(Boolean).join(' · ') || 'Question paper')}</div>
+                                    <div class="paper-meta">${escapeHtml([paper.year, paper.fileSize, paper.classification].filter(Boolean).join(' · ') || 'Question paper')}</div>
                                 </div>
                                 <div class="paper-actions">
                                     ${url ? `<button class="paper-action" type="button" onclick="openQuestionPaper('${escapeJs(url)}', '${escapeJs(paper.title || book.title)}')"><i data-lucide="eye" size="14"></i> Read</button>` : ''}
                                     ${url ? `<a class="paper-action" href="${escapeHtml(url)}" target="_blank" download><i data-lucide="download" size="14"></i> File</a>` : ''}
+                                    ${sourceUrl ? `<a class="paper-action" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Open original publisher page in a new tab"><i data-lucide="external-link" size="14"></i> Source</a>` : ''}
                                 </div>
                             </div>
                         `;
@@ -1954,6 +2196,18 @@
 
         function questionPaperUrl(paper) {
             return paper.readUrl || paper.downloadUrl || paper.url || '';
+        }
+
+        function questionPaperSourceUrl(paper) {
+            if (typeof paper.sourceUrl !== 'string' || !/^https?:\/\//i.test(paper.sourceUrl.trim())) return '';
+            try {
+                const url = new URL(paper.sourceUrl.trim());
+                return url.hostname && !url.username && !url.password && ['http:', 'https:'].includes(url.protocol)
+                    ? url.href
+                    : '';
+            } catch {
+                return '';
+            }
         }
 
         function openQuestionPaper(url, title) {
@@ -2062,7 +2316,7 @@
                     <div class="bookmark-menu" id="bookmarkMenu" aria-label="Saved bookmarks"></div>
                 </div>
             `;
-            lucide.createIcons();
+            window.lucide?.createIcons();
 
             const status = document.getElementById('flipStatus');
             const flipBook = document.getElementById('flipBook');
@@ -2132,7 +2386,7 @@
                     pages.push(pageEl);
                 }
                 updateBookmarkUi();
-                lucide.createIcons();
+                window.lucide?.createIcons();
 
                 activePageFlip = new St.PageFlip(flipBook, {
                     width: 430,
@@ -2381,7 +2635,7 @@
                             bookmarkListButton.classList.remove('active');
                         };
                     });
-                    lucide.createIcons();
+                    window.lucide?.createIcons();
                 }
 
                 function setHighlightMode(enabled) {
@@ -2581,7 +2835,7 @@
                     </div>
                 </div>
             `;
-            lucide.createIcons();
+            window.lucide?.createIcons();
         }
 
         function showEmbeddedReader(url) {
@@ -2604,7 +2858,7 @@
                         </a>
                     </div>
                 `;
-                lucide.createIcons();
+                window.lucide?.createIcons();
                 setTimeout(() => window.open(embedUrl, '_blank'), 900);
                 return;
             }
@@ -2735,6 +2989,16 @@
                 'pustakalaya-other-educational': 'Pustakalaya Other Education',
                 'openstax': 'OpenStax',
                 'standard-ebooks': 'Standard Ebooks',
+                'ncert-official': 'NCERT Official',
+                'cdc-library': 'CDC Library',
+                'bccampus': 'BCcampus',
+                'cdc-official': 'CDC Official',
+                'open-textbook-library': 'Open Textbook Library',
+                'neb-official': 'NEB Official',
+                'cdc-model-questions': 'CDC Model Questions',
+                'mucl-question-papers': 'MU Central Library Question Papers',
+                'tu-cdft-model-questions': 'TU CDFT Model Questions',
+                'mtu-model-questions': 'MTU Model Questions',
                 'cdc-nepal': 'CDC Nepal',
                 'archive-org': 'Internet Archive',
                 'openlibrary': 'Open Library',
@@ -2770,6 +3034,7 @@
         }
 
         init();
+        if (new URLSearchParams(window.location.search || '').get('view') === 'papers') switchCatalog('papers');
     </script>
 </body>
 </html>

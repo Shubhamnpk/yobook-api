@@ -1,0 +1,66 @@
+[
+  {
+    "id": "npc-official-model-questions",
+    "title": "Nepal Pharmacy Council Official Model Questions",
+    "collection_name": "Nepal Pharmacy Council Official Model Questions",
+    "author": "Nepal Pharmacy Council",
+    "publisher": "Nepal Pharmacy Council",
+    "language": "en",
+    "country": "np",
+    "source": "npc-licensing-official",
+    "sourceUrl": "https://www.nepalpharmacycouncil.org.np/syllabus",
+    "category": "Question Papers",
+    "materialType": "Model Question Papers",
+    "keywords": [
+      "Nepal Pharmacy Council Official Model Questions",
+      "npc-licensing-official",
+      "Question Papers"
+    ],
+    "description": "Verified original publisher links; no examination files rehosted. A resource may be a multi-paper bundle.",
+    "question_papers": [
+      {
+        "id": "npc-licensing-c2638ec64112",
+        "title": "Bachelor in Pharmacy Model Questions",
+        "source": "npc-licensing-official",
+        "sourceUrl": "https://www.nepalpharmacycouncil.org.np/syllabus",
+        "readUrl": "https://www.nepalpharmacycouncil.org.np/storage/bod/b6a333c9-22d0-4e5c-8c90-2f5b4fe8afb6.pdf",
+        "author": "Nepal Pharmacy Council",
+        "publisher": "Nepal Pharmacy Council",
+        "examAuthority": "Nepal Pharmacy Council",
+        "category": "Study Materials",
+        "resourceType": "official model questions",
+        "language": "en",
+        "country": "np",
+        "year": null,
+        "yearCalendar": null,
+        "rightsNote": "Original authority PDF link only. No verified redistribution license; not a past exam paper.",
+        "pageCount": 31,
+        "classification": "model",
+        "accessType": "external-link-only",
+        "readFormat": "pdf"
+      },
+      {
+        "id": "npc-licensing-d03536d3c1df",
+        "title": "Diploma in Pharmacy Model Questions",
+        "source": "npc-licensing-official",
+        "sourceUrl": "https://www.nepalpharmacycouncil.org.np/syllabus",
+        "readUrl": "https://www.nepalpharmacycouncil.org.np/storage/bod/7a39f8ba-5ce0-45c2-b783-e886cd9b832c.pdf",
+        "author": "Nepal Pharmacy Council",
+        "publisher": "Nepal Pharmacy Council",
+        "examAuthority": "Nepal Pharmacy Council",
+        "category": "Study Materials",
+        "resourceType": "official model questions",
+        "language": "en",
+        "country": "np",
+        "year": null,
+        "yearCalendar": null,
+        "rightsNote": "Original authority PDF link only. No verified redistribution license; not a past exam paper.",
+        "pageCount": 32,
+        "classification": "model",
+        "accessType": "external-link-only",
+        "readFormat": "pdf"
+      }
+    ],
+    "examAuthority": "Nepal Pharmacy Council"
+  }
+]

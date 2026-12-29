@@ -1,0 +1,1663 @@
+{
+  "base": "69fca48c85ab699034a73f99b0a636f2d00da295",
+  "counts": {
+    "newResources": 315,
+    "booksAndStudyMaterials": 159,
+    "pastExamResources": 154,
+    "modelResources": 2,
+    "corrections": 22,
+    "hostedFiles": 0
+  },
+  "trackCounts": {
+    "University and school exams": 57,
+    "Public-service recruitment": 10,
+    "CTEVT General Medicine history": 61,
+    "CTEVT and TU/IOM Nursing / common health sciences history": 25,
+    "Shisir historical exams": 1,
+    "Health professional licensing": 64,
+    "Open Textbook Library": 47,
+    "CDC Nepal": 18,
+    "CEHRD teacher materials": 3,
+    "Global Digital Library": 29
+  },
+  "newBookIds": [
+    "nhpc-licensing-fdfc539eada7",
+    "nhpc-licensing-35e5c57467de",
+    "nhpc-licensing-8c9b1957be4d",
+    "nhpc-licensing-6a35523d7df4",
+    "nhpc-licensing-bd70f710aee0",
+    "nhpc-licensing-1b26b3fb94ba",
+    "nhpc-licensing-877310a03d52",
+    "nhpc-licensing-f691e0914d6d",
+    "nhpc-licensing-5f435487e234",
+    "nhpc-licensing-cf38cb52322a",
+    "nhpc-licensing-43497cc6fa7b",
+    "nhpc-licensing-7bb8de8215b2",
+    "nhpc-licensing-a2c9fc41390f",
+    "nhpc-licensing-04d290038558",
+    "nhpc-licensing-a6e95b0578a7",
+    "nhpc-licensing-d52221eea778",
+    "nhpc-licensing-4dbc1a533037",
+    "nhpc-licensing-77ff82cfb75d",
+    "nhpc-licensing-a703334e565c",
+    "nhpc-licensing-b55c460ab767",
+    "nhpc-licensing-6ae79f216b1e",
+    "nhpc-licensing-a8e434a98ca0",
+    "nhpc-licensing-e27183b381f7",
+    "nhpc-licensing-b58f4735b8e0",
+    "nhpc-licensing-7a7723217e07",
+    "nhpc-licensing-4c1a79b470d0",
+    "nhpc-licensing-b841a864ab10",
+    "nhpc-licensing-77e072ed08b6",
+    "nhpc-licensing-8b664b16537c",
+    "nhpc-licensing-84a822d8510e",
+    "nhpc-licensing-6f7bc2d2422d",
+    "nhpc-licensing-19e6f428ff4e",
+    "nhpc-licensing-194c88f571bc",
+    "nhpc-licensing-686ff1daf26e",
+    "nhpc-licensing-1b4c584303c3",
+    "nhpc-licensing-2c7834596bd9",
+    "nhpc-licensing-d7f436fc3d62",
+    "nhpc-licensing-ddecdaec0f75",
+    "nhpc-licensing-d82a5870afda",
+    "nhpc-licensing-2dbeabaf1de5",
+    "nhpc-licensing-220d74a837eb",
+    "nhpc-licensing-62789a5f9446",
+    "nhpc-licensing-fc97701febc6",
+    "nhpc-licensing-f727078c2091",
+    "nhpc-licensing-5120abc04984",
+    "nhpc-licensing-f5784e8a772b",
+    "nhpc-licensing-b4eae9754277",
+    "nhpc-licensing-f5139f4decaf",
+    "nhpc-licensing-05b9f22cffaa",
+    "nhpc-licensing-9ef484b6fa05",
+    "nhpc-licensing-4fe68d4943cc",
+    "nhpc-licensing-3d034fe09545",
+    "nhpc-licensing-c9de0dd7eb96",
+    "nhpc-licensing-5f68820ba01f",
+    "nhpc-licensing-65a312c7b9b8",
+    "npc-licensing-4bd525bd3fa5",
+    "npc-licensing-fafce43126a6",
+    "nnc-licensing-84767d7f0371",
+    "nnc-licensing-12cb971893a4",
+    "nnc-licensing-77c464b0d7ca",
+    "nnc-licensing-363ce8ae762d",
+    "nnc-licensing-98fec343944c",
+    "open-textbook-library-2065",
+    "open-textbook-library-2064",
+    "open-textbook-library-2063",
+    "open-textbook-library-2062",
+    "open-textbook-library-2061",
+    "open-textbook-library-2058",
+    "open-textbook-library-2040",
+    "open-textbook-library-2033",
+    "open-textbook-library-2029",
+    "open-textbook-library-2025",
+    "open-textbook-library-2023",
+    "open-textbook-library-2021",
+    "open-textbook-library-2019",
+    "open-textbook-library-2018",
+    "open-textbook-library-2002",
+    "open-textbook-library-1999",
+    "open-textbook-library-1985",
+    "open-textbook-library-1984",
+    "open-textbook-library-1981",
+    "open-textbook-library-1980",
+    "open-textbook-library-1979",
+    "open-textbook-library-1978",
+    "open-textbook-library-1887",
+    "open-textbook-library-1964",
+    "open-textbook-library-1778",
+    "open-textbook-library-1409",
+    "open-textbook-library-1777",
+    "open-textbook-library-1961",
+    "open-textbook-library-1960",
+    "open-textbook-library-1958",
+    "open-textbook-library-1956",
+    "open-textbook-library-1950",
+    "open-textbook-library-1948",
+    "open-textbook-library-1947",
+    "open-textbook-library-1946",
+    "open-textbook-library-1906",
+    "open-textbook-library-1903",
+    "open-textbook-library-1902",
+    "open-textbook-library-1679",
+    "open-textbook-library-1404",
+    "open-textbook-library-1406",
+    "open-textbook-library-1407",
+    "open-textbook-library-1410",
+    "open-textbook-library-1408",
+    "open-textbook-library-1897",
+    "open-textbook-library-1893",
+    "open-textbook-library-1892",
+    "cdc-official-691",
+    "cdc-official-117",
+    "cdc-official-116",
+    "cdc-official-574",
+    "cdc-official-587",
+    "cdc-official-688",
+    "cdc-official-61",
+    "cdc-official-585",
+    "cdc-official-495",
+    "cdc-official-463",
+    "cdc-official-462",
+    "cdc-official-461",
+    "cdc-official-459",
+    "cdc-official-458",
+    "cdc-official-460",
+    "cdc-official-455",
+    "cdc-official-453",
+    "cdc-official-454",
+    "cehrd-education-1061",
+    "cehrd-education-1171",
+    "cehrd-education-1211",
+    "global-digital-library-22615",
+    "global-digital-library-22635",
+    "global-digital-library-22633",
+    "global-digital-library-22631",
+    "global-digital-library-22629",
+    "global-digital-library-22625",
+    "global-digital-library-22621",
+    "global-digital-library-22619",
+    "global-digital-library-22617",
+    "global-digital-library-22613",
+    "global-digital-library-22611",
+    "global-digital-library-22607",
+    "global-digital-library-22605",
+    "global-digital-library-22603",
+    "global-digital-library-22601",
+    "global-digital-library-22595",
+    "global-digital-library-22587",
+    "global-digital-library-22585",
+    "global-digital-library-22579",
+    "global-digital-library-22577",
+    "global-digital-library-22575",
+    "global-digital-library-22571",
+    "global-digital-library-22569",
+    "global-digital-library-22565",
+    "global-digital-library-22563",
+    "global-digital-library-22561",
+    "global-digital-library-22555",
+    "global-digital-library-22553",
+    "global-digital-library-22551"
+  ],
+  "newPapers": [
+    {
+      "groupId": "mucl-bbs-question-papers-2018-ad",
+      "id": "exam-34c341c178ea4695526d",
+      "title": "Mid-West University BBS Business Communication — 2018 AD — Make-up",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3053",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3053/1/BBS%20QU%20Business%20communication%202018%20chance.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2019-ad",
+      "id": "exam-eae249ab54c7077f6160",
+      "title": "Mid-West University BBS Business Communication — 2019 AD — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2955",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2955/1/BBS%20QU%20Business%20communication%202019.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2020-ad",
+      "id": "exam-6d0befe087fbb113989a",
+      "title": "Mid-West University BBS Business Communication — 2020 AD — Make-up",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3106",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3106/1/BBS%20QU%20Business%20communication%202020%20chance.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2073",
+      "id": "exam-c45bc4b35e514278abb8",
+      "title": "Mid-West University BBS Communication Techniques in Business — 2073 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3039",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3039/1/BBS%20QU%20Business%20communication%202073.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2079",
+      "id": "exam-2cad5f7081cafd2998b1",
+      "title": "Mid-West University BBS Business Communication — 2079 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2939",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2939/1/BBS%20QU%20Business%20Communication%202079.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2080",
+      "id": "exam-6395196019f1c68f9d4e",
+      "title": "Mid-West University BBS Business Communication — 2080 BS — End-Semester",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2895",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2895/1/BBS%20QU%20Business%20Communication%202080.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2019-ad",
+      "id": "exam-4265274a24d3ac7ea622",
+      "title": "Mid-West University BBS Business Environment in Nepal — 2019 AD — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2947",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2947/1/BBS%20QU%20Business%20environment%20in%20Nepal%202019.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2076",
+      "id": "exam-5f0b608dae5c80a7d35a",
+      "title": "Mid-West University BBS Business Ethics — 2076 BS — Make-up",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3121",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3121/1/BBS%20QU%20Business%20ethics%202076%20%20chance.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2073",
+      "id": "exam-83b3edd65a92fb6acfaf",
+      "title": "Mid-West University BBS Business Law — 2073 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3128",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3128/1/BBS%20QU%20Business%20law%202073.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2075",
+      "id": "exam-782bbe2803db3383702d",
+      "title": "Mid-West University BBS Business Law — 2075 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2969",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2969/1/BBS%20QU%20Business%20law%202075.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2073",
+      "id": "exam-0905a05f9bd2872d95c5",
+      "title": "Mid-West University BBS Introduction to Finance I — 2073 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3022",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3022/1/BBS%20QU%20Introduction%20to%20Finance%20-%20I%202073.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2078",
+      "id": "exam-7637fd64d8c9dab471e3",
+      "title": "Mid-West University BBS NGO Management — 2078 BS — End Semester Alternative/Physical",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3105",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3105/1/BBS%20QU%20NGO%20management%202078.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2078",
+      "id": "exam-d9436dedf87b43109aaf",
+      "title": "Mid-West University BBS Accounting for Financial Institutions — 2078 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2918",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2918/1/BBS%20QU%20Accounting%20for%20financial%20institutions%202078.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2081",
+      "id": "exam-c7f1a84ec3d2c10e9fb7",
+      "title": "Mid-West University BBS Accounting for Financial Institutions — 2081 BS — End-Semester",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/4621",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/4621/1/BBS%20QU%20Acconting%20for%20financial%20institutions%202081.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2076",
+      "id": "exam-8fd30d58d6356039f882",
+      "title": "Mid-West University BBS Advertising Management — 2076 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3129",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3129/1/BBS%20QU%20Advertising%20management%202076.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2079",
+      "id": "exam-bd618d409cebbc2a8d29",
+      "title": "Mid-West University BBS Advertising Management — 2079 BS — Chance",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3138",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3138/1/BBS%20QU%20Advertising%20management%202079%20Chance.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2081",
+      "id": "exam-35e37a3a59cf44374770",
+      "title": "Mid-West University BBS Advertising Management — 2081 BS — End-Semester",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2556",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2556/1/BBS%20QU%20Advertising%20management%202081.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2076",
+      "id": "exam-680c29187f0eb4cf1e75",
+      "title": "Mid-West University BBS Agri-Business Management — 2076 BS — Make-up",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3111",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3111/1/BBS%20QU%20Agri%20Business%20management%20%202076%20Chance.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2081",
+      "id": "exam-c5e874ac1832ca6e9f57",
+      "title": "Mid-West University BBS Agri-Business Management — 2081 BS — End-Semester",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/2602",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/2602/1/BBS%20QU%20Agri%20Business%20management%202081.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2073",
+      "id": "exam-7f4cbe6dc18b09148309",
+      "title": "Mid-West University BBS Marketing Management — 2073 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3019",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3019/1/BBS%20QU%20Marketing%20management%202073.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2078",
+      "id": "exam-f7ada26eb0fb3d2af7aa",
+      "title": "Mid-West University BBS Agri-Business Management — 2078 BS — End-Semester Alternative/Physical",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3100",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3100/1/BBS%20QU%20Agri%20Business%20management%202078.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2075",
+      "id": "exam-22a0c5a3c36594f40a4b",
+      "title": "Mid-West University BBS Banking and Insurance — 2075 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3086",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3086/1/BBS%20QU%20Banking%20and%20insurance%202075.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "mucl-bbs-question-papers-2076",
+      "id": "exam-b2250928d01d51f38b81",
+      "title": "Mid-West University BBS Banking and Insurance — 2076 BS — Final",
+      "sourceUrl": "https://dspace.mucl.edu.np/handle/123456789/3131",
+      "readUrl": "https://dspace.mucl.edu.np/bitstream/123456789/3131/1/BBS%20QU%20Banking%20and%20insurance%202076.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-65dd539b6334482a0e0f",
+      "title": "Hotel Management — Grade 12 — 2082 BS — 4401A",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/23PgqwJ5Sh1nBHWE-1763883322.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-fae16e6ec0bbc0456e11",
+      "title": "Finance — Grade 12 — 2082 BS — 4181A",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/9wRk6PDwMbnLlYmr-1763883293.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-f64021ab899a029b6055",
+      "title": "Physics (General Stream) — Grade 12 — 2082 BS — 1021H",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/b5kZFhqx7bsfISGt-1763882722.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-32ae212b3480393ba0cc",
+      "title": "Business Mathematics — Grade 12 — 2082 BS — 4061A",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/FcBekD4t5dPbESHS-1763882449.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-2749fc8208456ceadfeb",
+      "title": "Accounting — Grade 12 — 2082 BS — 1041K",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/L6so5WZTy5mOoJbr-1763882208.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-12-past-papers",
+      "id": "exam-208689f1b908f31032c8",
+      "title": "Economics — Grade 12 — 2082 BS — 3041B",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-21/GaC1r0I3ATRCGn8o-1763714905.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-10-past-papers",
+      "id": "exam-1bbbd7a875d88b012aab",
+      "title": "Compulsory English — Grade 10 — 2081 BS",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-21/3WudglJpnvR7kaAE-1763712411.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "stmarys-grade-8-past-papers",
+      "id": "exam-c1a91ca3389b18bc18ee",
+      "title": "Mathematics — Grade 8 — 2080 BS",
+      "sourceUrl": "https://stmarys.edu.np/download.php/index.php",
+      "readUrl": "https://s3-np1.datahub.com.np/veda-app/assets/122/downloads/2025-11-23/jl66UYLTUCGoq1to-1763886492.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "fwu-bbs-entrance-past-papers",
+      "id": "exam-a6caf3c2e9491cc0d626",
+      "title": "Far Western University BBS Entrance Examination past paper bundle (2077–2078 BS)",
+      "sourceUrl": "https://tikapur.fwu.edu.np/assets/uploads/notice/news-1754821152-sms.pdf",
+      "readUrl": "https://tikapur.fwu.edu.np/assets/uploads/notice/news-1754821152-sms.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-bbd9b300dacd30c31e3e",
+      "title": "Pokhara University BBA 2023 Spring semester 2 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA-2023%202nd.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-312901a1d71afeaf6012",
+      "title": "Pokhara University BBA 2023 Spring semester 4 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_4th-2023.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-5aaf862156470f1b91f1",
+      "title": "Pokhara University BBA 2025 Spring semester 1 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_1st_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-f2fff683455c08e7c39d",
+      "title": "Pokhara University BBA 2025 Spring semester 2 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_2nd_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-849a4dd7244d7d6e5d89",
+      "title": "Pokhara University BBA 2025 Spring semester 3 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_3rd_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-c769ad1d3c5fd9e629db",
+      "title": "Pokhara University BBA 2025 Spring semester 4 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_4th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-c01f09a8d43ec9820910",
+      "title": "Pokhara University BBA 2025 Spring semester 5 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_5th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bba-past-papers",
+      "id": "exam-530bfa4b25cde12b3bf7",
+      "title": "Pokhara University BBA 2025 Spring semester 7 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bbaold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BBA-QNS/BBA_7th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-8d40cd33c6a124117449",
+      "title": "Pokhara University BHM 2025 Spring semester 1 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_1st_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-a2d839d15f1a4dab8a4e",
+      "title": "Pokhara University BHM 2025 Spring semester 2 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_2nd_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-970fee6e615b68c0da15",
+      "title": "Pokhara University BHM 2025 Spring semester 3 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_3rd_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-fd6ca1118682f3030b16",
+      "title": "Pokhara University BHM 2025 Spring semester 4 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_4th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-73cad75fa026899f1ea5",
+      "title": "Pokhara University BHM 2025 Spring semester 5 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_5th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-0b643353876aa73bba21",
+      "title": "Pokhara University BHM 2025 Spring semester 6 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_6th_2025_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-624136027d72ecd63916",
+      "title": "Pokhara University BHM 2024 Fall semester 1 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_1st_2024.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-df27e294862b33661adc",
+      "title": "Pokhara University BHM 2024 Fall semester 2 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_2nd_2024.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-28278d4b034f69d0101f",
+      "title": "Pokhara University BHM 2024 Fall semester 3 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_3rd_2024.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-9fbef504146fd8915fc7",
+      "title": "Pokhara University BHM 2024 Fall semester 4 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_4th_2024.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-7775e8ad5e82d48d6902",
+      "title": "Pokhara University BHM 2024 Fall semester 5 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_5th_2024.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-436e2a79f501f7ff4578",
+      "title": "Pokhara University BHM 2024 Spring semester 1 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_1st_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-2ab2b14e526f6421adb9",
+      "title": "Pokhara University BHM 2024 Spring semester 2 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_2nd_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-ad0594a5f3f4304d39fc",
+      "title": "Pokhara University BHM 2024 Spring semester 3 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_3rd_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-7e8c0c6c3a9607c1dc68",
+      "title": "Pokhara University BHM 2024 Spring semester 4 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_4th_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-05b88fd7886246b6b479",
+      "title": "Pokhara University BHM 2024 Spring semester 5 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_5th_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nwa-pokhara-bhm-past-papers",
+      "id": "exam-047f697f6e3cb4365585",
+      "title": "Pokhara University BHM 2024 Spring semester 6 past paper bundle",
+      "sourceUrl": "https://www.nwa.edu.np/bhmold/",
+      "readUrl": "https://nwa.edu.np/wp-content/uploads/2025/BHM_QNS/BHM_6th_2024_Spring.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nrb-official-past-exams",
+      "id": "nrb-official-ad-it-cyber-2079",
+      "title": "NRB Assistant Director (IT/Cyber Security), Open Competition (2079 BS)",
+      "sourceUrl": "https://www.nrb.org.np/category/open-competition-syllabus/page/4/?department=hrm",
+      "readUrl": "https://www.nrb.org.np/contents/uploads/2023/03/Cyber-Security-Officer-2079.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nrb-official-past-exams",
+      "id": "nrb-official-ad-admin-2079",
+      "title": "NRB Assistant Director (Administration), Open Competition (2079 BS)",
+      "sourceUrl": "https://www.nrb.org.np/category/open-competition-syllabus/page/4/?department=hrm",
+      "readUrl": "https://www.nrb.org.np/contents/uploads/2023/03/Assistant-Director-Questions-2079.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "nrb-official-past-exams",
+      "id": "nrb-official-open-competition-bundle-2082",
+      "title": "NRB Various Posts Open Competitive Written Examination Papers (2082 BS)",
+      "sourceUrl": "https://www.nrb.org.np/category/model-questions/",
+      "readUrl": "https://www.nrb.org.np/contents/uploads/2026/06/Open_Competition_Question_2082_Final.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "tsc-lower-secondary-exams",
+      "id": "tsc-educatenepal-lowersecondary-math-2081",
+      "title": "TSC Lower Secondary Third Class Teacher — Mathematics (2081 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2024/08/tsc-lower-secondary-level-math-subject.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tsc-lower-secondary-exams",
+      "id": "tsc-educatenepal-lowersecondary-english-2081",
+      "title": "TSC Lower Secondary Third Class Teacher — English (2081 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2024/08/tsc-lower-secondary-level-english.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tsc-lower-secondary-exams",
+      "id": "tsc-educatenepal-lowersecondary-mathscience-2081",
+      "title": "TSC Lower Secondary Third Class Teacher — Mathematics and Science (2081 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2024/08/tsc-lower-secondary-level-mathematics.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tsc-lower-secondary-exams",
+      "id": "tsc-educatenepal-lowersecondary-social-2081",
+      "title": "TSC Lower Secondary Third Class Teacher — Social Studies (2081 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2024/08/tsc-lower-secondary-level-social.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tsc-lower-secondary-exams",
+      "id": "tsc-educatenepal-lowersecondary-general-set-a-2083",
+      "title": "TSC Lower Secondary Third Class Teacher — General Examination, Set A (2083 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2026/11/tsc-question-lower-secondary-level.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ntc-psc-past-exams",
+      "id": "psc-educatenepal-ntc-overseer5-p1-2083",
+      "title": "Nepal Telecom Overseer Level 5 — Paper I (2083 BS)",
+      "sourceUrl": "https://blog.educatenepal.com/2026/09/ntc-lok-sewa-overseer-5th-level-exam.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "joint-banks-psc-past-exams",
+      "id": "psc-bankinggyan-nbl-adbl-rbb-assistant4-p1-2083",
+      "title": "NBL, ADBL and RBB Assistant/Cash Assistant Level 4 — Paper I (2083 BS)",
+      "sourceUrl": "https://www.bankinggyan.com/adbl-rbb-nbl-level-4th-question-paper-2083/",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-e3b08ebe2ec56b361bea",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1RL2BV9JJ4uqVtMq1xA919qZnkcOW4u3s",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-11bddeb3a1a36d4999da",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1yHWAYThymg4t0GFQ6AX-MaN8DFzLBDef",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-1bb0a12022e57daf57e7",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1sjnK_Dj4H7bjn-MHFJ8Ir1ooqPDJyFYD",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-d742758aff417e6b364f",
+      "title": "CTEVT PCL General Medicine Year 2 • Pharmacology & Pharmacy (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1vYIJuhjALrj3hfmrsSB2dEXU1cmlKdqt",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-8ed6310ef0e73504ae0b",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1CAN8sWwn911dBkyurZz8PYL08_QCHw1u",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-39d5bf8ace5864fb11eb",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1Tk_Ut-lwnUGyxfsnl65dI-9mDA3V7IgD",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-31e10cf2a48961a64a46",
+      "title": "CTEVT PCL General Medicine Year 2 • PHC/Family Health (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1GavAhqVG2dsiD6MIU1b46guVlhS_grEK",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-f66dcc74221c36166c21",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=12VKo5ze0F64yePzKH7w40FItvqYA3fR7",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-80ff19b1603a8f1039ea",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=12hJ-yzqmrm4qlbCtI3-HFiNsTmW5HBOB",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-07b70f090abbccc00fcf",
+      "title": "CTEVT PCL General Medicine Year 2 • BMP & First Aid (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1qKG0EbGWWUzhGPWNf5HUEjjwIguIcnAK",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-778c6fc7f79cee208525",
+      "title": "CTEVT PCL General Medicine Year 2 • Obstetrics and Gynecology (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1ELuO8a5TdyxKi1vERAQZsU4ja83nO0pk",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-0863cdc3bf9aa59e41c0",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=17A5v207HMy1IBB1tVCCKLLTBRX0khyny",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-6596cab631a03c06335b",
+      "title": "CTEVT PCL General Medicine Year 2 • Pharmacology & Pharmacy (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1vOjhdmPdWgsvqKzY050cjWop_YW_YNRN",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-ba7024206c9e59008f60",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1iDtHqdUIGv_gC0J19lh57V3qy_SdKh3C",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-8a2c3ec73890c74f900b",
+      "title": "CTEVT PCL General Medicine Year 2 • PHC/Family Health (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1VNLnhKWXo6Q9YnkaS0MKQAy-l2I-peHH",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-3af477c26ca11a36b6a3",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1SREppAyRl1al3aSZvLVeDJtU4NPihdey",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-81611fd5f873eb067bb6",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1UNjzWULGSxKynykqqxz7YnJ0UtxeChT_",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-822643dc770f901f592e",
+      "title": "CTEVT PCL General Medicine Year 2 • Obstetrics and Gynecology (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1GhelbWv7Wzd7b9Oih2kSnHPnFFPJWS0n",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-811a71559758b660b582",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2077 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1lfntNiuTNl3AeFHv0tq78ugtYmNZfxaj",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-ab29e4f643b33fc10910",
+      "title": "CTEVT PCL General Medicine Year 2 • Pharmacology & Pharmacy (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1-uh8o06Z9KZ1SR90I08MaPyGTYuYCrj6",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-5ce59a71efcc6c88ef98",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1wS8w6ai8WM0tEfLYPAAjtdBJajDWct4j",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-b75e21f28944b6b3b8ec",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1AAjA6t4ErDdil4TMxvi62eHjnLv2YBo2",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-daf708501dca0c484853",
+      "title": "CTEVT PCL General Medicine Year 2 • PHC/Family Health (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1F3nk-pvQZB_pzcBpBt3Nha_ovCz33Tvj",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-6c265d9e8bf63b2fb0aa",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1RsFw6foVkIFmImRlPai2RaJfKvuErqWE",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-e5e279c2ac43fe30c8f9",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1ACCPUFCOBhB6b2Z2T2m-SbYCKWiClP15",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-3bafccc040f12647ac85",
+      "title": "CTEVT PCL General Medicine Year 2 • BMP & First Aid (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1U-8KnmYqBvT-qtc4n2V7_OIJHGd9n2Dk",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-f561f8fd305edb96f58e",
+      "title": "CTEVT PCL General Medicine Year 2 • Obstetrics and Gynecology (2071 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1ZUY9daXtIq8lXZ9sRhv-BrBhAOErOxLJ",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-624ab3c50e4ce2b07a0a",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1m__O_N4xmpxJIz9fu-lq0JjcW1NPCiRl",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-3b957e2bedad0284a9a2",
+      "title": "CTEVT PCL General Medicine Year 2 • BMP & First Aid (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=182u2b0wcFRWs-YAL3n_GQnIVfMWqTKSI",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-738b4dc0de3324d7a24f",
+      "title": "CTEVT PCL General Medicine Year 2 • Obstetrics and Gynecology (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1KOCFvahtyXk_YAQjJR9KjUnLGRGxv2V0",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-ef168039943c941b4767",
+      "title": "CTEVT PCL General Medicine Year 2 • BMP & First Aid (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1t51THSp6q5L2zepS3BmdDXy73rot7huF",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-8f582295e88f8f5d5184",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1vaIFK5r_-5i7sGdzILnPsrFcUAu5S-Y7",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-d2f43bcce0109c18439f",
+      "title": "CTEVT PCL General Medicine Year 2 • Medicine-I (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1U3IQU0prUzKo-sI12FKu0U58mljMGSHz",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-7650e14b15699dc3dc1d",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1tMdGPQmmZMahXp_4wA9qKWKeeFbnBRu0",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-b31555bd6d3374242812",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2071 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1Zc4_8gBKSevOKNEqcS7aFJhlq83YEgya",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-1d664e90ee3d7c9e58cd",
+      "title": "CTEVT PCL General Medicine Year 2 • Obstetrics and Gynecology (2070 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1K9ygEFByhxoW3_3NTLfbE709u52MOxHX",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-20ed73f6aedc607b8add",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1ps5cSPXb4U_N-NL3Cijk0gix2UFfQZ_F",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-4cd36fea0faac2eddccc",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=12SkcweePOjQQswyeCncOmQ22fKWx7fiA",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-19000ac7d10b88b6e7dd",
+      "title": "CTEVT PCL General Medicine Year 2 • Clinical Pathology (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1CMEE3u-oHL2VVbR4vjKPp2sEqSRP0kX3",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-4fa7714587f3dc603c80",
+      "title": "CTEVT PCL General Medicine Year 2 • Pharmacology & Pharmacy (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1FWnwD0yTlXPb0K-E22kMFkU9MCk2vrLn",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-9debc7796ce7dbb73d29",
+      "title": "CTEVT PCL General Medicine Year 2 • Pharmacology & Pharmacy (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1OHdp2552C3J9e_CXS9A56RLRBESa6ZAt",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-f9b62f960698bcabf874",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1Owd0xiTO1w8Sujk5SlPxnE4c-CE5Zx8f",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-407232d8d6adc20c9c95",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2070 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1BL19WvOTaP3moa0YA68tFIUA2HSpjQ0d",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-410f320b047b07f9b874",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1LjSFDG3vt_zZTLkpatlnChaNBfE58cwG",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-ce869209170483a03e70",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2070 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1Ke6n0rJUs6jUE8o7SJVs2itg_8_dJjVv",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-0a853a467b287794ce7e",
+      "title": "CTEVT PCL General Medicine Year 2 • PHC/Family Health (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1msHEqnJfiknBa9jeItv7NFlvv0Qpf4CZ",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-f190c02aa5c48365a446",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1Yy7eInt5n_rVSqS1KtOJJTyusWUNp_WG",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-d77202f8f394fb1a5944",
+      "title": "CTEVT PCL General Medicine Year 2 • Surgery I (2070 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1vh9XjNs_fqMci9PY7bGO3yiQ1yrCkB4K",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-3a1d7850e051c954624a",
+      "title": "CTEVT PCL General Medicine Year 2 • Environmental Health (2074 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1PVNX2TQBYo9D88adhox6Hq8BhfzOwAe7",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-5a38607e8f85d1f046c1",
+      "title": "CTEVT PCL General Medicine Year 2 • Health Education (2072 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1yxAv0U7Wv4J2Fhf9TxdjuTXIe2nzAQKE",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-2-nirmalr-past-papers",
+      "id": "exam-0f9969c13377bff0bb3d",
+      "title": "CTEVT PCL General Medicine Year 2 • PHC/Family Health (2075 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/04/second-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1__V998_qo7KxUGVQu18p-0YffA0PQKa0",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-bf20219dd34459f68705",
+      "title": "CTEVT PCL General Medicine Year 3 • Medicine-II (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1wTlNhlHdcnKZeDQHxUKh41inrkqSKhom",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-407a79d9319b8afffb66",
+      "title": "CTEVT PCL General Medicine Year 3 • Surgery-II (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1xcCW9T98RkuRYTeCLPklUN_vzEkqhUxN",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-2e5dacf0093f7c44a668",
+      "title": "CTEVT PCL General Medicine Year 3 • Health Management (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1rmYSE2I1xCqy5-2o6eNON53NMCGzTO5r",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-fbd11c58db96d6e47a82",
+      "title": "CTEVT PCL General Medicine Year 3 • Epidemiology and Community diagnosis (2079 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=10fYGmvcbafnLMPQt8KFXYPvu3CQspKhg",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-1fad63dcf767442922e4",
+      "title": "CTEVT PCL General Medicine Year 3 • Health Management (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1SOpOFmjwPwRHygTHUBoriWQpisMjVQ5G",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-90501cfec05780c0525a",
+      "title": "CTEVT PCL General Medicine Year 3 • Epidemiology and Community diagnosis (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1LdPlWsGrdIpFgdlWp5N8cd-YBcnN9ztD",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-f9d86aa6716659a0be12",
+      "title": "CTEVT PCL General Medicine Year 3 • Surgery-II (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1pchFgnUM_SJ90pu9G01Oj-Yc_U4FfDFk",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-da18fe7fe5ef6a9f910b",
+      "title": "CTEVT PCL General Medicine Year 3 • Health Management (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1mYkxCPWfb5Wv_dSq4XbDMYli6UphFflE",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-e405e7555a683317ed6d",
+      "title": "CTEVT PCL General Medicine Year 3 • Medicine-II (2076 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=10lJIvtaBeS75gh9adTo_Fxuf8UP57RIz",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-ha-year-3-nirmalr-past-papers",
+      "id": "exam-d2cd83e3a285906abb0b",
+      "title": "CTEVT PCL General Medicine Year 3 • Surgery-II (2078 BS)",
+      "sourceUrl": "https://www.nirmalr.com.np/2023/03/third-year-general-medicine.html",
+      "readUrl": "https://drive.google.com/uc?export=download&id=1XML0nFXHZ0Da-Px_ux69nZeI0j0tfWNc",
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-1-scan-papers",
+      "id": "exam-b7887813eb2713493972",
+      "title": "Community Health Nursing I - 1st Year (2076 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/community-health-nursing-i-1st-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-3-scan-papers",
+      "id": "exam-f2b3159cf32c7aa5109f",
+      "title": "Midwifery and Gynaecological Nursing I - 3rd Year (2076 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/midwifery-and-gynaecological-nursing-i.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-health-sciences-year-1-scan-papers",
+      "id": "exam-653e57d316ff41424fb0",
+      "title": "Mathematics and Statistics - 1st Year (2077 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/math-and-statistics-1st-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-health-sciences-year-1-scan-papers",
+      "id": "exam-5e803c3ec30b1320c849",
+      "title": "English - 1st Year (2077 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/english-1st-year-question-papers-ctevt.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-health-sciences-year-1-scan-papers",
+      "id": "exam-354cff392c6e36adfd12",
+      "title": "Chemistry - 1st Year (2077 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/07/chemistry-1st-year-question-papers.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-health-sciences-year-1-scan-papers",
+      "id": "exam-d22bf960c1f34c904bff",
+      "title": "Physics - 1st Year (2077 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/07/physics-1st-year-question-papers-ctevt.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-3-scan-papers",
+      "id": "exam-5d137a14eab77acdd264",
+      "title": "CTEVT PCL Nursing Year 3 Leadership and Management (2076 BS)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/leadership-and-management-3rd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-1-scan-papers",
+      "id": "exam-1384f2ec52158fce973a",
+      "title": "Anatomy and Physiology - 1st Year (2076 BS, Shrawan/Bhadra)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/anatomy-and-physiology-1st-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-1-scan-papers",
+      "id": "exam-e5efb2b161ed59f57e95",
+      "title": "Basic Science Applied to Nursing - 1st Year (2076 BS, Shrawan/Bhadra)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/07/basic-science-applied-to-nursing-1st.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-1-scan-papers",
+      "id": "exam-66c86063abdd32a27041",
+      "title": "Basic Science Applied to Nursing - 1st Year (2074 BS, Shrawan/Bhadra)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/07/basic-science-applied-to-nursing-1st.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-97bfa002387ff0a0a381",
+      "title": "Nepal Parichaya - 2nd Year (2077 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nepal-parichaya-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-736aa4e015767615770a",
+      "title": "Nepal Parichaya - 2nd Year (2076 BS, 05)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nepal-parichaya-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-7bc0655ea793a70cdc0e",
+      "title": "Nepal Parichaya - 2nd Year (2076 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nepal-parichaya-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-b819f5910e90ae359cb2",
+      "title": "Nursing Care of Adult II - 2nd Year (2075 BS, 04)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nursing-care-of-adult-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-3a2869a3055267af73ee",
+      "title": "Nursing Care of Adult II - 2nd Year (2076 BS, 04)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nursing-care-of-adult-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-ce200ad5bcb9fae7f191",
+      "title": "Community Health Nursing II - 2nd Year (2077 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/community-health-nursing-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-681bf2456dcfc1aecebe",
+      "title": "Community Health Nursing II - 2nd Year (2076 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/community-health-nursing-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-d478e86ea8f29ab76af9",
+      "title": "Community Health Nursing II - 2nd Year (2075 BS, 04)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/community-health-nursing-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-f2ebe18c52b6d1790291",
+      "title": "Community Health Nursing II - 2nd Year (2074 BS, 04)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/community-health-nursing-ii-2nd-year.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-dd5b724ff089c9ed407d",
+      "title": "Nursing Care of Children - 2nd Year (2076 BS, 04)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/care-of-children-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-23c25f869c39a44b6d18",
+      "title": "Nursing Care of Children - 2nd Year (2076 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/care-of-children-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "tu-iom-nursing-year-2-scan-papers",
+      "id": "exam-b9d302e430310b5c8945",
+      "title": "Nursing Care of Children - 2nd Year (2077 BS, 11)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/care-of-children-2nd-year-question.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-3-scan-papers",
+      "id": "exam-e4b9e77ad7832547c2df",
+      "title": "Midwifery and Gynaecology & Nursing III - 3rd Year (2075 BS, Shrawan/Bhadra)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/midwifery-and-gynaecological-nursing.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-nursing-year-3-scan-papers",
+      "id": "exam-553e29557fef098453c6",
+      "title": "Midwifery and Gynaecological Nursing I - 3rd Year (2075 BS, Shrawan/Bhadra)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/midwifery-and-gynaecological-nursing-i.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "ctevt-health-sciences-year-1-scan-papers",
+      "id": "exam-9f7f62c19de5cb3bf015",
+      "title": "Nepali - 1st Year (2077 BS, Magh/Falgun)",
+      "sourceUrl": "https://ctevtnepal.blogspot.com/2021/08/nepali-1st-year-question-papers-ctevt.html",
+      "readUrl": null,
+      "kind": "past"
+    },
+    {
+      "groupId": "slg-health-assistant-ha-e72a22c047",
+      "id": "shisir-psc-karnali-ha-internal-p1-2083-05-06",
+      "title": "Karnali PSC Health Assistant (Local Health Service), Internal Competitive Exam, First Paper Set A (2083-05-06 BS)",
+      "sourceUrl": "https://shisiradhikari.com.np/library/188/2368",
+      "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/HA%20Karnali%202083-05-06.pdf",
+      "kind": "past"
+    },
+    {
+      "groupId": "npc-official-model-questions",
+      "id": "npc-licensing-c2638ec64112",
+      "title": "Bachelor in Pharmacy Model Questions",
+      "sourceUrl": "https://www.nepalpharmacycouncil.org.np/syllabus",
+      "readUrl": "https://www.nepalpharmacycouncil.org.np/storage/bod/b6a333c9-22d0-4e5c-8c90-2f5b4fe8afb6.pdf",
+      "kind": "model"
+    },
+    {
+      "groupId": "npc-official-model-questions",
+      "id": "npc-licensing-d03536d3c1df",
+      "title": "Diploma in Pharmacy Model Questions",
+      "sourceUrl": "https://www.nepalpharmacycouncil.org.np/syllabus",
+      "readUrl": "https://www.nepalpharmacycouncil.org.np/storage/bod/7a39f8ba-5ce0-45c2-b783-e886cd9b832c.pdf",
+      "kind": "model"
+    }
+  ],
+  "corrections": [
+    {
+      "materialId": 125,
+      "groupId": "slg-ahw-7767d87533",
+      "index": 10,
+      "flatId": "paper-c202e0d2c52fbd87eda2",
+      "rawId": "SL-ahw-karnali-past-question-2079-04-07-a20e3e269f",
+      "sourceUrl": "https://shisiradhikari.com.np/library/209/125",
+      "action": "correct_verified_year",
+      "evidence": "AHW Karnali 2079-04-07"
+    },
+    {
+      "materialId": 67,
+      "groupId": "slg-anm-0e98555c95",
+      "index": 6,
+      "flatId": "paper-8c3e3508db3bbb6f4ea8",
+      "rawId": "SL-memory-based-mcqs-ba6a27d290",
+      "sourceUrl": "https://shisiradhikari.com.np/library/168/67",
+      "action": "correct_verified_year",
+      "evidence": "ANM Koshi 2079-12-11"
+    },
+    {
+      "materialId": 43,
+      "groupId": "slg-health-assistant-ha-e72a22c047",
+      "index": 13,
+      "flatId": "paper-c68c60be862bc77f8272",
+      "rawId": "SL-material-9902c52cd1",
+      "sourceUrl": "https://shisiradhikari.com.np/library/135/43",
+      "action": "correct_verified_year",
+      "evidence": "HA Lumbini provincial 2079-11-13"
+    },
+    {
+      "materialId": 44,
+      "groupId": "slg-health-assistant-ha-e72a22c047",
+      "index": 14,
+      "flatId": "paper-355f69a67fbf3b4cf554",
+      "rawId": "SL-material-7dac522d8b",
+      "sourceUrl": "https://shisiradhikari.com.np/library/135/44",
+      "action": "correct_verified_year",
+      "evidence": "HA Lumbini local 2079-11-13 (distinct exam)"
+    },
+    {
+      "materialId": 134,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 2,
+      "flatId": "paper-37263c4c6d83787ee7e4",
+      "rawId": "SL-material-f3e36c061a",
+      "sourceUrl": "https://shisiradhikari.com.np/library/214/134",
+      "action": "correct_verified_year",
+      "evidence": "Federal microbiology 2079-12-13 Key C"
+    },
+    {
+      "materialId": 136,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 3,
+      "flatId": "paper-1f8e32a9314b8252e286",
+      "rawId": "SL-material-5ee461868c",
+      "sourceUrl": "https://shisiradhikari.com.np/library/214/136",
+      "action": "correct_verified_year",
+      "evidence": "Federal general medical lab technology 2079-12-11 Key B"
+    },
+    {
+      "materialId": 139,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 7,
+      "flatId": "paper-cf31de2703164c82c973",
+      "rawId": "SL-material-e3772cd459",
+      "sourceUrl": "https://shisiradhikari.com.np/library/217/139",
+      "action": "correct_verified_year",
+      "evidence": "Sudurpashchim local Lab Assistant 2079-06-09 Key B"
+    },
+    {
+      "materialId": 140,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 8,
+      "flatId": "paper-06b031c954c3826f2be6",
+      "rawId": "SL-material-3abbfc9bc3",
+      "sourceUrl": "https://shisiradhikari.com.np/library/217/140",
+      "action": "correct_verified_year",
+      "evidence": "Sudurpashchim provincial Lab Assistant 2079-06-08 Key C"
+    },
+    {
+      "materialId": 138,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 9,
+      "flatId": "paper-f0e8250738a4eaf866da",
+      "rawId": "SL-material-fe8ae6524c",
+      "sourceUrl": "https://shisiradhikari.com.np/library/213/138",
+      "action": "correct_verified_year",
+      "evidence": "Lumbini Lab Technician 2079-12-09 Key D"
+    },
+    {
+      "materialId": 137,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 12,
+      "flatId": "paper-7f523844d4c6af268bb1",
+      "rawId": "SL-material-b37387ae78",
+      "sourceUrl": "https://shisiradhikari.com.np/library/216/137",
+      "action": "correct_verified_year",
+      "evidence": "Madhesh Lab Technician 2079-12-11 Key A"
+    },
+    {
+      "materialId": 87,
+      "groupId": "slg-health-science-entrance-exam-fcc0374865",
+      "index": 0,
+      "flatId": "paper-299319d4fa0d5fbff36e",
+      "rawId": "SL-diploma-pcl-level-full-paying-entrance-exam-shrawan-2074-6f13abcd4d",
+      "sourceUrl": "https://shisiradhikari.com.np/library/181/87",
+      "action": "correct_verified_year",
+      "evidence": "CTEVT Full Paying Entrance Shrawan 2074"
+    },
+    {
+      "materialId": 97,
+      "groupId": "slg-staff-nurse-6cb83407ed",
+      "index": 12,
+      "flatId": "paper-08d6740ff2409501af3d",
+      "rawId": "SL-material-45116003dc",
+      "sourceUrl": "https://shisiradhikari.com.np/library/193/97",
+      "action": "correct_verified_year",
+      "evidence": "Army Staff Nurse 2078-11-16; source page 404, direct file verified"
+    },
+    {
+      "materialId": 1300,
+      "groupId": "slg-dental-73ab37fb5c",
+      "index": 0,
+      "flatId": "paper-7dcbf3bc27ca6e2c9839",
+      "rawId": "SL-20882-01-28-56d0e6d829",
+      "sourceUrl": "https://shisiradhikari.com.np/library/318/1300",
+      "action": "correct_title_typo",
+      "evidence": "Original scan header 2082/01/28, Key D; source page 404, direct file verified"
+    },
+    {
+      "materialId": 1889,
+      "groupId": "slg-staff-nurse-6cb83407ed",
+      "index": 3,
+      "flatId": "paper-5e0de9c39d6595be2be1",
+      "rawId": "SL-gandaki-staff-nurse-loksewa-1st-paper-objective-mcqs-2082-10-16-47d298f52c",
+      "sourceUrl": "https://shisiradhikari.com.np/library/721/1889",
+      "action": "replace_verified_direct_link",
+      "evidence": "Publisher page now links replacement; actual Gandaki local health service general nursing staff nurse, 2082/10/16 first paper Key D, verified."
+    },
+    {
+      "materialId": 141,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 11,
+      "flatId": "paper-3130638e42a43a1416f1",
+      "rawId": "SL-material-456e097b17",
+      "sourceUrl": "https://shisiradhikari.com.np/library/215/141",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Linked file is Lumbini Lab Assistant 2080/02/27 Key C, not Karnali 2079/03/24; source still mislinks."
+    },
+    {
+      "materialId": 66,
+      "groupId": "slg-phn-c4fdf834b9",
+      "index": 3,
+      "flatId": "paper-9f630baa867d00eeb771",
+      "rawId": "SL-material-5b9d32ee45",
+      "sourceUrl": "https://shisiradhikari.com.np/library/167/66",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Linked file is Lumbini PHN 2080-12-24 Key C, not 2079 PHN; source still mislinks."
+    },
+    {
+      "materialId": 1979,
+      "groupId": "slg-radiography-a1c46807c1",
+      "index": 0,
+      "flatId": "paper-071e0c70b36178d0f23c",
+      "rawId": "SL-koshi-loksewa-radiographer-1st-paper-2082-11-12-5a748d127f",
+      "sourceUrl": "https://shisiradhikari.com.np/library/736/1979",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Shared files/1.pdf is drug dosage/strength list, not radiographer exam."
+    },
+    {
+      "materialId": 1975,
+      "groupId": "slg-staff-nurse-6cb83407ed",
+      "index": 2,
+      "flatId": "paper-b05a68258c936e35fbe6",
+      "rawId": "SL-koshi-staff-nurse-loksewa-1st-paper-questions-2082-11-10-04a759fb6f",
+      "sourceUrl": "https://shisiradhikari.com.np/library/145/1975",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Shared files/1.pdf is drug dosage/strength list, not staff nurse exam."
+    },
+    {
+      "materialId": 108,
+      "groupId": "slg-laboratory-e376f95802",
+      "index": 14,
+      "flatId": "paper-750f61adb54d1244c8f4",
+      "rawId": "SL-lab-assistant-past-question-solution-local-2078-08-15-64fcda8444",
+      "sourceUrl": "https://shisiradhikari.com.np/library/202/108",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Linked PDF is nine-page Karnali Lab Assistant syllabus, not paper."
+    },
+    {
+      "materialId": 54,
+      "groupId": "slg-staff-nurse-6cb83407ed",
+      "index": 7,
+      "flatId": "paper-8dcfb19e25b2775e2804",
+      "rawId": "SL-material-630cd0e452",
+      "sourceUrl": "https://shisiradhikari.com.np/library/150/54",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Linked PDF is PSC results notice, not APF staff nurse exam."
+    },
+    {
+      "materialId": 59,
+      "groupId": "slg-staff-nurse-6cb83407ed",
+      "index": 8,
+      "flatId": "paper-a4ca5843f0e8b0ba133a",
+      "rawId": "SL-material-f4a55e0499",
+      "sourceUrl": "https://shisiradhikari.com.np/library/154/59",
+      "action": "hold_metadata_remove_misleading_file_link_and_cover",
+      "evidence": "Linked PDF is 194-page Lumbini local service legislation, not staff nurse exam."
+    },
+    {
+      "materialId": 86,
+      "groupId": "slg-health-assistant-ha-e72a22c047",
+      "index": 18,
+      "flatId": "paper-2c2905884a5bd21b85ac",
+      "rawId": "SL-ha-nhpc-license-examination-2079-661c345046",
+      "sourceUrl": "https://shisiradhikari.com.np/library/179/86",
+      "action": "hold_year_and_reclassify_unofficial_recollection",
+      "evidence": "15-page handwritten recalled answers; no printed exam year/header; not verified actual original."
+    }
+  ],
+  "notes": [
+    "All links attributed to original sources; no original exam binaries rehosted.",
+    "Model resources and licensing study materials are not administered exams.",
+    "Existing paper order and stable IDs retained.",
+    "Source-only scan resources do not expose an HTML page as a file.",
+    "NRB 2082 direct PDF rechecked at integration: HTTP 206, application/pdf, %PDF-1.7 signature."
+  ]
+}

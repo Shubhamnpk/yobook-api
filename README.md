@@ -1,164 +1,143 @@
-﻿# YoBook API
+<div align="center">
 
-An open-source Nepal school textbook catalog and API.
+<img src="assets/yobook-logo-sunrise.svg" alt="YoBook logo" width="116" />
 
-YoBook API collects public educational-book metadata from official and public sources, keeps CEHRD first in API ordering, includes curated Pustakalaya learning collections and grouped question-paper collections, generates real cover images from downloadable book files, and serves everything through a simple Flask API and browser UI.
+# YoBook API
 
-## Open Source License
+**Discover Nepal's educational resources. Build with an open educational catalog.**
 
-This project is free to use, copy, modify, distribute, and build on.
+School textbooks · Teacher guides · Curriculum · Question papers · Research · Audio
 
-Please give credit when you use it by preserving the `LICENSE` and `NOTICE` files, and by mentioning:
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](.github/workflows/ci.yml)
+[![Flask 3.1](https://img.shields.io/badge/Flask-3.1-000000?logo=flask&logoColor=white)](requirements.txt)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?logo=javascript&logoColor=black)](cloudflare-worker.js)
+[![Vercel](https://img.shields.io/badge/Vercel-Primary-000000?logo=vercel&logoColor=white)](DEPLOYMENT.md)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-Backup-F38020?logo=cloudflare&logoColor=white)](DEPLOYMENT.md)
+[![CI on main](https://github.com/Shubhamnpk/yobook-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Shubhamnpk/yobook-api/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/License-MIT-22863A)](LICENSE)
 
-> Powered by YoBook API
+[Explore the library](https://yobook-api.vercel.app/) · [API playground](https://yobook-api.vercel.app/playground.html) · [API reference](openapi.json) · [Contribute](CONTRIBUTING.md)
 
-The project code is released under the MIT License. Source textbook downloads, book covers generated from those files, trademarks, and third-party metadata remain owned by their original publishers and providers.
+</div>
 
-## Source Strategy
+---
 
-CEHRD Learning Portal is listed first because it currently gives the cleanest official school-textbook structure:
+YoBook is an open-source educational catalog, web library and REST API for Nepal. It organizes publicly available learning resources into searchable, developer-friendly records with original source attribution. Official CEHRD learning materials are prioritized; complementary collections provide greater breadth across grades, subjects, examination authorities and historical editions.
 
-- Grade-wise courses from class 1 to 12
-- Subject-wise textbook resources
-- Working Moodle resource links
-- Direct download redirects
-- Reliable enough data to generate real book covers from source files
+**One catalog. Multiple ways to learn and build.** No database or API key is required for public discovery.
 
-Pustakalaya collections are grouped by their site sections and stored in folder-per-section JSON files. Question-paper sources can also be grouped by exam name, with individual papers nested under `question_papers`. Lower-quality secondary sources are kept in `data/archive_data/` for reference when present, but they are not part of the active merged catalog.
+## Catalog at a glance
 
-## Sources
+| Catalog records | Research works | Individual paper links | Paper collections |
+| :---: | :---: | :---: | :---: |
+| **12,918** | **25,005** | **1,174** | **122** |
+| Books and education resources | Thesis and report records | Past, model and other exam resources | Original grouped catalog entries |
 
-| Source | Role | What It Provides |
-|---|---|---|
-| CEHRD Learning Portal | Primary | Official grade/subject textbook downloads from `learning.cehrd.gov.np` |
-| CEHRD Stories/NFE/Audio | Active | Public CEHRD stories, non-formal education materials, and audio resources |
-| Pustakalaya Literature and Arts | Active | Public literature and children's literature records from `pustakalaya.org` |
-| Pustakalaya Reference Materials | Active | Dictionary, atlas, and children's encyclopedia collections |
-| Pustakalaya Course Materials | Active | Subject, textbook, and technical course-material collections |
-| Pustakalaya Teaching Materials | Active | Teacher support, curriculum, guides, and training collections |
-| Pustakalaya Other Educational Materials | Active | Health, civics, environment, agriculture, law, computer, and related collections |
-| OpenStax | Active | Openly licensed textbook downloads from `openstax.org` |
-| Standard Ebooks | Active | Public-domain literature with multiple ebook download formats from `standardebooks.org` |
-| Question Bank Nepal | Active | Grouped exam question-paper collections |
-| Shisir grouped question papers | Active | Grouped health exam question-paper collections |
-| CDC Nepal | Archived | Official CDC publication links and curated textbook records |
-| Internet Archive | Archived | Digitized Nepal-related books and documents |
-| Open Library | Archived | Additional public catalog metadata |
+> [!NOTE]
+> These are the counts for the catalog expansion under review on the `catalog/verified-refresh-2026-12-28` branch, not a claim about the live deployment. Papers are linked resources; a single document may contain multiple exam papers. The research catalog is separate from the book count. Check the relevant deployment's [catalog statistics](https://yobook-api.vercel.app/api/stats) and [sources](https://yobook-api.vercel.app/api/sources) for its current inventory.
 
-## Features
+## Explore what YoBook offers
 
-- Flask API with JSON responses
-- Browser UI for searching and filtering books
-- CEHRD-first default catalog
-- Grade, subject, source, language, and keyword filters
-- Real generated book covers from downloadable book files
-- Local static cover serving through `/covers/<file>`
-- Swagger UI at `/docs`
-- No database required
+| For learners and educators | For developers |
+| --- | --- |
+| **School books:** find resources by grade, subject, source and language. | **REST API:** compact, paginated lists and full detail responses. |
+| **Teacher materials:** discover curricula, teaching guides, assessment resources and older editions. | **Stable links:** original book IDs and legacy CEHRD aliases remain supported. |
+| **Exam papers:** browse individual papers by authority, subject, year and resource type, or open their original collections. | **OpenAPI and playground:** explore routes, filters and response formats before integrating. |
+| **Research and audio:** discover thesis/report records and grade-wise chapter audio. | **File access:** restricted catalog-only PDF, download and audio streaming. |
+| **Browser reader:** open available PDF resources and real book-cover thumbnails. | **Portable catalog:** local JSON data, Python loaders and a Cloudflare compatibility build. |
 
-## Quick Start
+The current review branch introduces the dedicated **Papers** view and improved grade matching. The website starts with CEHRD Learning selected; switch to **All Sources** to discover the complete catalog.
 
-```bash
-pip install -r requirements.txt
-python api.py
-```
+## Built with YoBook
 
-Open:
+| Application | How it uses the API |
+| --- | --- |
+| [**BitLibrary**](https://bitlibrary.bitnepal.net/) | Nepal-focused digital library that consumes YoBook's book catalog, detail records and research sources for resource discovery. |
 
-```text
-http://127.0.0.1:5000/
-```
+Building another learning tool with YoBook? Share the project in a pull request to add it to this list.
 
-## Scraping
+## Start developing
 
-Scrape the primary CEHRD source:
+Use Python 3.11 (the version tested in CI). Node.js is required for the browser-script and Cloudflare compatibility tests.
 
 ```bash
-python scripts/scrapers/scraper.py --source cehrd
+git clone https://github.com/Shubhamnpk/yobook-api.git
+cd yobook-api
+python -m venv .venv
 ```
 
-Scrape one grade:
+Activate the environment:
+
+- macOS/Linux: `source .venv/bin/activate`
+- Windows PowerShell: `.venv\Scripts\Activate.ps1`
 
 ```bash
-python scripts/scrapers/scraper.py --source cehrd --grade 5
+python -m pip install -r requirements.txt
+python api.py --host 127.0.0.1
 ```
 
-Scrape everything:
+| Local destination | Use it to |
+| --- | --- |
+| [Library](http://127.0.0.1:5000/) | Search and browse the book catalog |
+| [Papers](http://127.0.0.1:5000/?view=papers) | Search individual exam resources on the review branch |
+| [Playground](http://127.0.0.1:5000/playground.html) | Make API requests interactively |
+| [Swagger UI](http://127.0.0.1:5000/docs) | Explore the documented API |
+| [Health](http://127.0.0.1:5000/api/health) | Confirm the service is up |
+
+The website and playground use the same-origin API, so they work in local and preview deployments without changing client URLs.
+
+## API overview
+
+Base URL: `https://yobook-api.vercel.app`. For unreleased features such as Papers, use the review branch locally or its authorized preview until deployed.
+
+### Discover and browse
+
+| Route | Purpose |
+| --- | --- |
+| `GET /api` | API information and endpoint list |
+| `GET /api/books` | Paginated catalog |
+| `GET /api/books/<id>` | Full book or grouped collection |
+| `GET /api/search?q=mathematics` | Keyword search |
+| `GET /api/textbooks` | Textbook records |
+| `GET /api/course-materials` | Course materials |
+| `GET /api/teacher-guides` | Official teacher-guide records |
+| `GET /api/curriculum` | Official curriculum records |
+| `GET /api/ncert` | NCERT resources |
+| `GET /api/papers` | Individual exam resources (review branch) |
+| `GET /api/research` · `GET /api/research/<id>` | TU theses and reports |
+| `GET /api/theses` · `GET /api/theses/<id>` | Thesis-focused lists and details |
+| `GET /api/gradewise-audio` | Audio by grade, subject and chapter |
+| `GET /api/sources` · `GET /api/stats` · `GET /api/health` | Inventory, statistics and service health |
+| `GET /openapi.json` · `GET /docs` | OpenAPI schema and Swagger UI |
+
+Example: use the local server to try the review branch.
 
 ```bash
-python scripts/scrapers/scraper.py
+curl "http://127.0.0.1:5000/api/books?source=cehrd-learning&grade=5&limit=5"
+curl "http://127.0.0.1:5000/api/teacher-guides?grade=4"
+curl "http://127.0.0.1:5000/api/research?q=education&limit=5"
+curl "http://127.0.0.1:5000/api/gradewise-audio?grade=4&subject=English"
 ```
 
-Scrape Pustakalaya section collections:
+### Book filters and response shape
 
-```bash
-python scripts/scrapers/scrape_pustakalaya_literature.py --limit 5
-python scripts/scrapers/scrape_pustakalaya_literature_copy.py --limit 5
-python scripts/scrapers/scrape_pustakalaya_course_materials.py --limit 5
-python scripts/scrapers/scrape_pustakalaya_teaching_materials.py --limit 5
-python scripts/scrapers/scrape_pustakalaya_other_educational_materials.py --limit 5
-```
+All specialized book lists share the following query options:
 
-`--limit` is a test mode: it processes that many items per collection and skips merging into `all_books.json` unless `--merge-test` is passed.
+| Parameter | Example value | Description |
+| --- | --- | --- |
+| `q` | `mathematics` | Keyword search |
+| `source` | `cehrd-learning` | Exact source identifier; see `/api/sources` |
+| `grade` | `10` | Grade (also accepts `Grade 10`, `Class 10`) |
+| `subject` | `Science` | Subject search |
+| `language` | `ne` | Language code |
+| `category` | `Textbook` | Category filter |
+| `page` | `2` | Page number, starting at 1 |
+| `limit` | `20` | Page size; default 50, maximum 200 |
+| `full` | `true` | Return full rather than compact records |
 
-Scrape OpenStax textbook downloads:
+Compact lists return `{ success, data, meta }`, with `meta.page`, `limit`, `total`, `pages`, `endpoint`, and `detail` (`compact` or `full`). Each item carries an ID and detail URL.
 
-```bash
-python scripts/scrapers/scrape_openstax_textbooks.py
-```
-
-Merge all active source files and nested resource folders:
-
-```bash
-python -c "import sys; sys.path.insert(0, 'scripts/scrapers'); import scraper; scraper.merge_all()"
-```
-
-Validate the local catalog:
-
-```bash
-python scripts/validation/validate_catalog.py
-```
-
-Generate real covers from book download first pages:
-
-```bash
-python scripts/covers/generate_pdf_covers.py --source cehrd-learning
-```
-
-The generated covers are saved in:
-
-```text
-data/covers/
-```
-
-## API
-
-### List Books
-
-```http
-GET /api/books
-```
-
-List responses are compact by default so search and browsing stay fast. Each item includes an `id` and `detailUrl`; call `/api/books/<id>` when you need the full record with download/read URLs, long metadata, and source details.
-CEHRD learning records keep their canonical catalog `id`, but their `detailUrl` uses a shorter public alias such as `/api/books/cehrd-g1-mathematics`. The original `/api/books/cehrd-learning-g1-mathematics-40` URL remains supported.
-When the same official CEHRD/CDC content is also present in Pustakalaya, the API index keeps the official CEHRD/CDC record and hides the duplicate Pustakalaya row from book listings and detail lookup.
-
-Useful filters:
-
-| Query | Example |
-|---|---|
-| `source` | `/api/books?source=cehrd-learning` |
-| `source` | `/api/books?source=pustakalaya-course` |
-| `source` | `/api/books?source=questionbanknepal` |
-| `source` | `/api/books?source=shisir-library-grouped` |
-| `grade` | `/api/books?grade=10` |
-| `subject` | `/api/books?subject=Science` |
-| `q` | `/api/books?q=mathematics` |
-| `limit` | `/api/books?limit=20` |
-| `page` | `/api/books?page=2` |
-| `full` | `/api/books?full=true` |
-
-Compact list item:
+Example excerpt:
 
 ```json
 {
@@ -168,266 +147,241 @@ Compact list item:
   "subject": "Mathematics",
   "language": "en",
   "source": "cehrd-learning",
-  "coverUrl": "/covers/cehrd-learning-g1-mathematics-40.jpg",
   "detailUrl": "/api/books/cehrd-g1-mathematics"
 }
 ```
 
-Grouped question-paper list item:
+The short CEHRD detail alias and original canonical ID both resolve the same record. The API hides specifically identified Pustakalaya duplicates of official CEHRD/CDC resources. Historical editions with distinct IDs are preserved. Some Pustakalaya resources belong to multiple raw collection files; the API returns one canonical record per ID.
 
-```json
-{
-  "id": "slg-ahw-7767d87533",
-  "title": "AHW",
-  "collection_name": "Health Loksewa",
-  "source": "shisir-library-grouped",
-  "coverUrl": "/covers/shisir-question-papers/slg-ahw-7767d87533.svg",
-  "questionPaperCount": 12,
-  "detailUrl": "/api/books/slg-ahw-7767d87533"
-}
-```
+On the review branch, grade matching normalizes equivalent grade labels. Missing teacher-guide grades are enriched only when a title explicitly identifies one grade from 1–12, including Devanagari or Roman numerals. Existing grades, ranges and ambiguous titles are preserved; source JSON is not rewritten.
 
-### Other Endpoints
+Research or thesis lists use `q`, `category`, `subcategory`, `academicLevel`, `institute`, `author`, `year`, `language`, `page`, `limit` and `full`. The thesis endpoint defaults to thesis records.
 
-```http
-GET /api/books/<id>
-GET /api/gradewise-audio
-GET /api/gradewise-audio?grade=4&subject=English
-GET /api/download?url=<catalog-download-url>
-GET /api/audio?url=<catalog-audio-url>
-GET /api/sources
-GET /api/stats
-GET /docs
-```
+<details>
+<summary><strong>Full record and download-field conventions</strong></summary>
 
-`/api/download` only streams download/read URLs that already exist in the catalog, including nested `question_papers[].readUrl` and `question_papers[].url` entries. The browser reader uses it to load PDF-style resources through the same origin for the flip-book UI. `/api/pdf` remains available as a compatibility alias for older clients.
-`/api/gradewise-audio` returns Pustakalaya grade-wise audio grouped by grade, subject, and chapter. `/api/audio` streams catalog audio URLs and grade-wise audio URLs.
+Compact records can include the title/local title, author, grade, subject, language, source, category, material type, level, collection name, cover URL, download URL, audio URL, detail URL and question-paper count. Details return the full source record, including read/source links and available metadata.
 
-### Public API behavior and compatibility
+- `downloadUrl`: a single URL or an array for multiple formats, such as EPUB, AZW3 or KEPUB.
+- `chapterDownloadUrls[].downloadUrl`: NCERT chapter files.
+- `question_papers[].readUrl`, `downloadUrl` or `url`: an individual linked file within an exam collection.
+- `sourceUrl`: the publisher or original source page, not necessarily a downloadable file.
 
-- Public endpoints are cache-friendly and include `ETag` + `Last-Modified` headers.
-- API requests are rate-limited per IP address to protect service availability.
-- For v1, backward-compatible changes are preferred. If an endpoint or field is deprecated, removal is planned with advance notice in repository docs.
+Use `downloadUrl` instead of the old `pdfUrl` for new catalog records. Do not add old `chapterPdfUrls` fields when writing new NCERT records. Local covers are served through `/covers/<file>`.
 
-### Public endpoint exposure policy
+</details>
 
-Public consumers should use the stable `/api/*` contract. Recommended public endpoints are:
+### Papers: explore by exam, subject and year
 
-- `GET /api/books`
-- `GET /api/books/<id>`
-- `GET /api/gradewise-audio`
-- `GET /api/sources`
-- `GET /api/stats`
-- `GET /api/health`
-- `GET /openapi.json`
-- `GET /docs`
-
-Proxy endpoints are intentionally restricted and rate-limited:
-
-- `GET /api/download?url=<catalog-download-url>`
-- `GET /api/pdf?url=<catalog-download-url>` legacy alias
-- `GET /api/audio?url=<catalog-audio-url>`
-
-Both proxy routes only allow URLs that are already in the catalog and must pass host allowlisting, timeout, and payload-size limits.
-
-### What fields are exposed
-
-List responses are compact and optimized for browsing:
-
-- `id`, `title`, `titleLocal`
-- `author`, `grade`, `subject`, `language`
-- `source`, `category`, `level`, `collection_name`
-- `coverUrl`, `downloadUrl`, `audioUrl`, `detailUrl`
-- `questionPaperCount` for grouped question-paper collections
-
-Detail responses (`/api/books/<id>`) return the full record for that book.
-
-### Grouped Question-Paper Collections
-
-Grouped paper collections use the same `/api/books` and `/api/books/<id>` endpoints. The top-level record represents the exam or collection and uses a local SVG `coverUrl`. Individual papers live in `question_papers`; each paper may include its own `readUrl`, `coverUrl`, `sourceUrl`, `year`, and `fileSize`.
-
-```json
-{
-  "id": "slg-ahw-7767d87533",
-  "title": "AHW",
-  "collection_name": "Health Loksewa",
-  "source": "shisir-library-grouped",
-  "coverUrl": "/covers/shisir-question-papers/slg-ahw-7767d87533.svg",
-  "category": "Question Papers",
-  "question_papers": [
-    {
-      "title": "AHW Question 2081-02-19",
-      "year": "2081",
-      "readUrl": "https://shisiradhikari.com.np/storage/uploads/...",
-      "sourceUrl": "https://shisiradhikari.com.np/library/210/436",
-      "coverUrl": "https://i.ibb.co/...",
-      "fileSize": "3 MB"
-    }
-  ]
-}
-```
-
-### Important download field change
-
-The catalog now uses `downloadUrl` instead of `pdfUrl`.
-
-- `downloadUrl` can be one URL string for a single file.
-- `downloadUrl` can also be an array of URL strings when a source provides multiple formats, such as Standard Ebooks EPUB, advanced EPUB, AZW3, and KEPUB files.
-- NCERT chapter lists now use `chapterDownloadUrls[].downloadUrl` instead of `chapterPdfUrls[].pdfUrl`.
-- Grouped question-paper collections put each paper file in `question_papers[].readUrl` or `question_papers[].url` instead of a top-level `downloadUrl`.
-- New scrapers should write `downloadUrl`; old `pdfUrl` fields should not be added to catalog data.
-
-Single-file source example:
-
-```json
-{
-  "downloadUrl": "https://assets.openstax.org/.../book.pdf"
-}
-```
-
-Multi-format source example:
-
-```json
-{
-  "downloadUrl": [
-    "https://standardebooks.org/.../book.epub",
-    "https://standardebooks.org/.../book_advanced.epub",
-    "https://standardebooks.org/.../book.azw3",
-    "https://standardebooks.org/.../book.kepub.epub"
-  ]
-}
-```
-
-### Internal dataset contract (`data/all_books.json`)
-
-`data/all_books.json` is the internal canonical merged dataset used to power API responses. It is not intended to be treated as a long-term external API contract.
-
-Best practice for API clients:
-
-- Consume `/api/*` endpoints, not raw data files.
-- Assume API schemas are stable and versioned through OpenAPI.
-- Use `ETag`/`Last-Modified` for cache-aware clients.
-
-## Data Shape
-
-```json
-{
-  "id": "cehrd-learning-g1-mathematics-40",
-  "title": "Mathematics - Grade 1",
-  "author": "CEHRD",
-  "grade": 1,
-  "subject": "Mathematics",
-  "language": "en",
-  "country": "np",
-  "curriculum": "CDC Nepal",
-  "source": "cehrd-learning",
-  "sourceUrl": "https://learning.cehrd.gov.np/mod/resource/view.php?id=40",
-  "readUrl": "https://learning.cehrd.gov.np/mod/resource/view.php?id=40",
-  "downloadUrl": "https://learning.cehrd.gov.np/pluginfile.php/...",
-  "audioUrl": null,
-  "coverUrl": "/covers/cehrd-learning-g1-mathematics-40.jpg",
-  "category": "Textbook",
-  "keywords": ["CEHRD", "CDC", "textbook", "Nepal", "class 1", "Mathematics"]
-}
-```
-
-## Project Structure
-
-```text
-book-api/
-  api.py                    Flask API and UI server
-  scripts/
-    scrapers/               Source and catalog scrapers
-    covers/                 Cover and thumbnail generation/sync helpers
-    uploads/                Optional cover upload helpers
-    validation/             Catalog validation scripts
-  requirements.txt          Python dependencies
-  Procfile                  Production start command
-  openapi.json              API schema
-  data/
-    all_books.json          Active merged catalog
-    cehrd_learning.json     Primary CEHRD data
-    Course Materials/       Pustakalaya course-material collection files
-                            and grouped question-paper JSON files
-    Literature and Arts/    Pustakalaya literature collection files
-    Other Educational Materials/
-                            Pustakalaya other-educational collection files
-    Reference Materials/    Pustakalaya reference collection files
-    Teaching Materials/     Pustakalaya teaching-material collection files
-    archive_data/           Archived lower-quality source data
-      pustakalaya.json      E-Pustakalaya data
-      cdc_nepal.json        CDC data
-      archive_org.json      Internet Archive data
-      open_library.json     Open Library data
-    covers/                 Generated local book covers
-```
-
-## Deployment
-
-Recommended free deployment: Vercel.
-
-Vercel is ready through `vercel.json` and `api/index.py`:
+The new Papers browser on the review branch exposes individual linked resources without changing their original grouped book records.
 
 ```bash
-npm i -g vercel
-vercel login
-vercel
-vercel --prod
+curl "http://127.0.0.1:5000/api/papers?q=chemistry&kind=past&page=1&limit=24"
+curl "http://127.0.0.1:5000/api/papers?authority=Mid-West%20University&subject=BA&year=BS%3A2081&kind=past"
 ```
 
-After deploy, the public API endpoints are:
+| Parameter | Values |
+| --- | --- |
+| `authority` | Exact university/exam authority facet value |
+| `subject` | Exact subject/program/collection topic facet value |
+| `year` | `BS:2082`, `AD:2024`, or `unspecified:2082` when the calendar is unknown |
+| `kind` | `past`, `model`, `supplementary`, `unknown` |
+| `q`, `page`, `limit` | Keyword search and pagination |
+
+The response contains `data`, `meta` and global `facets` for authority, subject, year and kind. `meta.total` is the filtered count; `meta.catalogTotal` is the full individual-resource count. Use `__unknown__` for unrecorded authority, subject or year. Each paper's UI identifier is distinct from its legacy collection `groupId`; `groupDetailUrl` opens that original collection.
+
+Source attribution and classification matter. Model papers are not past exams. Legacy archive-title authority labels are not proof of the administering authority, and program/topic fallback labels are marked via `authorityBasis` and `subjectBasis`. A resource may bundle several examinations. Source-only links open their publisher pages and never go through the PDF proxy.
+
+<details>
+<summary><strong>Legacy grouped question-paper collections</strong></summary>
+
+The original `/api/books` and `/api/books/<id>` routes still expose collections as book records. Compact responses include `questionPaperCount`; full records contain the `question_papers` array. Each nested item can retain its own title, year, cover, file size, attribution, source and read URLs.
+
+```http
+GET /api/books?source=shisir-library-grouped
+GET /api/books?source=questionbanknepal
+GET /api/books/slg-ahw-7767d87533
+```
+
+</details>
+
+### File access, compatibility and caching
+
+| Endpoint | Access |
+| --- | --- |
+| `GET /api/download?url=<catalog-download-url>` | Stream a catalog file |
+| `GET /api/pdf?url=<catalog-download-url>` | Legacy PDF/download alias |
+| `GET /api/audio?url=<catalog-audio-url>` | Stream catalog or grade-wise audio |
+
+The proxy only accepts eligible URLs already in the catalog, subject to host checks, timeouts and payload limits. Encode the complete target URL as a query parameter. Publisher source-page links must be opened directly, not streamed as files.
+
+Flask public list responses support `ETag` and `Last-Modified` for cache-aware clients; requests are rate-limited per IP. Prefer stable `/api/*` endpoints over raw JSON files, which are internal data representations. Backward-compatible v1 changes are preferred; deprecations should be documented in advance.
+
+For live response schemas and examples, consult [OpenAPI](openapi.json) or the interactive playground.
+
+## Data sources and attribution
+
+YoBook favors official educational publishers and verified public collections. CEHRD is prioritized in catalog ordering because its grade and subject structure, Moodle resource URLs and downloads are consistent enough to support automated discovery and cover generation.
+
+| Collection | Contents |
+| --- | --- |
+| [CEHRD Learning](https://learning.cehrd.gov.np/) | Grade-wise school textbooks; official learning resources |
+| [CDC Library](https://lib.moecdc.gov.np/) | Curriculum, textbooks and teacher guides |
+| [E-Pustakalaya](https://pustakalaya.org/) | Literature, course, reference, teaching and other education resources |
+| [NCERT](https://ncert.nic.in/) | Indian curriculum and NCERT textbooks |
+| [TU Central Library](https://tucl.edu.np/) | Research, reports and thesis records |
+| [BCcampus](https://open.bccampus.ca/) · [OpenStax](https://openstax.org/) · [Standard Ebooks](https://standardebooks.org/) | Open textbooks and public-domain literature |
+| [Shisir Library](https://shisiradhikari.com.np/) · Question Bank Nepal | Health, Loksewa and other grouped education/exam resources |
+| Official exam and institutional archives | Original exam links, model questions, assessment guides and curricula |
+
+CEHRD stories, non-formal education, and audio are also indexed. Archived datasets, where present, include older CDC metadata, Internet Archive and Open Library; they are not active catalog sources.
+
+The expansion under review adds or extends CDC official materials, CEHRD education resources, Open Textbook Library, NEB, CDC model-question, Mid-West University, TU CDFT, MTU, Vishwapremi NEB, PSC and NWA college’s Pokhara University exam collections, as represented in the source records. Check `/api/sources` for accurate source identifiers and coverage for a particular deployment. The next verified batch extends past-exam history with CTEVT Health Assistant and nursing scans, TU Institute of Medicine, Mid-West and Far Western Universities, Pokhara University semester bundles, school exams, PSC recruitment, and Nepal Rastra Bank. It also adds official Nepal Health Professional Council, Nursing Council and Pharmacy Council study materials, CDC textbook editions, Open Textbook Library titles, Global Digital Library Nepali books and CEHRD training syllabi. Original administered exams are separate from model questions and licensing study materials. Metadata, access and redistribution rights vary by publisher.
+
+> [!IMPORTANT]
+> Publicly accessible metadata or files do not automatically grant redistribution rights. Preserve the original publisher, source URL, edition/date and any license conditions. Source-only records intentionally link to the original page rather than rehosting a copy. Original exam papers, model questions and supplementary resources must remain distinguishable.
+
+## Under the hood
+
+| Layer | Implementation |
+| --- | --- |
+| API and routing | Python, Flask, Flask-CORS, Swagger UI |
+| Web interface | HTML, CSS, JavaScript; same-origin API requests |
+| Catalog ingestion | Requests, Beautiful Soup, lxml |
+| Cover generation | PyMuPDF and generated local cover assets |
+| Storage | Source JSON files, canonical in-memory indexes, no database |
+| Primary hosting | Vercel Python runtime; Flask entrypoint `api/index.py` |
+| Backup hosting | Cloudflare Worker with generated static data/index shards |
+| Quality checks | GitHub Actions, Python 3.11, pytest, Ruff and real Worker/website script tests |
+
+```mermaid
+flowchart LR
+    A["Official & public sources"] --> B["Scrapers + validation"]
+    B --> C["JSON catalog + covers"]
+    C --> D["Flask API / Vercel"]
+    C --> E["Python build → Worker assets"]
+    E --> F["Cloudflare backup"]
+    D --> G["YoBook web library / API consumers"]
+    F -. Legacy routes .-> G
+```
+
+Flask is the primary runtime. Cloudflare serves a compatible backup using the same canonical catalog/research loaders at build time, rather than running Flask on the Worker. The backup supports legacy book and research routes, aliases, statistics, audio and file streaming. **The new individual `/api/papers` route is not yet implemented in the Cloudflare Worker.** Use Flask/Vercel for Papers on this branch until parity is added.
+
+<details>
+<summary><strong>Repository map</strong></summary>
 
 ```text
-/api/books
-/api/books?grade=1
-/api/books/<id>
-/api/sources
-/api/stats
-/docs
+yobook-api/
+├── api.py                     Flask API, catalog loaders, filters
+├── api/index.py               Vercel entrypoint
+├── index.html                 Library and Papers interface
+├── playground.html            Interactive request builder
+├── openapi.json                Public API schema
+├── cloudflare-worker.js        Backup API implementation
+├── vercel.json                 Vercel configuration
+├── wrangler.jsonc              Worker configuration
+├── data/
+│   ├── all_books.json          Merged catalog snapshot
+│   ├── Course Materials/       Course and grouped exam resources
+│   ├── Teaching Materials/     Guides, curriculum and training
+│   ├── Reference Materials/    Research and reference metadata
+│   └── covers/                 Generated cover assets
+├── scripts/
+│   ├── scrapers/               Source ingestion and merge tools
+│   ├── covers/                 Cover generation and synchronization
+│   ├── validation/             Catalog validation
+│   └── build_cloudflare.py      Static Worker catalog builder
+├── tests/                     API and cross-runtime tests
+└── .github/workflows/ci.yml     Automated validation
 ```
 
-The Flask app is still useful for local development and powers the Vercel Python function.
+</details>
 
-Recommended start command:
+## Maintaining the catalog
+
+Run from the repository root. Refreshes should be reviewed before merging: inspect additions, stable IDs, source links, classification, licensing and existing collection membership.
+
+```bash
+# Refresh one grade of the official CEHRD source
+python scripts/scrapers/scraper.py --source cehrd --grade 5
+
+# Limited Pustakalaya test (does not merge unless --merge-test is passed)
+python scripts/scrapers/scrape_pustakalaya_teaching_materials.py --limit 5
+
+# Refresh available OpenStax textbooks
+python scripts/scrapers/scrape_openstax_textbooks.py
+
+# Merge source files and regenerate CEHRD covers when appropriate
+python -c "import sys; sys.path.insert(0, 'scripts/scrapers'); import scraper; scraper.merge_all()"
+python scripts/covers/generate_pdf_covers.py --source cehrd-learning
+```
+
+See [script details](scripts/README.md) for Pustakalaya section scrapers and grouped question-paper workflows. The CEHRD scraper accepts `--source cehrd` for all its grades; running the generic scraper with no filters refreshes supported sources. Treat full scrapes and merges as data-changing operations; validate the result and avoid reintroducing intentionally excluded records.
+
+### Validation and tests
+
+```bash
+python -m pip install -r requirements-dev.txt
+ruff check api.py tests
+python -m compileall -q api.py scripts
+python scripts/validation/validate_catalog.py
+python -m pytest -q
+```
+
+CI runs linting, compilation, catalog validation, API smoke tests and the full test suite. Validate both legacy routes and new catalog features. Repeated Pustakalaya IDs across collection files can be legitimate collection memberships, not necessarily duplicate public records.
+
+## Deployments
+
+The Flask app can be run locally or hosted as a standard Python web service:
 
 ```bash
 gunicorn api:app
 ```
 
-Good hosting options:
+| Platform | Role | Verification |
+| --- | --- | --- |
+| Vercel | Primary web application and API | Test a preview, including original endpoint URLs, before promotion |
+| Cloudflare Workers | Compatible backup for legacy routes | Build and dry-run assets, compare Worker/Flask results, verify preview |
+| Render / Railway / Fly.io | Alternative Flask hosting | Install dependencies and use the Gunicorn start command |
 
-- Render: easiest for a Flask web service from GitHub
-- Railway: good if you later want persistent volumes or scheduled jobs
-- Fly.io: good for Docker-style deployment and more control
+For Vercel, use the configured Flask entrypoint and CLI preview:
 
-For a simple public deployment, commit the JSON data and generated covers so the app works immediately after deploy.
-
-## Attribution
-
-If you use this project in an app, website, API, dataset, research project, or redistributed package, please include visible or documented credit:
-
-```text
-Powered by YoBook API
+```bash
+npx vercel
 ```
 
-Also keep the original `LICENSE` and `NOTICE` files with the code or distribution.
+For the Cloudflare backup, with appropriate account access:
 
-## Content Notice
+```bash
+npx wrangler deploy --dry-run
+python -m pytest -q tests/test_cloudflare.py
+```
 
-YoBook API does not claim ownership of CEHRD, CDC, E-Pustakalaya, Internet Archive, Open Library, or other third-party source content.
-
-The scraper and API code, catalog structure, normalization logic, and documentation are open source. Textbook downloads and generated cover images may be subject to the original publishers' terms.
+The Worker build uses isolated Python dependencies and generates deployment assets, splitting large legacy files below Cloudflare's per-asset size limit. A successful dry run does not prove live runtime behavior or upstream file availability. See [Deployment Guide](DEPLOYMENT.md) for preview uploads, production deployment and hosting alternatives.
 
 ## Contributing
 
-Contributions are welcome. Good first improvements include:
+Contributions are welcome, especially fixes to source attribution, textbook metadata, exam-year labels, missing official collections, accessibility and API compatibility.
 
-- Fixing metadata for a grade or subject
-- Adding better language detection
-- Improving cover generation quality
-- Adding tests for API filters
-- Adding a scheduled refresh workflow
-- Improving deployment examples
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+2. Work on a branch, make focused changes and preserve existing catalog IDs.
+3. Run validation and tests; include source evidence and before/after counts for catalog changes.
+4. Open a pull request for review.
 
-Please read `CONTRIBUTING.md` before opening a pull request.
+Report security concerns through [SECURITY.md](SECURITY.md). See [CHANGELOG.md](CHANGELOG.md) for project history and [CITATION.cff](CITATION.cff) for citation metadata.
 
+## License & credit
+
+The project code, documentation, catalog structure and normalization logic are released under the [MIT License](LICENSE). Third-party textbooks, exams, images, trademarks and publisher metadata remain subject to their own licensing and terms. YoBook does not claim ownership of those resources.
+
+When using or redistributing the project, preserve [LICENSE](LICENSE) and [NOTICE](NOTICE). Please credit the project:
+
+> Powered by YoBook API
+
+<div align="center">
+
+**Learning should be easier to discover.**
+
+[Explore YoBook](https://yobook-api.vercel.app/) · [GitHub repository](https://github.com/Shubhamnpk/yobook-api) · [Contribute](CONTRIBUTING.md)
+
+</div>

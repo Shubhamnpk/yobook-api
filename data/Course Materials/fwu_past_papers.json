@@ -1,0 +1,43 @@
+[
+  {
+    "id": "fwu-bbs-entrance-past-papers",
+    "title": "Far Western University BBS Entrance Past Papers",
+    "collection_name": "Far Western University BBS Entrance Past Papers",
+    "author": "Far Western University Tikapur Multiple Campus",
+    "publisher": "Far Western University Tikapur Multiple Campus",
+    "language": "en",
+    "country": "np",
+    "source": "fwu-past-papers",
+    "sourceUrl": "https://tikapur.fwu.edu.np/assets/uploads/notice/news-1754821152-sms.pdf",
+    "category": "Question Papers",
+    "materialType": "Past Question Papers",
+    "keywords": [
+      "Far Western University BBS Entrance Past Papers",
+      "fwu-past-papers",
+      "Question Papers"
+    ],
+    "description": "Verified original publisher links; no examination files rehosted. A resource may be a multi-paper bundle.",
+    "question_papers": [
+      {
+        "title": "Far Western University BBS Entrance Examination past paper bundle (2077–2078 BS)",
+        "program": "BBS",
+        "subject": "BBS Entrance",
+        "examAuthority": "Far Western University",
+        "year": "2077–2078",
+        "yearCalendar": "BS",
+        "classification": "past",
+        "sourceType": "official university-hosted multi-exam PDF bundle",
+        "sourceUrl": "https://tikapur.fwu.edu.np/assets/uploads/notice/news-1754821152-sms.pdf",
+        "readUrl": "https://tikapur.fwu.edu.np/assets/uploads/notice/news-1754821152-sms.pdf",
+        "pageCount": 21,
+        "publisher": "Far Western University Tikapur Multiple Campus",
+        "rightsNote": "Public university document link only; no redistribution permission verified; no rehosting.",
+        "id": "exam-a6caf3c2e9491cc0d626",
+        "accessType": "external-link-only",
+        "readFormat": "pdf"
+      }
+    ],
+    "program": "BBS Entrance",
+    "examAuthority": "Far Western University"
+  }
+]

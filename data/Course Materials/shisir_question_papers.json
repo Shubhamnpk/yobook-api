@@ -176,11 +176,12 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/AHW%20Karnali%20Solution%202079-04-07.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "13.59 MB",
     "description": "कर्णाली प्रदेश लोक सेवा आयोगले मिति २०७९।०४।०७ गते लिएको अ.हे.व. पदको खुला प्रतियोगितात्मक लिखित परीक्षामा सोधेका प्रश्न र समधान",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/AHW%20Karnali%20Solution%202079-04-07.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/AHW%20Karnali%20Solution%202079-04-07.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-ahw-karnali-province-loksewa-exam-question-2081-03-15-f443cf4d67",
@@ -666,10 +667,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/ANM%20Koshi%202079-12-11.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "18.29 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/ANM%20Koshi%202079-12-11.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/ANM%20Koshi%202079-12-11.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-759bd24150",
@@ -1170,7 +1172,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/179/86",
-    "coverUrl": "https://i.ibb.co/7tbsFnjt/ha-nhpc-license-examination-2079-40ca4734d15e934d.jpg",
     "category": "Question Papers",
     "libraryCategory": "HA License",
     "keywords": [
@@ -1183,12 +1184,12 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/NHPC%202079.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
-    "fileSize": "14.84 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/NHPC%202079.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: unofficial handwritten recollection; exam year unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: 15-page handwritten recalled answers; no printed exam year/header; not verified actual original."
   },
   {
     "id": "SL-ha-nhpc-license-examination-2080-195eff4386",
@@ -1274,10 +1275,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20%28Local%20Level%29%20Solution%202079-11-13.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.5 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20%28Local%20Level%29%20Solution%202079-11-13.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20%28Local%20Level%29%20Solution%202079-11-13.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-9902c52cd1",
@@ -1304,10 +1306,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20Solution%202079-11-13.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.74 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20Solution%202079-11-13.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20Solution%202079-11-13.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-federal-health-assistant-exam-2081-02-15-5baa2bdd55",
@@ -1620,10 +1623,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/ctevt-entrance-2074.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2074",
     "fileSize": "0.82 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/ctevt-entrance-2074.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/ctevt-entrance-2074.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-mcqs-on-health-management-information-system-and-logistic-management-af598d2ec4",
@@ -1715,7 +1719,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/202/108",
-    "coverUrl": "https://i.ibb.co/KzsLxhbR/lab-assistant-past-question-solution-local-2078-08-15-9c783ee154f6fdd1.jpg",
     "category": "Question Papers",
     "libraryCategory": "Lab Assistant",
     "keywords": [
@@ -1730,12 +1733,13 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2080",
-    "fileSize": "0.23 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Linked PDF is nine-page Karnali Lab Assistant syllabus, not paper."
   },
   {
     "id": "SL-material-38fc9658c3",
@@ -1823,10 +1827,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Madhesh%20Province%202079-12-11.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.24 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Madhesh%20Province%202079-12-11.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Madhesh%20Province%202079-12-11.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-456e097b17",
@@ -1836,7 +1841,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/215/141",
-    "coverUrl": "https://i.ibb.co/XZCNWstt/shisir-pdf-f439ace5e58adc3a.jpg",
     "category": "Question Papers",
     "libraryCategory": "Laboratory",
     "keywords": [
@@ -1851,12 +1855,13 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/1%20%281%29.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2080",
-    "fileSize": "1.47 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/1%20%281%29.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Linked file is Lumbini Lab Assistant 2080/02/27 Key C, not Karnali 2079/03/24; source still mislinks."
   },
   {
     "id": "SL-material-e2514a3458",
@@ -1913,10 +1918,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Lumbini%20province%202079-12-09.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.36 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Lumbini%20province%202079-12-09.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Lumbini%20province%202079-12-09.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-1ebde86d78",
@@ -1974,10 +1980,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Province%20%202079-06-08.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.48 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Province%20%202079-06-08.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Province%20%202079-06-08.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-e3772cd459",
@@ -2004,10 +2011,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Local%202079-06-09.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "1.01 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Local%202079-06-09.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Local%202079-06-09.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-1a0c56ded6",
@@ -2123,10 +2131,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technologist%202079-12-11.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "2.64 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technologist%202079-12-11.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technologist%202079-12-11.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-f3e36c061a",
@@ -2152,10 +2161,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/Labtechnologist%207th%20level.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2079",
     "fileSize": "2.18 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Labtechnologist%207th%20level.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Labtechnologist%207th%20level.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-llb-entrance-examination-question-paper-tu-2079-80-d9d0852e59",
@@ -2898,7 +2908,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/167/66",
-    "coverUrl": "https://i.ibb.co/8Drjq90M/shisir-pdf-92cc043932df6508.jpg",
     "category": "Question Papers",
     "libraryCategory": "Public Health Nursing (PHN)",
     "keywords": [
@@ -2913,12 +2922,13 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/PHN%20Lumbini.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2080",
-    "fileSize": "3.34 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/PHN%20Lumbini.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Linked file is Lumbini PHN 2080-12-24 Key C, not 2079 PHN; source still mislinks."
   },
   {
     "id": "SL-material-ae2f77a972",
@@ -3020,7 +3030,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/736/1979",
-    "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
     "category": "Question Papers",
     "libraryCategory": "Radiographer",
     "keywords": [
@@ -3035,13 +3044,14 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2082",
-    "fileSize": "536 KB",
     "description": "KoshI Loksewa Radiographer 1st Paper (2082-11-12)",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Shared files/1.pdf is drug dosage/strength list, not radiographer exam."
   },
   {
     "id": "SL-mcqs-on-sampling-techniques-4ae583c4a3",
@@ -3106,7 +3116,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/721/1889",
-    "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
     "category": "Question Papers",
     "libraryCategory": "Staff Nurse",
     "keywords": [
@@ -3121,13 +3130,12 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
+    "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/GN%201.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2082-10-16",
-    "fileSize": "536 KB",
     "description": "Gandaki Staff Nurse Loksewa 1st Paper Objective (MCQs) (2082-10-16)",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/GN%201.pdf"
   },
   {
     "id": "SL-material-630cd0e452",
@@ -3137,7 +3145,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/150/54",
-    "coverUrl": "https://i.ibb.co/VcRp9b5s/shisir-pdf-9e73c512b1ac0600.jpg",
     "category": "Question Papers",
     "libraryCategory": "Staff Nurse",
     "keywords": [
@@ -3152,12 +3159,13 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/SN.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2080",
-    "fileSize": "0.81 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/SN.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Linked PDF is PSC results notice, not APF staff nurse exam."
   },
   {
     "id": "SL-federal-staff-nurse-question-2081-02-12-10a8a36c22",
@@ -3197,7 +3205,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/145/1975",
-    "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
     "category": "Question Papers",
     "libraryCategory": "Staff Nurse (General Nursing)",
     "keywords": [
@@ -3212,13 +3219,14 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2082-11-10",
-    "fileSize": "536 KB",
     "description": "Koshi Staff Nurse Loksewa Questions Paper",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Shared files/1.pdf is drug dosage/strength list, not staff nurse exam."
   },
   {
     "id": "SL-2081-01-15-eed7a26474",
@@ -3320,7 +3328,6 @@
     "country": "np",
     "source": "SL",
     "sourceUrl": "https://shisiradhikari.com.np/library/154/59",
-    "coverUrl": "https://i.ibb.co/QvcVN1XR/shisir-pdf-3039e525e7224e3f.jpg",
     "category": "Question Papers",
     "libraryCategory": "Staff Nurse (General Nursing)",
     "keywords": [
@@ -3335,12 +3342,13 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
-    "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lumbini%20Local.pdf",
     "publisher": "E. Health Network",
     "publishedYear": "2080",
-    "fileSize": "2.61 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/Lumbini%20Local.pdf"
+    "accessType": "source-only",
+    "classification": "supplementary: file mismatch; exam unverified",
+    "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+    "verificationStatus": "held: Linked PDF is 194-page Lumbini local service legislation, not staff nurse exam."
   },
   {
     "id": "SL-2082-02-06-e9445d3223",
@@ -3791,7 +3799,7 @@
   },
   {
     "id": "SL-20882-01-28-56d0e6d829",
-    "title": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (20882-01-28)",
+    "title": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (2082-01-28)",
     "author": "Shisir Kumar Adhikari",
     "language": "ne",
     "country": "np",
@@ -3814,7 +3822,7 @@
     "publisher": "E. Health Network",
     "publishedYear": "2082-01-28",
     "fileSize": "7 MB",
-    "description": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (20882-01-28)",
+    "description": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (2082-01-28)",
     "materialType": "Question Paper",
     "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/CamScanner%2005-13-2025%2010.12.pdf"
   },
@@ -3841,10 +3849,11 @@
     "scrapedAt": "2026-05-29T14:41:20.755071Z",
     "readUrl": "https://shisiradhikari.com.np/storage/uploads/1%20SN%20army.pdf",
     "publisher": "E. Health Network",
-    "publishedYear": "2080",
+    "publishedYear": "2078",
     "fileSize": "11.22 MB",
     "materialType": "Question Paper",
-    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/1%20SN%20army.pdf"
+    "downloadUrl": "https://shisiradhikari.com.np/storage/uploads/1%20SN%20army.pdf",
+    "yearCalendar": "BS"
   },
   {
     "id": "SL-material-ecdd2f0d95",

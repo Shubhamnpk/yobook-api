@@ -2170,7 +2170,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T16:38:12.307317Z",
-    "description": "Nepal Rastra Bank question papers from Question Bank Nepal.",
+    "description": "Nepal Rastra Bank question papers from Question Bank Nepal. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "Assistant Director (Accounting and Auditing) – 2076",
@@ -2421,6 +2421,22 @@
         "title": "Part IV",
         "year": null,
         "url": "https://questionbanknepal.com/wp-content/uploads/2019/12/Rastra-bank-old-questions-2066-2076-4.pdf"
+      },
+      {
+        "title": "NRB Assistant II Administration, First and Second Papers (2079 BS)",
+        "year": "2079",
+        "examDates": [
+          "2079-11-19",
+          "2079-11-20"
+        ],
+        "sourceUrl": "https://inspireedu.com.np/past-questions/lkhata-parakashha-parathama-ra-thathhataya-patara-2079-200",
+        "publisher": "Inspire Education",
+        "examAuthority": "Public Service Commission, Nepal",
+        "pageCount": 4,
+        "classification": "Original paper scans with publisher watermark",
+        "termsUrl": "https://inspireedu.com.np/terms",
+        "rightsNote": "Inspire Education terms limit materials to personal exam preparation and prohibit unauthorized redistribution of watermarked materials; link to publisher page only.",
+        "accessType": "external-link-only"
       }
     ],
     "coverUrl": "/covers/questionbanknepal/qbn-nepal-rastra-bank-3b06c67b08.svg"

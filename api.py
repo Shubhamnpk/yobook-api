@@ -68,7 +68,14 @@ CATALOG_HELPER_JSON_FILES = {
 }
 THESIS_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tucl_thesis_dissertations.json")
 REPORT_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tu_reports.json")
-TU_RESEARCH_DATA_FILES = (THESIS_DATA_FILE, REPORT_DATA_FILE)
+# Load reviewed additions first so future scraper output takes precedence by ID.
+TU_REFRESH_DIR = os.path.join(DATA_DIR, "Reference Materials", "refresh-2026-12-29")
+TU_RESEARCH_DATA_FILES = (
+    os.path.join(TU_REFRESH_DIR, "tucl_thesis_dissertations.json"),
+    os.path.join(TU_REFRESH_DIR, "tu_reports.json"),
+    THESIS_DATA_FILE,
+    REPORT_DATA_FILE,
+)
 SOURCE_PRIORITY = {
     "cehrd-learning": 0,
     "cehrd-stories": 1,
@@ -242,7 +249,8 @@ def _grade_from_book(book):
 
 
 def _data_fingerprint(books, latest_mtime):
-    seed = f"{latest_mtime}:{len(books)}"
+    # Version the derived catalog representation as well as its source files.
+    seed = f"guide-title-grade-v1:{latest_mtime}:{len(books)}"
     digest = hashlib.sha1(seed.encode("utf-8")).hexdigest()
     return f"catalog-{digest}"
 
@@ -403,6 +411,13 @@ def category_text(book):
     return " ".join(values).lower()
 
 
+def grade_index_key(grade):
+    """Normalize equivalent grade spellings without changing stored metadata."""
+    label = _str(grade).strip().lower()
+    match = re.fullmatch(r"(?:grade |class )?(\d+)", label)
+    return match.group(1) if match else None
+
+
 def grade_matches(book_grade, requested_grade):
     if not requested_grade:
         return True
@@ -422,7 +437,17 @@ def grade_matches(book_grade, requested_grade):
     return actual == digits or actual == f"grade {digits}" or actual == f"class {digits}"
 
 
+def official_material_type(book):
+    """Explicit official-source resource type takes precedence over broad keywords."""
+    if book.get("source") in {"cdc-official", "cehrd-learning"}:
+        return _str(book.get("materialType")).strip().lower()
+    return ""
+
+
 def is_teacher_guide(book):
+    material_type = official_material_type(book)
+    if material_type:
+        return material_type == "teacher guide"
     text = label_text(book)
     needles = (
         "teacher's guide",
@@ -436,7 +461,57 @@ def is_teacher_guide(book):
     return any(needle in text for needle in needles)
 
 
+# Only use explicit title markers for teacher-guide fallback metadata.  Generic
+# keywords often describe the curriculum or audience rather than the book.
+_TITLE_GRADE_PATTERN = re.compile(
+    r"(?<!\w)(?:grade|class|कक्षा)\s*[-–—:]?\s*"
+    r"([0-9]+|[ivx]+)(?!\w)", re.IGNORECASE
+)
+_TITLE_GRADE_RANGE = re.compile(
+    r"^\s*[-–—/,;+&]\s*(?:(?:grade|class|कक्षा)\s*)?\(?[0-9ivx]+(?!\w)"
+    r"|^\s*(?:to|and|or|देखि|सम्म|र|वा)\s+(?:(?:grade|class|कक्षा)\s*)?\(?[0-9ivx]+(?!\w)"
+    r"|^\.[0-9]",
+    re.IGNORECASE,
+)
+_ROMAN_GRADES = dict(zip(
+    ("i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"),
+    range(1, 13),
+))
+_DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+
+
+def teacher_guide_title_grade(book):
+    """Return one explicit title grade (1–12), never a range or a guess."""
+    grades = set()
+    for field in ("title", "titleLocal"):
+        title = _str(book.get(field)).translate(_DEVANAGARI_DIGITS)
+        for match in _TITLE_GRADE_PATTERN.finditer(title):
+            if _TITLE_GRADE_RANGE.match(title[match.end():]):
+                return None
+            label = match.group(1).lower()
+            grade = (
+                int(label) if label.isascii() and label.isdigit() and len(label) <= 2
+                else _ROMAN_GRADES.get(label)
+            )
+            if grade not in range(1, 13):
+                return None
+            grades.add(grade)
+    return str(next(iter(grades))) if len(grades) == 1 else None
+
+
+def enrich_teacher_guide_grade(book):
+    """Fill only a missing guide grade; keep edition text and stored records unchanged."""
+    if not _str(book.get("grade")).strip() and is_teacher_guide(book):
+        grade = teacher_guide_title_grade(book)
+        if grade:
+            return {**book, "grade": grade}
+    return book
+
+
 def is_curriculum(book):
+    material_type = official_material_type(book)
+    if material_type:
+        return material_type == "curriculum"
     title = f"{_str(book.get('title'))} {_str(book.get('titleLocal'))}".lower()
     if "curriculum" in title or "curricular" in title or "पाठ्यक्रम" in title:
         return True
@@ -452,7 +527,15 @@ def is_curriculum(book):
 
 
 def is_textbook(book):
-    if book.get("source") in {"cehrd-learning", "ncert-official"}:
+    material_type = official_material_type(book)
+    if material_type:
+        return material_type == "textbook"
+    if book.get("source") == "cehrd-learning":
+        # Preserve existing CEHRD textbooks; don't classify explicitly labeled
+        # parent/teacher materials as textbooks solely because of the host.
+        category = _str(book.get("category")).strip().lower()
+        return not category or category == "textbook"
+    if book.get("source") == "ncert-official":
         return True
 
     text = label_text(book)
@@ -468,6 +551,8 @@ def is_material_source(book):
         "pustakalaya-teaching",
         "pustakalaya-other-educational",
         "cdc-library",
+        "cdc-official",
+        "cehrd-learning",
     }
 
 
@@ -489,8 +574,8 @@ def apply_book_filters(books, forced_filter=None):
         candidates = idx_source[source]
     elif language and language in idx_language:
         candidates = idx_language[language]
-    elif grade and grade in idx_grade:
-        candidates = idx_grade[grade]
+    elif grade_index_key(grade) in idx_grade:
+        candidates = idx_grade[grade_index_key(grade)]
 
     if candidates is None:
         candidates = books
@@ -845,7 +930,7 @@ def _build_indexes(books):
         s = b.get("source")
         if s:
             idx_source.setdefault(s, []).append(b)
-        g = str(b.get("grade") or "").strip()
+        g = grade_index_key(b.get("grade"))
         if g:
             idx_grade.setdefault(g, []).append(b)
         lang = b.get("language")
@@ -901,7 +986,7 @@ def load_all_books():
             pass
 
     indexed_books = [
-        book for book in all_books
+        enrich_teacher_guide_grade(book) for book in all_books
         if book.get("id") not in EXCLUDED_IDS
     ]
     sorted_books = sorted(
@@ -998,6 +1083,7 @@ def api_docs_route():
         "openapi_spec": "/openapi.json",
         "endpoints": {
             "GET /api/books": "Search & filter books",
+            "GET /api/papers": "Search individual question-paper resources; authority, subject, year and kind facets",
             "GET /api/search": "Dedicated search endpoint",
             "GET /api/textbooks": "Student textbook books",
             "GET /api/course-materials": "Course material books",
@@ -1125,6 +1211,248 @@ def get_course_materials():
         lambda book: _str(book.get("category")).lower() == "course materials",
     )
     return paginated_response(books, "course-materials")
+
+
+# Explicit source families are verified institutional catalogs, not authority
+# guesses from a random title or from the host of a private collection.
+PAPER_SOURCE_AUTHORITIES = {
+    "mucl-question-papers": "Mid-West University",
+    "cdc-model-questions": "Curriculum Development Centre (CDC)",
+    "tu-cdft-model-questions": "Tribhuvan University",
+    "mtu-model-questions": "Manmohan Technical University",
+}
+PAPER_SOURCE_CALENDARS = {
+    "mucl-question-papers": "BS",
+    "cdc-model-questions": "BS",
+    "tu-cdft-model-questions": "BS",
+    "mtu-model-questions": "BS",
+}
+PAPER_KIND_LABELS = {
+    "past": "Past exam / original scan",
+    "model": "Model / sample",
+    "supplementary": "Solved / supplementary",
+    "unknown": "Not classified",
+}
+PAPER_UNKNOWN = "__unknown__"
+
+
+def paper_external_url(value):
+    """Public http(s) URL; never promote a source page to a file URL."""
+    if not isinstance(value, str):
+        return ""
+    try:
+        parsed = urlparse(value.strip())
+        _ = parsed.port
+        if (
+            parsed.scheme in ("https", "http")
+            and parsed.hostname and not any(c.isspace() for c in parsed.hostname)
+            and not parsed.username and not parsed.password
+        ):
+            return value.strip()
+    except ValueError:
+        pass
+    return ""
+
+
+def _paper_kind(paper, group):
+    evidence = " ".join(_str(paper.get(k)) for k in ("classification", "paperType", "materialType", "sourceType")).lower()
+    if "original" in evidence or "administered" in evidence or "past" in evidence:
+        if not any(s in evidence for s in ("not original", "retyped", "reformatted", "model", "sample")):
+            return "past"
+    if any(s in evidence for s in ("retyped", "reformatted", "solution", "supplementary")):
+        return "supplementary"
+    if any(s in evidence for s in ("model", "sample", "mock")):
+        return "model"
+    material_type = _str(group.get("materialType")).lower()
+    if "model" in material_type:
+        return "model"
+    if "past question paper" in material_type or group.get("source") == "mucl-question-papers":
+        return "past"
+    # An explicitly labelled model/mock in a legacy title is not an actual exam.
+    title = _str(paper.get("title"))
+    if re.search(r"\b(?:model|sample|mock)\s+(?:question|paper|exam|test)", title, re.I):
+        return "model"
+    if re.search(r"\b(?:memory[- ]based|solutions?|solved)\b|समाधान|समधान", title, re.I):
+        return "supplementary"
+    return "unknown"
+
+
+def _paper_authority(paper, group):
+    explicit = _str(paper.get("examAuthority") or paper.get("authority")).strip()
+    if explicit:
+        return explicit, "paper metadata"
+    explicit = _str(group.get("examAuthority") or group.get("authority")).strip()
+    if explicit:
+        return explicit, "collection metadata"
+    institutional = PAPER_SOURCE_AUTHORITIES.get(group.get("source"))
+    if institutional:
+        return institutional, "institutional source"
+    if group.get("source") == "questionbanknepal" and _str(group.get("title")).startswith("TU "):
+        return "Tribhuvan University", "collection program"
+    # Legacy health entries sometimes explicitly name the province and Loksewa
+    # in a title. Treat that as publisher-title metadata, not exam verification.
+    if group.get("source") == "shisir-library-grouped":
+        title = _str(paper.get("title"))
+        if re.search(r"lok\s*sewa|लोक\s*सेवा\s*आयोग", title, re.I):
+            provinces = {
+                "Koshi PSC": r"\bkoshi\b|कोशी",
+                "Madhesh PSC": r"\bmadhesh\b|मधेश",
+                "Bagmati PSC": r"\bbagmati\b|बागमती",
+                "Gandaki PSC": r"\bgandaki\b|गण्डकी",
+                "Lumbini PSC": r"\blumbini\b|लुम्बिनी",
+                "Karnali PSC": r"\bkarnali\b|कर्णाली",
+                "Sudurpashchim PSC": r"\bsudur(?:pa|pashchim)\w*\b|\bsu\.?\s*pa\.?\b|सु\.प\.|सुदूरपश्चिम",
+                "Federal PSC": r"\bfederal\b|\bcentral\b|संघीय",
+            }
+            explicit_names = [name for name, pattern in provinces.items() if re.search(pattern, title, re.I)]
+            if len(explicit_names) == 1:
+                return explicit_names[0], "archive title"
+    return "", ""
+
+
+def _paper_subject(paper, group):
+    for item, key, basis in (
+        (paper, "subject", "paper subject"),
+        (paper, "program", "paper program"),
+        (group, "subject", "collection subject"),
+        (group, "program", "collection program"),
+    ):
+        if _str(item.get(key)).strip():
+            return _str(item[key]).strip(), basis
+    source = group.get("source")
+    title = _str(group.get("title")).strip()
+    if source == "shisir-library-grouped":
+        # These are explicit archive topics (not asserted as exact exam subjects).
+        return title, "collection topic"
+    if source == "questionbanknepal" and re.match(r"^(TU |Grade (?:11|12) )", title):
+        return title, "collection program"
+    if source in {"mucl-question-papers", "tu-cdft-model-questions", "mtu-model-questions"}:
+        return _str(group.get("collection_name")).replace("Model Question", "Question").removesuffix(" Question Papers").removesuffix(" Questions").strip(), "collection program"
+    return "", ""
+
+
+def _paper_year(paper, group):
+    year = _str(paper.get("year")).strip()
+    calendar = _str(paper.get("yearCalendar")).strip().upper()
+    if not year:
+        return "", "", PAPER_UNKNOWN
+    if calendar not in {"BS", "AD"}:
+        calendar = PAPER_SOURCE_CALENDARS.get(group.get("source"), "")
+    if not calendar:
+        # Honor calendar explicitly printed beside the recorded year in the title.
+        title = _str(paper.get("title"))
+        match = re.search(rf"(?<!\d){re.escape(year)}(?:[-/]\d{{1,2}}){{0,2}}\s*(B\.?S\.?|A\.?D\.?)(?![A-Za-z])", title, re.I)
+        if match:
+            calendar = match.group(1).replace(".", "").upper()
+        elif paper.get("examDateBS"):
+            calendar = "BS"
+    return year, calendar, f"{calendar or 'unspecified'}:{year}"
+
+
+def paper_rows(books):
+    """Flatten nested catalog resources without changing the source groups or IDs."""
+    rows = []
+    seen_ids = {}
+    for group in books:
+        for paper in group.get("question_papers") or []:
+            if not isinstance(paper, dict):
+                continue
+            group_id = _str(group.get("id"))
+            title = _str(paper.get("title")).strip() or "Untitled paper"
+            authority, authority_basis = _paper_authority(paper, group)
+            subject, subject_basis = _paper_subject(paper, group)
+            year, calendar, year_key = _paper_year(paper, group)
+            source_url = paper_external_url(paper.get("sourceUrl")) or paper_external_url(group.get("sourceUrl"))
+            direct_url = next((url for key in ("readUrl", "downloadUrl", "url") if (url := paper_external_url(paper.get(key)))), "")
+            # The verified school archive uses /download routes without .pdf.
+            direct_is_pdf = bool(direct_url and (
+                re.search(r"\.pdf(?:[/?#]|$)", direct_url, re.I)
+                or (_str(paper.get("readFormat")).lower() == "pdf" and paper.get("readUrl") == direct_url)
+                or (group.get("source") == "vishwapremi-neb-past-papers" and paper.get("readUrl") == direct_url)
+            ))
+            identity = _str(paper.get("id")) or json.dumps([title, year, direct_url, source_url], ensure_ascii=False)
+            # Freeze the prior derived key when correcting mutable legacy metadata.
+            stable_key = _str(paper.get("stableKey"))
+            key = stable_key if re.fullmatch(r"[0-9a-f]{20}", stable_key) else hashlib.sha256(f"{group_id}:{identity}".encode("utf-8")).hexdigest()[:20]
+            occurrence = seen_ids.get(key, 0)
+            seen_ids[key] = occurrence + 1
+            rows.append({
+                "id": f"paper-{key}" + (f"-{occurrence + 1}" if occurrence else ""),
+                "groupId": group_id,
+                "groupTitle": _str(group.get("title")),
+                "groupCollection": _str(group.get("collection_name")),
+                "groupDetailUrl": f"/api/books/{public_book_id(group)}",
+                "title": title,
+                "authority": authority or None,
+                "authorityBasis": authority_basis or None,
+                "subject": subject or None,
+                "subjectBasis": subject_basis or None,
+                "year": year or None,
+                "yearCalendar": calendar or None,
+                "yearKey": year_key,
+                "kind": _paper_kind(paper, group),
+                "classification": _str(paper.get("classification") or paper.get("materialType") or group.get("materialType")) or None,
+                "publisher": _str(paper.get("host") or paper.get("publisher") or group.get("publisher") or group.get("author")) or None,
+                "source": group.get("source"),
+                "sourceUrl": source_url or None,
+                "readUrl": direct_url or None,
+                "format": "PDF" if direct_is_pdf else "File" if direct_url else "Source page" if source_url else None,
+                "rightsNote": _str(paper.get("rightsNote") or group.get("rightsNote")) or None,
+            })
+    rank = {"past": 0, "model": 1, "supplementary": 2, "unknown": 3}
+    return sorted(rows, key=lambda row: (rank[row["kind"]], _str(row["groupTitle"]).casefold(), row["title"].casefold(), row["id"]))
+
+
+def _paper_facet(rows, key):
+    counts = {}
+    for row in rows:
+        value = row.get(key) or PAPER_UNKNOWN
+        counts[value] = counts.get(value, 0) + 1
+    def label(value):
+        if key == "kind":
+            return PAPER_KIND_LABELS.get(value, value)
+        if key == "yearKey" and value != PAPER_UNKNOWN:
+            calendar, year = value.split(":", 1)
+            return f"{year} {calendar}" if calendar in {"BS", "AD"} else f"{year} (calendar not recorded)"
+        return "Not recorded" if value == PAPER_UNKNOWN else value
+    return [
+        {"value": value, "label": label(value), "count": count}
+        for value, count in sorted(
+            counts.items(), key=lambda item: (item[0] in {PAPER_UNKNOWN, "unknown"}, label(item[0]).casefold())
+        )
+    ]
+
+
+@app.route("/api/papers")
+def get_papers():
+    """Paginated, per-paper catalog search with global facet counts."""
+    rows = paper_rows(load_all_books())
+    facets = {name: _paper_facet(rows, key) for name, key in (
+        ("authority", "authority"), ("subject", "subject"), ("year", "yearKey"), ("kind", "kind")
+    )}
+    q_terms = request.args.get("q", "").casefold().split()
+    selected = {name: request.args.get(name, "").strip() for name in facets}
+    filtered = []
+    for row in rows:
+        if any(selected[name] and selected[name] != (row.get(key) or PAPER_UNKNOWN) for name, key in (
+            ("authority", "authority"), ("subject", "subject"), ("year", "yearKey"), ("kind", "kind")
+        )):
+            continue
+        if q_terms and not all(term in " ".join(
+            _str(row.get(k)) for k in ("title", "groupTitle", "groupCollection", "authority", "subject", "publisher", "year", "classification")
+        ).casefold() for term in q_terms):
+            continue
+        filtered.append(row)
+    page = _int_arg("page", 1, minimum=1)
+    limit = _int_arg("limit", 50, minimum=1, maximum=200)
+    total = len(filtered)
+    return _set_public_cache_headers(make_response(jsonify({
+        "success": True,
+        "data": filtered[(page - 1) * limit:page * limit],
+        "facets": facets,
+        "meta": {"endpoint": "papers", "total": total, "catalogTotal": len(rows), "page": page,
+                 "limit": limit, "pages": (total + limit - 1) // limit},
+    })))
 
 
 @app.route("/api/textbooks")

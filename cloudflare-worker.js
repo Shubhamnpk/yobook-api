@@ -77,14 +77,12 @@ function bookPredicate(params, endpoint, collection) {
   const subject = lower(params, "subject"), language = trim(params, "language");
   const category = lower(params, "category");
   const forced = BOOK_FILTERS.indexOf(endpoint);
-  // Flask selects the exact grade index when there is no source/language index.
-  const exactGrade = !!grade && collection.grades.includes(grade)
-    && !collection.sources.includes(source) && !collection.languages.includes(language);
+  // Flask's grade index groups numeric, Grade N, and Class N spellings.
   if (!terms.length && !source && !grade && !subject && !language && !category && forced < 0) return null;
   return {
     skip: (shard) => !!source && !shard.sources.includes(source),
     accept: (row) => (forced < 0 || row[6][forced]) &&
-      (!source || row[1] === source) && (exactGrade ? row[2].trim() === grade : gradeMatches(row[2], grade)) &&
+      (!source || row[1] === source) && gradeMatches(row[2], grade) &&
       (!subject || row[3].includes(subject)) && (!language || row[4] === language) &&
       (!category || row[5].includes(category)) && terms.every(term => row[0].includes(term)),
   };

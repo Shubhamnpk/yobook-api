@@ -17,7 +17,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "AHW question papers grouped from Shisir Library.",
+    "description": "AHW question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले 2082/01/27 गते लिएको AHW/Cold Chain Assistant पदको परीक्षामा सोधिएका प्रश्नहरु",
@@ -101,11 +101,13 @@
       },
       {
         "title": "AHW Karnali Past Question 2079-04-07",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/AHW%20Karnali%20Solution%202079-04-07.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/209/125",
         "coverUrl": "https://i.ibb.co/B5Jb3xvv/ahw-karnali-past-question-2079-04-07-2dd5567e5b2d9487.jpg",
-        "fileSize": "13.59 MB"
+        "fileSize": "13.59 MB",
+        "stableKey": "c202e0d2c52fbd87eda2",
+        "yearCalendar": "BS"
       },
       {
         "title": "AHW Gandaki-Province Level Question (2078-08-05)",
@@ -114,6 +116,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/305/310",
         "coverUrl": "https://i.ibb.co/FqgzVgWM/ahw-gandaki-province-level-question-2078-08-05-de68944d5b7c18f9.jpg",
         "fileSize": "2.74 MB"
+      },
+      {
+        "title": "Koshi PSC AHW First Paper (2083-01-12 BS)",
+        "year": "2083",
+        "examDate": "2083-01-12",
+        "sourceUrl": "https://merohealthline.com/past-questions-koshi-province-first-paper-ahw-paper-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Koshi PSC",
+        "paper": "First Paper",
+        "setKey": "C",
+        "sourceImageCount": 4,
+        "classification": "original scan with unofficial answer markings",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -135,7 +151,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "ANM question papers grouped from Shisir Library.",
+    "description": "ANM question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले 2082/01/29 गते लिएको ANM पदको परीक्षामा सोधिएका प्रश्नहरुको समाधान",
@@ -187,11 +203,13 @@
       },
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले मिति २०७९ चैत्र ११ गते अ.न.मी. पदको लिखित परीक्षामा सोधेको प्रश्न (Memory based MCQs) र त्यसको समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/ANM%20Koshi%202079-12-11.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/168/67",
         "coverUrl": "https://i.ibb.co/LdkWN4SD/memory-based-mcqs-76e967e739925a78.jpg",
-        "fileSize": "18.29 MB"
+        "fileSize": "18.29 MB",
+        "stableKey": "8c3e3508db3bbb6f4ea8",
+        "yearCalendar": "BS"
       },
       {
         "title": "मधेश प्रदेश लोक सेवा आयोगले मिति २०७९।१२।१६ मा लिएको अ.न.मी. पदको परीक्षामा सोधेका प्रश्नहरुको समाधान",
@@ -208,6 +226,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/304/309",
         "coverUrl": "https://i.ibb.co/xtCxGTMj/anm-gandaki-local-level-question-2078-08-18-db20e7277dfe55ab.jpg",
         "fileSize": "3.91 MB"
+      },
+      {
+        "title": "Gandaki PSC ANM Second Paper (2083-01-19 BS)",
+        "year": "2083",
+        "examDate": "2083-01-19",
+        "sourceUrl": "https://merohealthline.com/anm-second-paper-gandaki-province/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Gandaki PSC",
+        "paper": "Second Paper",
+        "setKey": null,
+        "sourceImageCount": 1,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -460,12 +492,13 @@
     "description": "Dental question papers grouped from Shisir Library.",
     "question_papers": [
       {
-        "title": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (20882-01-28)",
+        "title": "नेपाली सेना, सैनिक प्राविधिक, सैनिक स्वास्थ्य, डेण्टल, प्रा.अम डेण्टल पदको आन्तरिक लिखित परीक्षामा सोधिएका प्रश्नहरु (2082-01-28)",
         "year": "2082",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/CamScanner%2005-13-2025%2010.12.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/318/1300",
         "coverUrl": "https://i.ibb.co/0RrPmzKR/20882-01-28-412500b798c800ba.jpg",
-        "fileSize": "7 MB"
+        "fileSize": "7 MB",
+        "stableKey": "7dcbf3bc27ca6e2c9839"
       },
       {
         "title": "MCQs on Periodontology",
@@ -555,7 +588,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Health Assistant (HA) question papers grouped from Shisir Library.",
+    "description": "Health Assistant (HA) question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "नेपाली सेना, सैनिक प्राविधिक, प्रा.अम. मेडिकल (CMA/HA) पदको मिति २०८२-०५-१७ गते भएको परीक्षामा सोधिएका प्रश्न",
@@ -663,19 +696,23 @@
       },
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले २०७९/११/१३ गते लिएको हे.अ. पदको परीक्षामा साधेका प्रश्नहरुको समधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20Solution%202079-11-13.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/135/43",
         "coverUrl": "https://i.ibb.co/gZt6qrPm/shisir-pdf-53929aa119664ec3.jpg",
-        "fileSize": "1.74 MB"
+        "fileSize": "1.74 MB",
+        "stableKey": "c68c60be862bc77f8272",
+        "yearCalendar": "BS"
       },
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले स्थानीय सरकारी सेवा अन्तर्गत स्वास्थ्य सेवा, हेल्थ इन्स्पेक्सन समूह, सहायक पाँचौ तह हेल्थ असिष्टेण्ट पदको प्रतियोगितात्मक लिखित परीक्षामा सोधेका प्रश्नहरुको समधान (२०७९/११/१३)",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/HA%20Lumbini%20%28Local%20Level%29%20Solution%202079-11-13.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/135/44",
         "coverUrl": "https://i.ibb.co/XNBZJxx/shisir-pdf-dd5c0b5992e45b60.jpg",
-        "fileSize": "1.5 MB"
+        "fileSize": "1.5 MB",
+        "stableKey": "355f69a67fbf3b4cf554",
+        "yearCalendar": "BS"
       },
       {
         "title": "मधेश प्रदेश लोक सेवा आयोगको मिति २०८०|०८|२८ गते भएको हेल्थ असिष्टेण्ट पदको प्रतियोगितात्मक लिखित परीक्षामा सोधिएका प्रश्नहरु",
@@ -703,11 +740,13 @@
       },
       {
         "title": "HA NHPC License Examination, 2079",
-        "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/NHPC%202079.pdf",
+        "year": null,
         "sourceUrl": "https://shisiradhikari.com.np/library/179/86",
-        "coverUrl": "https://i.ibb.co/7tbsFnjt/ha-nhpc-license-examination-2079-40ca4734d15e934d.jpg",
-        "fileSize": "14.84 MB"
+        "stableKey": "2c2905884a5bd21b85ac",
+        "accessType": "source-only",
+        "classification": "supplementary: unofficial handwritten recollection; exam year unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: 15-page handwritten recalled answers; no printed exam year/header; not verified actual original."
       },
       {
         "title": "Health Assistant Exam 2076-03-15 (Kathmandu Metropolitan City)",
@@ -716,6 +755,39 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/388/514",
         "coverUrl": "https://i.ibb.co/WQGjnR4/health-assistant-exam-2076-03-15-kathmandu-metropolitan-city-ecbb4193e42560ea.jpg",
         "fileSize": "2.55 MB"
+      },
+      {
+        "title": "Bagmati PSC Health Assistant Second Paper (2082-04-31 BS)",
+        "year": "2082",
+        "examDate": "2082-04-31",
+        "sourceUrl": "https://merohealthline.com/health-assistant-bagmati-province-2nd-paper-2082/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Bagmati PSC",
+        "paper": "Second Paper",
+        "setKey": null,
+        "sourceImageCount": 1,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
+      },
+      {
+        "id": "shisir-psc-karnali-ha-internal-p1-2083-05-06",
+        "title": "Karnali PSC Health Assistant (Local Health Service), Internal Competitive Exam, First Paper Set A (2083-05-06 BS)",
+        "year": "2083",
+        "yearCalendar": "BS",
+        "subject": "Health Assistant / Health Inspection",
+        "authority": "Karnali Provincial Public Service Commission",
+        "examDate": "2083-05-06",
+        "paper": "First Paper",
+        "setKey": "A",
+        "paperType": "Administered internal competitive examination",
+        "sourceUrl": "https://shisiradhikari.com.np/library/188/2368",
+        "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/HA%20Karnali%202083-05-06.pdf",
+        "host": "Shisir Library",
+        "rightsNote": "Original scan with publisher watermark; link only, redistribution not verified.",
+        "classification": "past",
+        "accessType": "external-link-only",
+        "readFormat": "pdf"
       }
     ]
   },
@@ -857,11 +929,13 @@
     "question_papers": [
       {
         "title": "Diploma/PCL Level Full Paying Entrance Exam - Shrawan, 2074",
-        "year": "2080",
+        "year": "2074",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/ctevt-entrance-2074.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/181/87",
         "coverUrl": "https://i.ibb.co/k26kQtwP/diploma-pcl-level-full-paying-entrance-exam-shrawan-2074-d4a8a040061442ec.jpg",
-        "fileSize": "0.82 MB"
+        "fileSize": "0.82 MB",
+        "stableKey": "299319d4fa0d5fbff36e",
+        "yearCalendar": "BS"
       },
       {
         "title": "CTEVT Entrance Exam Model Question Set",
@@ -979,19 +1053,23 @@
       },
       {
         "title": "संघीय लोक सेवा आयोगले मिति २०७९/१२/१३ मे.ल्या.टे. समूह, माइक्रोबायोलोजी उपसमूह, माइक्रोबायोलोजीष्ट (सातौं तह) पदको वस्तुगत लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Labtechnologist%207th%20level.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/214/134",
         "coverUrl": "https://i.ibb.co/0j3FMq9n/shisir-pdf-2b0ecffaf7a90fbc.jpg",
-        "fileSize": "2.18 MB"
+        "fileSize": "2.18 MB",
+        "stableKey": "37263c4c6d83787ee7e4",
+        "yearCalendar": "BS"
       },
       {
         "title": "संघीय लोक सेवा आयोगले मिति २०७९/१२/११ मे.ल्या.टे. समूह, ज.मे.ल्या.टे. उपसमूह मेडिकल ल्याव टेक्नोलोजिष्ट (सातौं तह) पदको बस्तुगत लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technologist%202079-12-11.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/214/136",
         "coverUrl": "https://i.ibb.co/27skWh1T/shisir-pdf-5921d35b1854ca1e.jpg",
-        "fileSize": "2.64 MB"
+        "fileSize": "2.64 MB",
+        "stableKey": "1f8e32a9314b8252e286",
+        "yearCalendar": "BS"
       },
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले मिति २०८०।०२।२७ गते लिएको स्थानीय सेवा तर्फको ल्याव असिष्टेण्ट पदको खुला प्रतियोगितात्मक लिखित परीक्षामा सोधेका प्रश्न र समाधान",
@@ -1019,27 +1097,33 @@
       },
       {
         "title": "प्रदेश लोक सेवा आयोग, सुदूरपश्चिम प्रदेशको मिति २०७९/०६/०९ गतेको मे.ल्या.टे. समूह, ल्याव असिष्टेन्ट (चौथो तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Local%202079-06-09.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/217/139",
         "coverUrl": "https://i.ibb.co/PZjcGKxX/shisir-pdf-4a46b8929d33d85c.jpg",
-        "fileSize": "1.01 MB"
+        "fileSize": "1.01 MB",
+        "stableKey": "cf31de2703164c82c973",
+        "yearCalendar": "BS"
       },
       {
         "title": "प्रदेश लोक सेवा आयोग, सुदुरपश्चिम प्रदेशको मिति २०७९/०६/०८ गतेको मे.ल्या.टे. समूह, ल्याव असिष्टेन्ट (चौथो तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant%20SU%20PA%20Province%20%202079-06-08.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/217/140",
         "coverUrl": "https://i.ibb.co/hJVSmpNC/shisir-pdf-24d53d51b3b5d7a5.jpg",
-        "fileSize": "1.48 MB"
+        "fileSize": "1.48 MB",
+        "stableKey": "06b031c954c3826f2be6",
+        "yearCalendar": "BS"
       },
       {
         "title": "प्रदेश लोक सेवा आयोग, लुम्बिनी प्रदेशको मिति २०७९/१२/०९ गतेको मे.ल्या.टे. समूह, ल्याव टेक्निसियन (पाँचौं तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Lumbini%20province%202079-12-09.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/213/138",
         "coverUrl": "https://i.ibb.co/NQ5X6JT/shisir-pdf-c1f61d9ac59150e0.jpg",
-        "fileSize": "1.36 MB"
+        "fileSize": "1.36 MB",
+        "stableKey": "f0e8250738a4eaf866da",
+        "yearCalendar": "BS"
       },
       {
         "title": "प्रदेश लोक सेवा आयोग, कर्णाली प्रदेशको मिति २०८०/०२/२४ गतेको मे.ल्या.टे. समूह, ल्याव असिष्टेन्ट (चौंथो तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
@@ -1052,18 +1136,22 @@
       {
         "title": "प्रदेश लोक सेवा आयोग, कर्णाली प्रदेशको मिति २०७९/०३/२४ गतेको मे.ल्या.टे. समूह, ल्याव असिष्टेन्ट (चौंथो तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
         "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/1%20%281%29.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/215/141",
-        "coverUrl": "https://i.ibb.co/XZCNWstt/shisir-pdf-f439ace5e58adc3a.jpg",
-        "fileSize": "1.47 MB"
+        "stableKey": "3130638e42a43a1416f1",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Linked file is Lumbini Lab Assistant 2080/02/27 Key C, not Karnali 2079/03/24; source still mislinks."
       },
       {
         "title": "प्रदेश लोक सेवा आयोग मधेस प्रदेशको मिति २०७९/१२/११ गतेको मे.ल्या.टे. समूह, ल्याव टेक्निसियन (पाँचौं तह) पदको लिखित परीक्षामा सोधेको प्रश्न र समाधान",
-        "year": "2080",
+        "year": "2079",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Technician%20Madhesh%20Province%202079-12-11.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/216/137",
         "coverUrl": "https://i.ibb.co/0yL2rg7S/shisir-pdf-2db4c86414d191a1.jpg",
-        "fileSize": "1.24 MB"
+        "fileSize": "1.24 MB",
+        "stableKey": "7f523844d4c6af268bb1",
+        "yearCalendar": "BS"
       },
       {
         "title": "कोशी प्रदेश लोक सेवा आयोले लिएको ल्याव टेक्निसिन पदको परीक्षामा सोधिएका प्रश्न र त्यसको समाधान",
@@ -1076,10 +1164,12 @@
       {
         "title": "Lab Assistant Past Question Solution (Local) 2078-08-15",
         "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lab%20Assistant.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/202/108",
-        "coverUrl": "https://i.ibb.co/KzsLxhbR/lab-assistant-past-question-solution-local-2078-08-15-9c783ee154f6fdd1.jpg",
-        "fileSize": "0.23 MB"
+        "stableKey": "750f61adb54d1244c8f4",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Linked PDF is nine-page Karnali Lab Assistant syllabus, not paper."
       }
     ]
   },
@@ -1326,10 +1416,12 @@
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले मिति २०७९।११।२९ गते लिएको पब्लिक हेल्थ नर्स पदको परीक्षामा सोधिएका प्रश्न र त्यसको समाधान",
         "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/PHN%20Lumbini.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/167/66",
-        "coverUrl": "https://i.ibb.co/8Drjq90M/shisir-pdf-92cc043932df6508.jpg",
-        "fileSize": "3.34 MB"
+        "stableKey": "9f630baa867d00eeb771",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Linked file is Lumbini PHN 2080-12-24 Key C, not 2079 PHN; source still mislinks."
       },
       {
         "title": "Madhesh Province Loksewa Examination [PHN Past Questions), 2080-09-03",
@@ -1413,7 +1505,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Pharmacy question papers grouped from Shisir Library.",
+    "description": "Pharmacy question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "कोशी प्रदेश लोक सेवा आयोगले आज (2082-01-12 गते) लिएको फार्मेसी सुपरभाइजर पदको प्रथम पत्रमा सोधिएका प्रश्नहरु",
@@ -1454,6 +1546,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/322/409",
         "coverUrl": "https://i.ibb.co/0VyJpTLR/pharmacy-officer-question-paper-loksewa-aayog-2077-062812345bd43ead.jpg",
         "fileSize": "0.14 MB"
+      },
+      {
+        "title": "Federal PSC Pharmacy Officer First Paper (2083-01-13 BS)",
+        "year": "2083",
+        "examDate": "2083-01-13",
+        "sourceUrl": "https://pharmainfonepal.com/pharmacy-officer-loksewa-question-paper-central-loksewa-2083/",
+        "publisher": "Pharma Info Nepal",
+        "examAuthority": "Federal PSC",
+        "paper": "First Paper",
+        "setKey": "A",
+        "sourceImageCount": 8,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -1535,7 +1641,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Public Health Officer (PHO) question papers grouped from Shisir Library.",
+    "description": "Public Health Officer (PHO) question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "संघीय लोक सेवा आयोगले मिति २०८०-१२-२४ मा लिएको हे.ई. समूह, सातौँ तह, जनस्वास्थ्य अधिकृत (Public Health Officer) पदको प्रथम पत्रमा सोधिएका प्रश्नहरु",
@@ -1544,6 +1650,20 @@
         "sourceUrl": "https://shisiradhikari.com.np/library/312/388",
         "coverUrl": "https://i.ibb.co/yFtygBQQ/public-health-officer-4edcabbe384db2de.jpg",
         "fileSize": "4 MB"
+      },
+      {
+        "title": "Sudurpashchim PSC Public Health Officer First Paper (2083-05-24 BS)",
+        "year": "2083",
+        "examDate": "2083-05-24",
+        "sourceUrl": "https://merohealthline.com/past-questions-su-pa-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Sudurpashchim PSC",
+        "paper": "First Paper",
+        "setKey": "B",
+        "sourceImageCount": 8,
+        "classification": "original scan with unofficial answer markings",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },
@@ -1570,10 +1690,12 @@
       {
         "title": "KoshI Loksewa Radiographer 1st Paper (2082-11-12)",
         "year": "2082",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/736/1979",
-        "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
-        "fileSize": "536 KB"
+        "stableKey": "071e0c70b36178d0f23c",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Shared files/1.pdf is drug dosage/strength list, not radiographer exam."
       },
       {
         "title": "Gandaki Loksewa Radiographer Questions Paper",
@@ -1663,7 +1785,7 @@
       "Question Papers"
     ],
     "scrapedAt": "2026-05-31T17:42:06.235774Z",
-    "description": "Staff Nurse question papers grouped from Shisir Library.",
+    "description": "Staff Nurse question papers grouped from Shisir Library. Includes independently credited publisher links.",
     "question_papers": [
       {
         "title": "संघीय लोक सेवा आयोगले 2082-02-06 गते लिएको स्टाफ नर्स पदको परीक्षामा सोधिएका प्रश्नहरु",
@@ -1684,18 +1806,19 @@
       {
         "title": "Koshi Staff Nurse Loksewa 1st Paper Questions (2082-11-10)",
         "year": "2082",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/145/1975",
-        "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
-        "fileSize": "536 KB"
+        "stableKey": "b05a68258c936e35fbe6",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Shared files/1.pdf is drug dosage/strength list, not staff nurse exam."
       },
       {
         "title": "Gandaki Staff Nurse Loksewa 1st Paper Objective (MCQs) (2082-10-16)",
         "year": "2082",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/1.pdf",
+        "readUrl": "https://shisiradhikari.com.np/storage/uploads/library/files/GN%201.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/721/1889",
-        "coverUrl": "https://i.ibb.co/SwF2yrxx/personal-hygiene-and-our-health-e38802c303c1ee02.jpg",
-        "fileSize": "536 KB"
+        "stableKey": "5e0de9c39d6595be2be1"
       },
       {
         "title": "कर्णाली प्रदेश लोक सेवा आयागेले मिति 2081-01-15 गते लिएकाे स्टाफ नर्स पदको लिखित परीक्षामा सोधिएका प्रश्नहरु",
@@ -1724,18 +1847,22 @@
       {
         "title": "२०७९ साल फागुन २३ गते लोक सेवा आयोगले लिएको सशस्त्र प्रहरी बल, स्टाफ नर्स (सशस्त्र प्रहरी नायव निरिक्षक) पदको परीक्षामा सोधिएका प्रश्नहरु",
         "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/SN.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/150/54",
-        "coverUrl": "https://i.ibb.co/VcRp9b5s/shisir-pdf-9e73c512b1ac0600.jpg",
-        "fileSize": "0.81 MB"
+        "stableKey": "8dcfb19e25b2775e2804",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Linked PDF is PSC results notice, not APF staff nurse exam."
       },
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले स्थानीय सरकारी सेवा अन्तर्गत स्वास्थ्य सेवा, जनरल नर्सिङ समूह सहायक पाँचौ तह, स्टाफ नर्स पदको मिति २०७९ साल फागुन २७ गते लिएको परीक्षामा सोधिएका प्रश्न र त्यसको समधान",
         "year": "2080",
-        "readUrl": "https://shisiradhikari.com.np/storage/uploads/Lumbini%20Local.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/154/59",
-        "coverUrl": "https://i.ibb.co/QvcVN1XR/shisir-pdf-3039e525e7224e3f.jpg",
-        "fileSize": "2.61 MB"
+        "stableKey": "a4ca5843f0e8b0ba133a",
+        "accessType": "source-only",
+        "classification": "supplementary: file mismatch; exam unverified",
+        "rightsNote": "Original archive entry retained for reference only; the linked file did not verify the stated exam. Do not treat it as an original question paper.",
+        "verificationStatus": "held: Linked PDF is 194-page Lumbini local service legislation, not staff nurse exam."
       },
       {
         "title": "लुम्बिनी प्रदेश लोक सेवा आयोगले प्रदेश निजामती सेवा अन्तर्गत स्वास्थ्य सेवा, जनरल नर्सिङ समूह सहायक पाँचौ तह, स्टाफ नर्स पदको प्रतियोगितात्मक लिखित परीक्षामा सोधेको प्रश्न र त्यसको समधान",
@@ -1763,11 +1890,27 @@
       },
       {
         "title": "नेपाली सेना, प्रा.सु. सैनिक उपचारिका पदको खुला प्रतियोगितात्मक लिखित परीक्षा (२०७८/११/१६)",
-        "year": "2080",
+        "year": "2078",
         "readUrl": "https://shisiradhikari.com.np/storage/uploads/1%20SN%20army.pdf",
         "sourceUrl": "https://shisiradhikari.com.np/library/193/97",
         "coverUrl": "https://i.ibb.co/pB3kTSb1/shisir-pdf-d0d2a12ea8b26e3f.jpg",
-        "fileSize": "11.22 MB"
+        "fileSize": "11.22 MB",
+        "stableKey": "08d6740ff2409501af3d",
+        "yearCalendar": "BS"
+      },
+      {
+        "title": "Federal PSC Staff Nurse First Paper (2083-03-09 BS)",
+        "year": "2083",
+        "examDate": "2083-03-09",
+        "sourceUrl": "https://merohealthline.com/staff-nurse-loksewa-past-question-2083/",
+        "publisher": "Mero Healthline",
+        "examAuthority": "Federal PSC",
+        "paper": "First Paper",
+        "setKey": "B",
+        "sourceImageCount": 4,
+        "classification": "original scan",
+        "rightsNote": "Page link only; no verified redistribution permission",
+        "accessType": "external-link-only"
       }
     ]
   },

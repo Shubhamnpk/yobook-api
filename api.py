@@ -1258,7 +1258,23 @@ def paper_external_url(value):
     return ""
 
 
+# Gyan Sagar is the publisher's Lok Sewa preparation column, not an
+# administered exam: https://www.gorkhapatraonline.com/index.php/news/187373
+GYAN_SAGAR_GROUP = "qbn-gyan-sagar-from-gorkhapatra-daily-fa528c3610"
+# Individual HTTP 404 responses confirmed 2026-12-30. Retain raw catalog URLs
+# and stable identities; do not quarantine unchecked or timed-out PDFs.
+GYAN_SAGAR_HELD_FILES = {
+    "https://questionbanknepal.com/wp-content/uploads/2020/12/gorkhapatra-12162020.pdf",
+    "https://questionbanknepal.com/wp-content/uploads/2020/12/gorkhapatra-12022020.pdf",
+    "https://questionbanknepal.com/wp-content/uploads/2020/12/gorkhapatra-11252020.pdf",
+    "https://questionbanknepal.com/wp-content/uploads/2021/10/gorkhapatra-102621.pdf",
+    "https://questionbanknepal.com/wp-content/uploads/2022/04/gorkhapatar-042422.pdf",
+}
+
+
 def _paper_kind(paper, group):
+    if group.get("id") == GYAN_SAGAR_GROUP:
+        return "supplementary"
     evidence = " ".join(_str(paper.get(k)) for k in ("classification", "paperType", "materialType", "sourceType")).lower()
     if "original" in evidence or "administered" in evidence or "past" in evidence:
         if not any(s in evidence for s in ("not original", "retyped", "reformatted", "model", "sample")):
@@ -1384,6 +1400,18 @@ def paper_rows(books):
             key = stable_key if re.fullmatch(r"[0-9a-f]{20}", stable_key) else hashlib.sha256(f"{group_id}:{identity}".encode("utf-8")).hexdigest()[:20]
             occurrence = seen_ids.get(key, 0)
             seen_ids[key] = occurrence + 1
+            availability_note = ""
+            if group_id == GYAN_SAGAR_GROUP:
+                if source_url == "https://questionbanknepal.com/gyan-sagar-from-gorkhapatra-daily/":
+                    source_url = ""
+                    availability_note = "Archive landing page returned HTTP 404 on 2026-12-30; individual PDF availability unverified."
+                if direct_url in GYAN_SAGAR_HELD_FILES:
+                    availability_note = "Archived PDF returned HTTP 404 on 2026-12-30; no verified replacement."
+                # The shared archive is gone and the varied sample produced
+                # no working PDFs. Temporarily hold all unverified links
+                # without asserting they all returned 404.
+                direct_url = ""
+                direct_is_pdf = False
             rows.append({
                 "id": f"paper-{key}" + (f"-{occurrence + 1}" if occurrence else ""),
                 "groupId": group_id,
@@ -1407,6 +1435,7 @@ def paper_rows(books):
                 "coverUrl": cover_url or None,
                 "format": "PDF" if direct_is_pdf else "File" if direct_url else "Source page" if source_url else None,
                 "rightsNote": _str(paper.get("rightsNote") or group.get("rightsNote")) or None,
+                **({"availabilityNote": availability_note, "availabilityHeld": True} if availability_note else {}),
             })
     rank = {"past": 0, "model": 1, "supplementary": 2, "unknown": 3}
     return sorted(rows, key=lambda row: (rank[row["kind"]], _str(row["groupTitle"]).casefold(), row["title"].casefold(), row["id"]))
@@ -1432,25 +1461,66 @@ def _paper_facet(rows, key):
     ]
 
 
+def _paper_latest_key(row):
+    """Sort known calendar periods; never compare the numeric BS year to AD.
+    BS years begin in April of the AD year 57 lower. Cross-calendar month
+    order is approximate, not a claimed conversion to a particular AD date.
+    An unknown calendar or year is not sortable chronologically.
+    """
+    year_text = _str(row.get("year")).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    calendar = row.get("yearCalendar")
+    tie = ({'past': 0, 'model': 1, 'supplementary': 2, 'unknown': 3}.get(row.get('kind'), 3),
+           _str(row.get("title")).casefold(), row["id"])
+    if calendar not in {"BS", "AD"} or not re.fullmatch(r"[0-9]{4}", year_text):
+        return (1, 0, "", 0, *tie)
+    year = int(year_text)
+    # Explicit full numeric date in the exam title, consistent with the
+    # recorded year; do not use a publication date or infer another calendar.
+    title = _str(row.get("title")).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    dates = set(re.findall(rf"(?<![0-9]){year_text}[-/।.‐‑–—]([0-9]{{1,2}})[-/।.‐‑–—]([0-9]{{1,2}})(?![0-9])", title))
+    month, day = 1, 0
+    if len(dates) == 1:
+        m, d = map(int, next(iter(dates)))
+        if 1 <= m <= 12 and 1 <= d <= (32 if calendar == "BS" else 31):
+            month, day = m, d
+    month_bucket = (year - 57) * 12 + 3 + month if calendar == "BS" else year * 12 + month
+    return (0, -month_bucket, calendar, -day, *tie)
+
+
 @app.route("/api/papers")
 def get_papers():
-    """Paginated, per-paper catalog search with global facet counts."""
+    """Paginated per-paper search; optional latest sort and contextual facets."""
     rows = paper_rows(load_all_books())
-    facets = {name: _paper_facet(rows, key) for name, key in PAPER_FILTER_FIELDS}
+    selected = {name: request.args.get(name, "").strip() for name, _ in PAPER_FILTER_FIELDS}
     q_terms = request.args.get("q", "").casefold().split()
-    selected = {name: request.args.get(name, "").strip() for name in facets}
-    filtered = []
-    for row in rows:
-        if any(
-            selected[name] and selected[name] != (row.get(key) or PAPER_UNKNOWN)
-            for name, key in PAPER_FILTER_FIELDS
-        ):
-            continue
-        if q_terms and not all(term in " ".join(
-            _str(row.get(k)) for k in ("title", "groupTitle", "groupCollection", "authority", "subject", "publisher", "year", "classification")
-        ).casefold() for term in q_terms):
-            continue
-        filtered.append(row)
+    sort_order = request.args.get("sort")
+    if sort_order not in {"latest", "oldest", "title"}:
+        sort_order = None
+    scoped = request.args.get("facetScope") == "filtered"
+    searched = [row for row in rows if not q_terms or all(term in " ".join(
+        _str(row.get(k)) for k in ("title", "groupTitle", "groupCollection", "authority", "subject", "publisher", "year", "classification")
+    ).casefold() for term in q_terms)]
+    def matches(row, except_name=None):
+        return all(name == except_name or not selected[name] or selected[name] == (row.get(key) or PAPER_UNKNOWN)
+                   for name, key in PAPER_FILTER_FIELDS)
+    exclude_held = request.args.get("excludeHeld") == "true"
+    held_total = sum(1 for row in searched if matches(row) and row.get("availabilityHeld"))
+    if exclude_held:
+        searched = [row for row in searched if not row.get("availabilityHeld")]
+    filtered = [row for row in searched if matches(row)]
+    # Each facet counts matching records with all other filters applied, so
+    # tapping another type shows exactly its count, even after page 1.
+    facets = {name: _paper_facet([row for row in searched if matches(row, name)] if scoped else rows, key)
+              for name, key in PAPER_FILTER_FIELDS}
+    if sort_order == "latest":
+        filtered.sort(key=_paper_latest_key)
+    elif sort_order == "oldest":
+        def oldest_key(row):
+            unknown, month, calendar, day, *tie = _paper_latest_key(row)
+            return (unknown, -month, calendar, -day, *tie)
+        filtered.sort(key=oldest_key)
+    elif sort_order == "title":
+        filtered.sort(key=lambda row: (_str(row["title"]).casefold(), row["id"]))
     page = _int_arg("page", 1, minimum=1)
     limit = _int_arg("limit", 50, minimum=1, maximum=200)
     total = len(filtered)
@@ -1459,7 +1529,10 @@ def get_papers():
         "data": filtered[(page - 1) * limit:page * limit],
         "facets": facets,
         "meta": {"endpoint": "papers", "total": total, "catalogTotal": len(rows), "page": page,
-                 "limit": limit, "pages": (total + limit - 1) // limit},
+                 "limit": limit, "pages": (total + limit - 1) // limit,
+                 **({"sort": sort_order} if sort_order else {}),
+                 **({"facetScope": "filtered"} if scoped else {}),
+                 **({"heldTotal": held_total} if exclude_held else {})},
     })))
 
 

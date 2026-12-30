@@ -1,0 +1,413 @@
+{
+  "base": "4eb22f680b8ba74c8e5b8726a72dbd8082fa7f20",
+  "verifiedDate": "2026-12-30",
+  "newBookIds": [
+    "cdc-official-600",
+    "cdc-official-601",
+    "cdc-official-602",
+    "cdc-official-313",
+    "cdc-official-312",
+    "cdc-official-311",
+    "cdc-official-310",
+    "cdc-official-309",
+    "cdc-official-308"
+  ],
+  "newPaperGroupIds": [
+    "grade-11-hissan-school-papers-2026-12-30",
+    "grade-12-neb-school-papers-2026-12-30",
+    "grade-12-hissan-school-papers-2026-12-30"
+  ],
+  "newPapers": [
+    {
+      "id": "nn-education-10347",
+      "groupId": "grade-11-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 11 — HISSAN 2082 BS — Set A",
+      "kind": "past",
+      "grade": 11,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=10347",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11586",
+      "groupId": "grade-11-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 11 — HISSAN 2081 BS — Set A",
+      "kind": "past",
+      "grade": 11,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11586",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11801",
+      "groupId": "grade-11-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 11 — HISSAN 2081 BS — Set B",
+      "kind": "past",
+      "grade": 11,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11801",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "teacherrajendra-accountancy-central-2080",
+      "groupId": "grade-11-hissan-school-papers-2026-12-30",
+      "title": "Accountancy — Grade 11 — HISSAN 2080 BS — Central practice — Set 4",
+      "kind": "supplementary",
+      "grade": 11,
+      "readUrl": null,
+      "sourceUrl": "https://teacherrajendra.blogspot.com/search/label/setquestions11"
+    },
+    {
+      "id": "teacherrajendra-accountancy-banke-2081",
+      "groupId": "grade-11-hissan-school-papers-2026-12-30",
+      "title": "Accountancy — Grade 11 — HISSAN 2081 BS — Nepalgunj Banke pre-board practice — Set 5",
+      "kind": "supplementary",
+      "grade": 11,
+      "readUrl": null,
+      "sourceUrl": "https://teacherrajendra.blogspot.com/2025/05/hissan-examination-2081-nepalgunj-banke-grade-11-accounting-question-set.html"
+    },
+    {
+      "id": "nn-education-14912",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Nepali — Grade 12 — NEB 2080 BS — Set C",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14912",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14690",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Nepali — Grade 12 — NEB 2081 BS — Set C",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14690",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14665",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Nepali — Grade 12 — NEB 2082 BS — Set B",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14665",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-15081",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "English — Grade 12 — NEB 2080 BS — Grade increment — Set G",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=15081",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-6788",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — NEB 2080 BS — Set P",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=6788",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-6791",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — NEB 2081 BS — Set D",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=6791",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-6865",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — NEB 2082 BS — Supplementary — Set A",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=6865",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14614",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — NEB 2083 BS — Set E",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14614",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11894",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — NEB 2080 BS — Supplementary — Set B",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11894",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11834",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — NEB 2081 BS — Supplementary — Set A",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11834",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-12140",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — NEB 2081 BS — Set P",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=12140",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14632",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — NEB 2082 BS — Set D",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14632",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14570",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — NEB 2083 BS — Set D",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14570",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-15094",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Mathematics — Grade 12 — NEB 2080 BS — Set I",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=15094",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-13053",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Mathematics — Grade 12 — NEB 2081 BS — Set E",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=13053",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11130",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Mathematics — Grade 12 — NEB 2082 BS — Set R",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11130",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14584",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Mathematics — Grade 12 — NEB 2083 BS — Set B",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14584",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14672",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Biology — Grade 12 — NEB 2081 BS — Set V",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14672",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14627",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Biology — Grade 12 — NEB 2082 BS — Set M",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14627",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14515",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Biology — Grade 12 — NEB 2083 BS — Set P",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14515",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14908",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Computer Science — Grade 12 — NEB 2080 BS",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14908",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14676",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Computer Science — Grade 12 — NEB 2081 BS",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14676",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14637",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Computer Science — Grade 12 — NEB 2082 BS — Set D",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14637",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-14576",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Computer Science — Grade 12 — NEB 2083 BS — Set C",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=14576",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "edusanjal-neb-2083-1041c",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Accounting — Grade 12 — NEB 2083 BS — Set C",
+      "kind": "supplementary",
+      "grade": 12,
+      "readUrl": "https://media.edusanjal.com/c/NEB%20Grade%2012%20Accounting_FLmLAlz.pdf",
+      "sourceUrl": "https://edusanjal.com/blog/neb-class-12-question-paper/"
+    },
+    {
+      "id": "edusanjal-neb-2083-4061",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Business Mathematics — Grade 12 — NEB 2083 BS",
+      "kind": "supplementary",
+      "grade": 12,
+      "readUrl": "https://media.edusanjal.com/c/NEB%20Grade%2012%20Business%20Mathematics.pdf",
+      "sourceUrl": "https://edusanjal.com/blog/neb-class-12-question-paper/"
+    },
+    {
+      "id": "edusanjal-neb-2083-3041h",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Economics — Grade 12 — NEB 2083 BS — Set H",
+      "kind": "supplementary",
+      "grade": 12,
+      "readUrl": "https://media.edusanjal.com/c/NEB%20Grade%2012%20Economics%20.pdf",
+      "sourceUrl": "https://edusanjal.com/blog/neb-class-12-question-paper/"
+    },
+    {
+      "id": "edusanjal-neb-2083-0061b",
+      "groupId": "grade-12-neb-school-papers-2026-12-30",
+      "title": "Social Studies and Life Skills — Grade 12 — NEB 2083 BS — Set B",
+      "kind": "supplementary",
+      "grade": 12,
+      "readUrl": "https://media.edusanjal.com/c/NEB%20Grade%2012%20Social%20Studies.pdf",
+      "sourceUrl": "https://edusanjal.com/blog/neb-class-12-question-paper/"
+    },
+    {
+      "id": "nn-education-9058",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — HISSAN 2081 BS — Set D1",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=9058",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-9061",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — HISSAN 2081 BS — Set D2",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=9061",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11900",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — HISSAN 2082 BS — Set D1",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11900",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-11934",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Physics — Grade 12 — HISSAN 2082 BS — Set D2",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=11934",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-10926",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Chemistry — Grade 12 — HISSAN 2081 BS — Set D1",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=10926",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-12582",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Mathematics — Grade 12 — HISSAN 2082 BS — Set D1",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=12582",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    },
+    {
+      "id": "nn-education-12016",
+      "groupId": "grade-12-hissan-school-papers-2026-12-30",
+      "title": "Biology — Grade 12 — HISSAN 2082 BS — Set D1",
+      "kind": "past",
+      "grade": 12,
+      "readUrl": "https://nneducation.com/?nn_resource_pdf=12016",
+      "sourceUrl": "https://nneducation.com/past-papers/"
+    }
+  ],
+  "count": {
+    "textbooks": 9,
+    "feedbackCopies": 3,
+    "specializedTextbooks": 6,
+    "paperResources": 40,
+    "pastExamHeaders": 34,
+    "publisherReproductions": 4,
+    "teacherPracticeSourceOnly": 2,
+    "newGroups": 3,
+    "rehosted": 0
+  },
+  "heldDuplicates": [
+    "NN 14609 Nepali 2083 overlaps Vishwapremi 3",
+    "NN 14686 English 2081 may overlap Vishwapremi 27 (unknown code)",
+    "NN 14641 English 2082 overlaps Vishwapremi 26",
+    "NN 14580 English 2083 overlaps Vishwapremi 2",
+    "NN 6794 Physics 2082 H overlaps St Mary"
+  ],
+  "gaps": [
+    "Final Nepal Grade XI/XII science, mathematics and computer science books; Grade XII commerce and economics; humanities/education electives",
+    "New paper coverage not comprehensive for Grade XI humanities, education, management or Grade XII humanities/education",
+    "Six CollegeInfo PDFs returned 403 and were excluded",
+    "Existing Grade XI/Grade XII legacy grouped bundles preserve source-level records without inventing years or subjects",
+    "Grade XI ordinary exams school-conducted since 2077 BS; HISSAN is not NEB. Source: https://giwmscdnone.gov.np/media/pdf_upload/Educational%20Notice_j2ptohe.pdf#page=22"
+  ],
+  "linkRecheck": {
+    "textbookPdfSignatures": 9,
+    "paperPdfSignatures": 40,
+    "cdcDetailPagesMatchingExactPDF": 9,
+    "method": "GET range first 1024 bytes: HTTP 200 or 206 and %PDF- signature. Original full-document examination previously verified; no files stored or rehosted."
+  }
+}

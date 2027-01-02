@@ -20,6 +20,8 @@ def test_cloudflare_worker_matches_flask(tmp_path):
         "/api/books?source=standard-ebooks&language=en&q=poems&limit=2",
         "/api/search?q=My%20English%20Grade%201&limit=5",
         "/api/textbooks?grade=1&limit=3", "/api/course-materials?limit=3",
+        "/api/textbooks?grade=10&subject=Computer%20Science&full=true",
+        "/api/books/pus-259c3e38-24eb-4279-82d3-55eadb725f61",
         "/api/curriculum?limit=3", "/api/teacher-guides?limit=3", "/api/ncert?limit=3",
         "/api/books/cehrd-g1-mathematics", "/api/books/cehrd-learning-g1-mathematics-40",
         "/api/books/pus-f93bc49a-3b04-4562-99cb-52473cc07017", "/api/books/not-a-real-book",

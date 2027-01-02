@@ -52,7 +52,7 @@
     "pageCount": "257",
     "educationLevel": "Secondary",
     "subject": "Computer Science",
-    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3667&ext=pdf&k="
+    "grade": "10"
   },
   {
     "id": "pus-8acd9191-8cdb-4a0f-b1db-aa149aeb77a0",
@@ -180,7 +180,8 @@
     "publisher": "पाठ्यक्रम विकास केन्द्र",
     "pageCount": "237",
     "educationLevel": "Secondary",
-    "subject": "Computer Science"
+    "subject": "Computer Science",
+    "grade": "10"
   },
   {
     "id": "pus-5fd6816a-8cab-4b06-8535-1caad7966c48",
@@ -3445,8 +3446,7 @@
     "publisher": "पाठ्यक्रम विकास केन्द्र",
     "pageCount": "176",
     "educationLevel": "Primary",
-    "subject": "Sanskrit",
-    "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k="
+    "subject": "Sanskrit"
   },
   {
     "id": "pus-99a0d24b-20f3-4019-951b-63813a9de4b6",

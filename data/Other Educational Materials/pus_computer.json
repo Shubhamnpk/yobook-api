@@ -27,7 +27,9 @@
     "fileSize": "3.76 MB",
     "publisher": "Curriculum Development Centre",
     "pageCount": "257",
-    "educationLevel": "Secondary"
+    "educationLevel": "Secondary",
+    "grade": "10",
+    "subject": "Computer Science"
   },
   {
     "id": "pus-c329ad04-8dbf-4ae0-bec5-1e936d275f04",
@@ -57,7 +59,9 @@
     "fileSize": "4.96 MB",
     "publisher": "पाठ्यक्रम विकास केन्द्र",
     "pageCount": "237",
-    "educationLevel": "Secondary"
+    "educationLevel": "Secondary",
+    "grade": "10",
+    "subject": "Computer Science"
   },
   {
     "id": "pus-d2398f7c-6e03-4d67-961a-a0b5725cd3f6",

@@ -1,0 +1,257 @@
+{
+  "reviewedDate": "2027-01-02",
+  "source": "Existing catalog metadata and bounded upstream PDF header verification",
+  "notes": [
+    "All four legacy alternate CDC download routes returned HTTP 503; not claimed permanently dead.",
+    "Pustakalaya resources keep their existing verified readUrl; the website Download action falls back to readUrl. No PDFs copied or rehosted.",
+    "Grade 10 Computer Science official 2082 English edition and the distinct older English/Nepali editions retain identity and language.",
+    "Pustakalaya grade values are strings to preserve source-specific type conventions and source statistics."
+  ],
+  "upstreamChecks": [
+    {
+      "requested": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3667&ext=pdf&k=",
+      "status": 503,
+      "url": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3667&ext=pdf&k=",
+      "content_type": null,
+      "pdf_signature": false
+    },
+    {
+      "requested": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=1059&ext=pdf&k=",
+      "status": 503,
+      "url": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=1059&ext=pdf&k=",
+      "content_type": null,
+      "pdf_signature": false
+    },
+    {
+      "requested": "https://giwmscdnone.gov.np/media/pdf_upload/CSGrade%2010_rs8obhn.pdf",
+      "status": 206,
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/CSGrade%2010_rs8obhn.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    },
+    {
+      "requested": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k=",
+      "status": 503,
+      "url": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k=",
+      "content_type": null,
+      "pdf_signature": false
+    },
+    {
+      "requested": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3828&ext=pdf&k=",
+      "status": 503,
+      "url": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3828&ext=pdf&k=",
+      "content_type": null,
+      "pdf_signature": false
+    },
+    {
+      "requested": "https://pustakalaya.org/media/uploads/documents/2020/08/11/_50e2420f/Grade_-_9_Animal_Science_-_Animal_Health-I.pdf",
+      "status": 206,
+      "url": "https://pustakalaya.org/media/uploads/documents/2020/08/11/_50e2420f/Grade_-_9_Animal_Science_-_Animal_Health-I.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    },
+    {
+      "requested": "https://pustakalaya.org/media/uploads/documents/2019/03/29/_7ecdd5c3/CDC2075BS_ScienceGrade-4.pdf",
+      "status": 206,
+      "url": "https://pustakalaya.org/media/uploads/documents/2019/03/29/_7ecdd5c3/CDC2075BS_ScienceGrade-4.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    },
+    {
+      "requested": "https://pustakalaya.org/media/uploads/documents/2020/07/17/_6126b12e/CDC2076BS_ComputerScience-10Nep.pdf",
+      "status": 206,
+      "url": "https://pustakalaya.org/media/uploads/documents/2020/07/17/_6126b12e/CDC2076BS_ComputerScience-10Nep.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    },
+    {
+      "requested": "https://pustakalaya.org/media/uploads/documents/2023/06/29/Cdc2078bs_sanskritgrade3_012a7db8/CDC2078BS_SanskritGrade-3.pdf",
+      "status": 206,
+      "url": "https://pustakalaya.org/media/uploads/documents/2023/06/29/Cdc2078bs_sanskritgrade3_012a7db8/CDC2078BS_SanskritGrade-3.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    },
+    {
+      "requested": "https://pustakalaya.org/media/uploads/documents/2022/11/22/Cdc2076bs_computerscience10_4360d1eb/CDC2076BS_ComputerScience-10.pdf",
+      "status": 206,
+      "url": "https://pustakalaya.org/media/uploads/documents/2022/11/22/Cdc2076bs_computerscience10_4360d1eb/CDC2076BS_ComputerScience-10.pdf",
+      "content_type": "application/pdf",
+      "pdf_signature": true
+    }
+  ],
+  "changes": [
+    {
+      "path": "data/all_books.json",
+      "id": "pus-3250543f-5bd6-4d17-a134-c9eb998d68ae",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3828&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2020/08/11/_50e2420f/Grade_-_9_Animal_Science_-_Animal_Health-I.pdf"
+    },
+    {
+      "path": "data/all_books.json",
+      "id": "pus-72748848-e10a-421c-a5ba-751a841daaec",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=1059&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2019/03/29/_7ecdd5c3/CDC2075BS_ScienceGrade-4.pdf"
+    },
+    {
+      "path": "data/all_books.json",
+      "id": "pus-1d286b66-dafe-41d3-95ff-c5b5404e73ab",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2023/06/29/Cdc2078bs_sanskritgrade3_012a7db8/CDC2078BS_SanskritGrade-3.pdf"
+    },
+    {
+      "path": "data/all_books.json",
+      "id": "pus-259c3e38-24eb-4279-82d3-55eadb725f61",
+      "before": {
+        "grade": null,
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3667&ext=pdf&k="
+      },
+      "after": {
+        "grade": "10",
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2022/11/22/Cdc2076bs_computerscience10_4360d1eb/CDC2076BS_ComputerScience-10.pdf"
+    },
+    {
+      "path": "data/all_books.json",
+      "id": "pus-c329ad04-8dbf-4ae0-bec5-1e936d275f04",
+      "before": {
+        "grade": null
+      },
+      "after": {
+        "grade": "10"
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2020/07/17/_6126b12e/CDC2076BS_ComputerScience-10Nep.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_textbooks.json",
+      "id": "pus-259c3e38-24eb-4279-82d3-55eadb725f61",
+      "before": {
+        "grade": null,
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3667&ext=pdf&k="
+      },
+      "after": {
+        "grade": "10",
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2022/11/22/Cdc2076bs_computerscience10_4360d1eb/CDC2076BS_ComputerScience-10.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_textbooks.json",
+      "id": "pus-c329ad04-8dbf-4ae0-bec5-1e936d275f04",
+      "before": {
+        "grade": null
+      },
+      "after": {
+        "grade": "10"
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2020/07/17/_6126b12e/CDC2076BS_ComputerScience-10Nep.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_textbooks.json",
+      "id": "pus-1d286b66-dafe-41d3-95ff-c5b5404e73ab",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2023/06/29/Cdc2078bs_sanskritgrade3_012a7db8/CDC2078BS_SanskritGrade-3.pdf"
+    },
+    {
+      "path": "data/Other Educational Materials/pus_computer.json",
+      "id": "pus-259c3e38-24eb-4279-82d3-55eadb725f61",
+      "before": {
+        "grade": null,
+        "subject": null
+      },
+      "after": {
+        "grade": "10",
+        "subject": "Computer Science"
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2022/11/22/Cdc2076bs_computerscience10_4360d1eb/CDC2076BS_ComputerScience-10.pdf"
+    },
+    {
+      "path": "data/Other Educational Materials/pus_computer.json",
+      "id": "pus-c329ad04-8dbf-4ae0-bec5-1e936d275f04",
+      "before": {
+        "grade": null,
+        "subject": null
+      },
+      "after": {
+        "grade": "10",
+        "subject": "Computer Science"
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2020/07/17/_6126b12e/CDC2076BS_ComputerScience-10Nep.pdf"
+    },
+    {
+      "path": "data/Course Materials/cdc_official_textbooks.json",
+      "id": "cdc-official-493",
+      "before": {
+        "subject": "English"
+      },
+      "after": {
+        "subject": "Computer Science"
+      },
+      "verifiedReadUrl": "https://giwmscdnone.gov.np/media/pdf_upload/CSGrade%2010_rs8obhn.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_old-textbooks.json",
+      "id": "pus-72748848-e10a-421c-a5ba-751a841daaec",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=1059&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2019/03/29/_7ecdd5c3/CDC2075BS_ScienceGrade-4.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_science.json",
+      "id": "pus-72748848-e10a-421c-a5ba-751a841daaec",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=1059&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2019/03/29/_7ecdd5c3/CDC2075BS_ScienceGrade-4.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_animal-science.json",
+      "id": "pus-3250543f-5bd6-4d17-a134-c9eb998d68ae",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=3828&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2020/08/11/_50e2420f/Grade_-_9_Animal_Science_-_Animal_Health-I.pdf"
+    },
+    {
+      "path": "data/Course Materials/pus_sanskrit.json",
+      "id": "pus-1d286b66-dafe-41d3-95ff-c5b5404e73ab",
+      "before": {
+        "downloadUrl": "https://lib.moecdc.gov.np/elibrary/pages/download.php?direct=1&noattach=true&ref=9641&ext=pdf&k="
+      },
+      "after": {
+        "downloadUrl": null
+      },
+      "verifiedReadUrl": "https://pustakalaya.org/media/uploads/documents/2023/06/29/Cdc2078bs_sanskritgrade3_012a7db8/CDC2078BS_SanskritGrade-3.pdf"
+    }
+  ]
+}

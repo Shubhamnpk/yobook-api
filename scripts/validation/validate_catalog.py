@@ -19,6 +19,7 @@ CATALOG_HELPER_JSON_FILES = {
     "pustakalaya_duplicates.json",
     "tucl_thesis_dissertations.json",
     "tu_reports.json",
+    "nepjol_journal_articles.json",
 }
 
 

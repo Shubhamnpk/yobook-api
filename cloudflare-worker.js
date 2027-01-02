@@ -11,6 +11,7 @@ const BOOK_FIELDS = [
 const RESEARCH_FIELDS = [
   "id", "title", "author", "language", "source", "sourceUrl", "coverUrl",
   "category", "subcategory", "keywords", "publishedYear", "academicLevel",
+  "doi", "journal", "linkOnly", "licenseMetadata",
   "institutes", "institute", "affiliatedInstitute", "otherInstitute", "publisher",
   "readUrl", "downloadUrl",
 ];

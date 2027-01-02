@@ -65,6 +65,7 @@ CATALOG_HELPER_JSON_FILES = {
     "gradewise_audio_links.json",
     "tucl_thesis_dissertations.json",
     "tu_reports.json",
+    "nepjol_journal_articles.json",
 }
 THESIS_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tucl_thesis_dissertations.json")
 REPORT_DATA_FILE = os.path.join(DATA_DIR, "Reference Materials", "tu_reports.json")
@@ -75,6 +76,7 @@ TU_RESEARCH_DATA_FILES = (
     os.path.join(TU_REFRESH_DIR, "tu_reports.json"),
     THESIS_DATA_FILE,
     REPORT_DATA_FILE,
+    os.path.join(DATA_DIR, "Reference Materials", "nepjol_journal_articles.json"),
 )
 SOURCE_PRIORITY = {
     "cehrd-learning": 0,
@@ -330,6 +332,10 @@ def compact_tu_research(item):
         "keywords",
         "publishedYear",
         "academicLevel",
+        "doi",
+        "journal",
+        "linkOnly",
+        "licenseMetadata",
         "institutes",
         "institute",
         "affiliatedInstitute",
@@ -378,6 +384,8 @@ def tu_research_searchable_text(item):
         "author",
         "description",
         "publisher",
+        "doi",
+        "journal",
         "publishedYear",
         "academicLevel",
         "institutes",
